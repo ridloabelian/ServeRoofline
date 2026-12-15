@@ -1,0 +1,176 @@
+
+near GPU: 3286 runs
+  precision  bf16         n=  84  roofline  38.1%  correction  15.3%  direct hyb  10.4%  boosting  10.0%
+  precision  fp4          n=1537  roofline  26.5%  correction  13.2%  direct hyb  13.7%  boosting  12.1%
+  precision  fp8          n=1562  roofline  23.3%  correction  10.3%  direct hyb  11.3%  boosting  11.4%
+  precision  int4         n= 103  roofline  18.4%  correction  12.6%  direct hyb  22.4%  boosting  10.8%
+  model      dsr1         n= 286  roofline  24.4%  correction  11.7%  direct hyb  13.6%  boosting  11.4%
+  model      dsv4         n= 303  roofline  30.0%  correction  15.7%  direct hyb  17.6%  boosting  11.7%
+  model      glm5         n= 136  roofline  20.3%  correction   8.8%  direct hyb  10.0%  boosting   8.8%
+  model      glm5.1       n=  34  roofline   9.0%  correction  16.5%  direct hyb  33.0%  boosting  18.2%
+  model      gptoss120b   n= 395  roofline  30.6%  correction  22.2%  direct hyb  25.9%  boosting  24.7%
+  model      kimik2.5     n= 246  roofline  22.6%  correction  11.9%  direct hyb  17.0%  boosting  10.2%
+  model      llama70b     n= 681  roofline  17.3%  correction   9.4%  direct hyb  10.0%  boosting  11.6%
+  model      minimaxm2.5  n= 409  roofline  22.2%  correction   9.9%  direct hyb   8.9%  boosting  10.9%
+  model      minimaxm3    n= 446  roofline  29.0%  correction  10.0%  direct hyb  10.1%  boosting   9.3%
+  model      qwen3.5      n= 350  roofline  34.6%  correction  12.3%  direct hyb  12.4%  boosting  11.1%
+  hardware   b200         n= 907  roofline  20.5%  correction   7.9%  direct hyb   8.8%  boosting   8.6%
+  hardware   b300         n= 417  roofline  29.2%  correction   8.4%  direct hyb   8.2%  boosting   9.1%
+  hardware   h100         n= 156  roofline  16.8%  correction   9.8%  direct hyb   9.2%  boosting   9.8%
+  hardware   h200         n= 450  roofline  19.6%  correction  13.6%  direct hyb  14.4%  boosting  16.0%
+  hardware   mi300x       n= 230  roofline  20.2%  correction  11.2%  direct hyb  11.9%  boosting  12.7%
+  hardware   mi325x       n= 262  roofline  25.7%  correction  13.8%  direct hyb  14.4%  boosting  17.6%
+  hardware   mi355x       n= 864  roofline  36.7%  correction  22.0%  direct hyb  24.0%  boosting  13.3%
+  framework  atom         n= 337  roofline  35.3%  correction  22.5%  direct hyb  27.6%  boosting  13.2%
+  framework  sglang       n= 657  roofline  30.2%  correction  11.2%  direct hyb  12.1%  boosting  10.9%
+  framework  trt          n= 474  roofline  14.7%  correction  12.1%  direct hyb  13.6%  boosting  13.1%
+  framework  vllm         n=1818  roofline  24.0%  correction  10.3%  direct hyb  10.9%  boosting  11.0%
+  correction hybrid minus direct hybrid, resampling 7 hardware units: -0.8%, 95% interval -1.4% to -0.1%
+  correction hybrid minus boosting, resampling 7 hardware units: +0.0%, 95% interval -2.0% to +4.2%
+  correction hybrid minus roofline, resampling 7 hardware units: -12.7%, 95% interval -16.3% to -8.6%
+
+GPU family: 3286 runs
+  precision  bf16         n=  84  roofline  42.1%  correction  15.1%  direct hyb  18.3%  boosting  15.6%
+  precision  fp4          n=1537  roofline  28.0%  correction  22.8%  direct hyb  26.9%  boosting  30.6%
+  precision  fp8          n=1562  roofline  25.3%  correction  16.2%  direct hyb  18.1%  boosting  18.7%
+  precision  int4         n= 103  roofline  16.4%  correction  45.9%  direct hyb  45.7%  boosting  43.4%
+  model      dsr1         n= 286  roofline  32.8%  correction  26.5%  direct hyb  26.8%  boosting  21.2%
+  model      dsv4         n= 303  roofline  29.0%  correction  33.2%  direct hyb  35.1%  boosting  32.2%
+  model      glm5         n= 136  roofline  19.8%  correction  25.5%  direct hyb  25.8%  boosting  29.1%
+  model      glm5.1       n=  34  roofline   8.4%  correction  16.5%  direct hyb  33.0%  boosting  12.1%
+  model      gptoss120b   n= 395  roofline  31.7%  correction  28.4%  direct hyb  35.0%  boosting  31.6%
+  model      kimik2.5     n= 246  roofline  24.7%  correction  31.1%  direct hyb  40.7%  boosting  36.4%
+  model      llama70b     n= 681  roofline  17.9%  correction  10.5%  direct hyb  12.9%  boosting  19.8%
+  model      minimaxm2.5  n= 409  roofline  23.4%  correction  14.4%  direct hyb  16.6%  boosting  18.0%
+  model      minimaxm3    n= 446  roofline  31.8%  correction  22.5%  direct hyb  24.2%  boosting  23.4%
+  model      qwen3.5      n= 350  roofline  36.2%  correction  17.0%  direct hyb  21.2%  boosting  22.9%
+  hardware   b200         n= 907  roofline  22.8%  correction  14.4%  direct hyb  19.2%  boosting  37.8%
+  hardware   b300         n= 417  roofline  32.0%  correction  20.7%  direct hyb  25.3%  boosting  37.3%
+  hardware   h100         n= 156  roofline  16.0%  correction  18.6%  direct hyb  17.8%  boosting  14.7%
+  hardware   h200         n= 450  roofline  20.0%  correction  24.4%  direct hyb  21.7%  boosting  13.0%
+  hardware   mi300x       n= 230  roofline  22.5%  correction  21.6%  direct hyb  21.0%  boosting  25.0%
+  hardware   mi325x       n= 262  roofline  31.7%  correction  28.1%  direct hyb  28.0%  boosting  25.0%
+  hardware   mi355x       n= 864  roofline  36.5%  correction  22.0%  direct hyb  24.0%  boosting  15.1%
+  framework  atom         n= 337  roofline  35.6%  correction  22.5%  direct hyb  27.6%  boosting  15.1%
+  framework  sglang       n= 657  roofline  33.5%  correction  21.1%  direct hyb  26.2%  boosting  27.9%
+  framework  trt          n= 474  roofline  15.8%  correction  19.1%  direct hyb  18.4%  boosting  33.2%
+  framework  vllm         n=1818  roofline  26.0%  correction  18.7%  direct hyb  21.1%  boosting  23.2%
+  correction hybrid minus direct hybrid, resampling 7 hardware units: -2.3%, 95% interval -4.4% to +0.7%
+  correction hybrid minus boosting, resampling 7 hardware units: -4.6%, 95% interval -17.3% to +6.7%
+  correction hybrid minus roofline, resampling 7 hardware units: -6.7%, 95% interval -11.2% to +0.4%
+
+newer generation: 2188 runs
+  precision  bf16         n=  54  roofline  42.4%  correction  37.0%  direct hyb  32.8%  boosting  25.3%
+  precision  fp4          n=1297  roofline  36.5%  correction  35.3%  direct hyb  42.7%  boosting  33.6%
+  precision  fp8          n= 773  roofline  28.3%  correction  16.4%  direct hyb  19.2%  boosting  40.6%
+  precision  int4         n=  64  roofline  14.7%  correction  24.3%  direct hyb  26.6%  boosting  56.4%
+  model      dsr1         n= 226  roofline  28.5%  correction  26.1%  direct hyb  49.7%  boosting  26.0%
+  model      dsv4         n= 225  roofline  20.3%  correction  51.8%  direct hyb  45.7%  boosting  44.3%
+  model      glm5         n= 111  roofline  12.8%  correction  15.5%  direct hyb  19.2%  boosting  37.0%
+  model      glm5.1       n=  34  roofline  12.4%  correction  41.9%  direct hyb  53.0%  boosting  27.9%
+  model      gptoss120b   n= 155  roofline  70.2%  correction  84.2%  direct hyb  86.8%  boosting 142.5%
+  model      kimik2.5     n= 207  roofline  31.6%  correction  47.4%  direct hyb  56.2%  boosting  30.1%
+  model      llama70b     n= 384  roofline  23.8%  correction   9.3%  direct hyb  10.9%  boosting  21.7%
+  model      minimaxm2.5  n= 303  roofline  39.1%  correction  18.8%  direct hyb  27.8%  boosting  30.7%
+  model      minimaxm3    n= 286  roofline  47.7%  correction  34.9%  direct hyb  41.8%  boosting  75.4%
+  model      qwen3.5      n= 257  roofline  40.4%  correction  24.1%  direct hyb  29.3%  boosting  29.9%
+  hardware   b200         n= 907  roofline  28.3%  correction  18.3%  direct hyb  23.4%  boosting  36.2%
+  hardware   b300         n= 417  roofline  33.0%  correction  26.2%  direct hyb  34.9%  boosting  39.7%
+  hardware   mi355x       n= 864  roofline  38.7%  correction  36.0%  direct hyb  38.8%  boosting  33.8%
+  framework  atom         n= 337  roofline  42.3%  correction  40.1%  direct hyb  40.5%  boosting  44.4%
+  framework  sglang       n= 482  roofline  28.1%  correction  23.9%  direct hyb  34.5%  boosting  28.9%
+  framework  trt          n= 337  roofline  27.8%  correction  18.6%  direct hyb  22.9%  boosting  34.7%
+  framework  vllm         n=1032  roofline  33.7%  correction  24.9%  direct hyb  30.0%  boosting  41.2%
+  correction hybrid minus direct hybrid, resampling 3 hardware units: -6.2%, 95% interval -8.7% to -2.8%
+  correction hybrid minus boosting, resampling 3 hardware units: -10.7%, 95% interval -17.9% to +2.2%
+  correction hybrid minus roofline, resampling 3 hardware units: -7.6%, 95% interval -9.9% to -2.6%
+
+model: 3286 runs
+  precision  bf16         n=  84  roofline  31.1%  correction  22.2%  direct hyb  17.8%  boosting  13.4%
+  precision  fp4          n=1537  roofline  25.7%  correction  21.1%  direct hyb  21.5%  boosting  40.1%
+  precision  fp8          n=1562  roofline  21.6%  correction  23.9%  direct hyb  21.9%  boosting  22.5%
+  precision  int4         n= 103  roofline  20.6%  correction  29.0%  direct hyb  28.8%  boosting  47.3%
+  model      dsr1         n= 286  roofline  18.5%  correction  11.8%  direct hyb  12.8%  boosting  57.3%
+  model      dsv4         n= 303  roofline  34.9%  correction  24.4%  direct hyb  25.9%  boosting  21.4%
+  model      glm5         n= 136  roofline  20.2%  correction  14.2%  direct hyb  15.6%  boosting  14.7%
+  model      glm5.1       n=  34  roofline  20.8%  correction  12.1%  direct hyb   6.3%  boosting  11.8%
+  model      gptoss120b   n= 395  roofline  43.0%  correction  33.2%  direct hyb  56.6%  boosting 106.2%
+  model      kimik2.5     n= 246  roofline  23.2%  correction  31.6%  direct hyb  39.4%  boosting  47.0%
+  model      llama70b     n= 681  roofline  26.9%  correction  37.6%  direct hyb  27.7%  boosting  39.2%
+  model      minimaxm2.5  n= 409  roofline  14.3%  correction  18.3%  direct hyb  24.7%  boosting  12.7%
+  model      minimaxm3    n= 446  roofline  23.4%  correction  16.5%  direct hyb  12.8%  boosting  11.8%
+  model      qwen3.5      n= 350  roofline  21.1%  correction  16.8%  direct hyb  16.1%  boosting  15.0%
+  hardware   b200         n= 907  roofline  26.1%  correction  19.8%  direct hyb  18.9%  boosting  36.7%
+  hardware   b300         n= 417  roofline  27.7%  correction  17.4%  direct hyb  15.3%  boosting  19.6%
+  hardware   h100         n= 156  roofline  24.1%  correction  23.7%  direct hyb  28.7%  boosting  37.3%
+  hardware   h200         n= 450  roofline  19.7%  correction  27.9%  direct hyb  26.2%  boosting  32.0%
+  hardware   mi300x       n= 230  roofline  26.4%  correction  29.1%  direct hyb  32.5%  boosting  32.6%
+  hardware   mi325x       n= 262  roofline  27.2%  correction  34.4%  direct hyb  27.6%  boosting  27.1%
+  hardware   mi355x       n= 864  roofline  18.9%  correction  21.4%  direct hyb  23.0%  boosting  21.7%
+  framework  atom         n= 337  roofline  16.8%  correction  22.2%  direct hyb  24.4%  boosting  15.7%
+  framework  sglang       n= 657  roofline  25.2%  correction  16.1%  direct hyb  15.3%  boosting  23.1%
+  framework  trt          n= 474  roofline  20.7%  correction  27.3%  direct hyb  22.1%  boosting  37.8%
+  framework  vllm         n=1818  roofline  25.4%  correction  24.8%  direct hyb  25.6%  boosting  32.0%
+  correction hybrid minus direct hybrid, resampling 10 model units: +0.5%, 95% interval -4.4% to +4.0%
+  correction hybrid minus boosting, resampling 10 model units: -6.5%, 95% interval -22.5% to +2.4%
+  correction hybrid minus roofline, resampling 10 model units: -1.3%, 95% interval -6.4% to +3.4%
+
+architecture: 3286 runs
+  precision  bf16         n=  84  roofline  31.1%  correction  22.2%  direct hyb  17.8%  boosting  13.4%
+  precision  fp4          n=1537  roofline  24.4%  correction  23.0%  direct hyb  24.3%  boosting  35.5%
+  precision  fp8          n=1562  roofline  27.1%  correction  26.2%  direct hyb  23.9%  boosting  22.7%
+  precision  int4         n= 103  roofline  20.9%  correction  30.4%  direct hyb  31.2%  boosting  27.6%
+  model      dsr1         n= 286  roofline  18.3%  correction  13.7%  direct hyb  15.3%  boosting  61.5%
+  model      dsv4         n= 303  roofline  34.9%  correction  24.4%  direct hyb  25.9%  boosting  27.1%
+  model      glm5         n= 136  roofline  20.9%  correction  36.5%  direct hyb  34.2%  boosting  37.4%
+  model      glm5.1       n=  34  roofline  25.3%  correction  34.8%  direct hyb  33.7%  boosting  44.1%
+  model      gptoss120b   n= 395  roofline  43.0%  correction  33.2%  direct hyb  56.6%  boosting 103.4%
+  model      kimik2.5     n= 246  roofline  23.4%  correction  36.4%  direct hyb  38.1%  boosting  33.8%
+  model      llama70b     n= 681  roofline  39.5%  correction  37.6%  direct hyb  27.7%  boosting  27.3%
+  model      minimaxm2.5  n= 409  roofline  14.2%  correction  18.3%  direct hyb  24.7%  boosting  14.5%
+  model      minimaxm3    n= 446  roofline  23.4%  correction  16.5%  direct hyb  12.8%  boosting  14.7%
+  model      qwen3.5      n= 350  roofline  21.1%  correction  16.8%  direct hyb  16.1%  boosting  14.3%
+  hardware   b200         n= 907  roofline  26.1%  correction  21.4%  direct hyb  20.4%  boosting  31.0%
+  hardware   b300         n= 417  roofline  27.7%  correction  17.8%  direct hyb  16.5%  boosting  23.2%
+  hardware   h100         n= 156  roofline  25.5%  correction  23.7%  direct hyb  28.7%  boosting  27.5%
+  hardware   h200         n= 450  roofline  25.5%  correction  29.2%  direct hyb  26.2%  boosting  34.4%
+  hardware   mi300x       n= 230  roofline  34.1%  correction  28.4%  direct hyb  32.4%  boosting  31.0%
+  hardware   mi325x       n= 262  roofline  34.2%  correction  36.6%  direct hyb  31.5%  boosting  29.5%
+  hardware   mi355x       n= 864  roofline  20.4%  correction  26.2%  direct hyb  27.8%  boosting  23.4%
+  framework  atom         n= 337  roofline  17.4%  correction  27.1%  direct hyb  31.3%  boosting  20.7%
+  framework  sglang       n= 657  roofline  25.4%  correction  21.5%  direct hyb  19.6%  boosting  33.1%
+  framework  trt          n= 474  roofline  24.0%  correction  26.7%  direct hyb  21.6%  boosting  33.7%
+  framework  vllm         n=1818  roofline  27.6%  correction  25.0%  direct hyb  26.0%  boosting  25.5%
+  correction hybrid minus direct hybrid, resampling 10 model units: +0.6%, 95% interval -4.0% to +4.9%
+  correction hybrid minus boosting, resampling 10 model units: -3.5%, 95% interval -19.1% to +3.5%
+  correction hybrid minus roofline, resampling 10 model units: -0.9%, 95% interval -5.4% to +4.3%
+
+both: 3286 runs
+  precision  bf16         n=  84  roofline  36.8%  correction  12.5%  direct hyb  15.9%  boosting  16.5%
+  precision  fp4          n=1537  roofline  29.2%  correction  28.1%  direct hyb  30.9%  boosting  47.3%
+  precision  fp8          n=1562  roofline  28.9%  correction  27.2%  direct hyb  26.3%  boosting  29.0%
+  precision  int4         n= 103  roofline  19.0%  correction  42.6%  direct hyb  53.5%  boosting  56.7%
+  model      dsr1         n= 286  roofline  17.4%  correction  28.9%  direct hyb  28.3%  boosting 102.0%
+  model      dsv4         n= 303  roofline  33.1%  correction  24.3%  direct hyb  19.7%  boosting  18.1%
+  model      glm5         n= 136  roofline  21.0%  correction  28.0%  direct hyb  26.3%  boosting  30.0%
+  model      glm5.1       n=  34  roofline  10.3%  correction  21.2%  direct hyb  21.1%  boosting  48.4%
+  model      gptoss120b   n= 395  roofline  46.3%  correction  32.7%  direct hyb  67.2%  boosting  89.2%
+  model      kimik2.5     n= 246  roofline  22.8%  correction  59.7%  direct hyb  81.8%  boosting  82.8%
+  model      llama70b     n= 681  roofline  43.2%  correction  39.7%  direct hyb  36.8%  boosting  25.4%
+  model      minimaxm2.5  n= 409  roofline  17.5%  correction  15.3%  direct hyb  17.1%  boosting  24.7%
+  model      minimaxm3    n= 446  roofline  26.8%  correction  25.6%  direct hyb  25.2%  boosting  28.0%
+  model      qwen3.5      n= 350  roofline  24.5%  correction  11.6%  direct hyb  15.7%  boosting  25.8%
+  hardware   b200         n= 907  roofline  32.6%  correction  31.1%  direct hyb  32.4%  boosting  38.4%
+  hardware   b300         n= 417  roofline  32.9%  correction  26.6%  direct hyb  27.9%  boosting  42.8%
+  hardware   h100         n= 156  roofline  25.7%  correction  24.1%  direct hyb  29.6%  boosting  32.4%
+  hardware   h200         n= 450  roofline  25.0%  correction  27.9%  direct hyb  28.7%  boosting  31.6%
+  hardware   mi300x       n= 230  roofline  35.4%  correction  29.7%  direct hyb  29.0%  boosting  27.3%
+  hardware   mi325x       n= 262  roofline  33.9%  correction  32.1%  direct hyb  28.9%  boosting  29.7%
+  hardware   mi355x       n= 864  roofline  18.9%  correction  22.8%  direct hyb  24.4%  boosting  30.2%
+  framework  atom         n= 337  roofline  14.4%  correction  20.0%  direct hyb  23.1%  boosting  25.3%
+  framework  sglang       n= 657  roofline  27.9%  correction  22.7%  direct hyb  21.9%  boosting  36.3%
+  framework  trt          n= 474  roofline  27.2%  correction  38.0%  direct hyb  32.9%  boosting  38.4%
+  framework  vllm         n=1818  roofline  32.6%  correction  28.7%  direct hyb  30.9%  boosting  34.4%
+  correction hybrid minus direct hybrid, resampling 10 model units: -0.9%, 95% interval -6.1% to +1.6%
+  correction hybrid minus boosting, resampling 10 model units: -6.5%, 95% interval -32.1% to +2.7%
+  correction hybrid minus roofline, resampling 10 model units: -1.2%, 95% interval -7.0% to +6.7%

@@ -1,0 +1,10 @@
+run 24868421037 commit 69b420124 mi355x atom fp4: ['benchmarks/single_node/glm5.1_fp4_mi355x_atom.sh']
+    69b420124_benchmarks__single_node__glm5.1_fp4_mi355x_atom.sh:35: EP=" --enable-expert-parallel"
+    69b420124_benchmarks__single_node__glm5.1_fp4_mi355x_atom.sh:47: --model $MODEL \
+    69b420124_benchmarks__single_node__glm5.1_fp4_mi355x_atom.sh:50: --kv_cache_dtype fp8 $CALCULATED_MAX_MODEL_LEN $EP \
+    69b420124_benchmarks__single_node__glm5.1_fp4_mi355x_atom.sh:51: --gpu-memory-utilization $MEM_FRAC_STATIC \
+    69b420124_benchmarks__single_node__glm5.1_fp4_mi355x_atom.sh:63: --model "$MODEL" \
+run 28571158239 commit fbe72caba mi355x sglang fp4: ['benchmarks/single_node/fixed_seq_len/glm5.1_fp4_mi355x.sh']
+    fbe72caba_benchmarks__single_node__fixed_seq_len__glm5.1_fp4_mi355x.sh:47: --mem-fraction-static 0.85 \
+    fbe72caba_benchmarks__single_node__fixed_seq_len__glm5.1_fp4_mi355x.sh:53: --kv-cache-dtype fp8_e4m3 \
+    fbe72caba_benchmarks__single_node__fixed_seq_len__glm5.1_fp4_mi355x.sh:64: --model "$MODEL" \

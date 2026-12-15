@@ -1,0 +1,9 @@
+{
+ "model_id": "ibm-granite/granite-4.2-8b",
+ "max_concurrency": 8,
+ "completed": 72,
+ "failed": 0,
+ "total_input_tokens": 66587,
+ "total_output_tokens": 66784,
+ "median_tpot_ms": 35.92453230372199
+}

@@ -1,0 +1,4 @@
+# InferenceX Actions run 37935856210, artifact 11618794936
+# server_logs_dsr1_8k1k_fp4_sglang_tp8-pp1-dcp1-pcp1-ep8-dpafalse_disagg-false_spec-none_conc16_b300-dsxe_03_reci-97f405504f478cc23022
+# cache capacity only, extracted from the server logs
+max_total_num_tokens=5467136

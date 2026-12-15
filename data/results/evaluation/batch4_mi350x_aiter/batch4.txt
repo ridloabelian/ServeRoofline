@@ -1,0 +1,25 @@
+Batch 4, scored once.
+Median TPOT error (90th, 99th percentile), share predicted too slow, on check runs.
+
+Main benchmarks 28, check runs 20, benchmarks with failed requests excluded 0
+
+mi350x x1 (n=20)
+  hybrid, zero-shot                    44.7% (  83,  145)  too slow 100%  n=20
+  roofline, zero-shot                  70.1% ( 164,  249)  too slow 100%  n=20
+  limit, zero-shot                     55.9% (  76,   79)  too slow   0%  n=20
+  re_hybrid, zero-shot                 22.4% (  51,  128)  too slow  80%  n=20
+  re_roofline, zero-shot               62.2% ( 160,  240)  too slow  95%  n=20
+  wattgpu, zero-shot                  156.5% ( 245,  276)  too slow 100%  n=20
+  hybrid, one run                      24.6% (  48,   56)  too slow  75%  n=20
+  roofline, one run                    18.9% (  44,   58)  too slow  45%  n=20
+  limit, one run                       21.7% (  41,   59)  too slow  80%  n=20
+  re_hybrid, one run                   14.8% (  38,   49)  too slow  70%  n=20
+  re_roofline, one run                 21.8% (  45,   59)  too slow  45%  n=20
+
+Hypotheses
+  H7 -> does not hold for no arm A model
+  H8, H1: no new-family check runs
+  H8c (MI350X) hybrid trained with batches 1 and 2 against InferenceX alone: -22.4 (-33.5, -16.7), n=20 -> holds
+  H1c (MI350X) roofline TPOT with one run: 21.7% -> does not hold
+
+FP8 against BF16, Qwen3-32B on one H100 SXM (median share of the bound; median error of the hybrid trained on InferenceX)

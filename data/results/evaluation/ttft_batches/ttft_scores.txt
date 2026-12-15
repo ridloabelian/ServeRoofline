@@ -1,0 +1,170 @@
+Median time to first token and end-to-end latency on ServeRoofline-Bench, median absolute percentage error.
+A cell with fewer than 10 runs gives its range.
+
+Batch 1, 1k prompts: 160 runs; queued 1; measured TTFT below the floor 0
+  method                                                   TTFT    TTFT, one run             E2EL    E2EL, one run
+  floor                                           76.7 (n=160)     9.8 (n=144)    38.7 (n=160)     7.9 (n=144)
+  correction hybrid                               76.9 (n=160)    14.8 (n=144)    34.8 (n=160)     8.1 (n=144)
+  correction hybrid, 26 features                  99.4 (n=160)    10.9 (n=144)    34.7 (n=160)     8.1 (n=144)
+  direct hybrid                                   33.2 (n=160)    12.1 (n=144)
+  median efficiency                              115.0 (n=160)     9.8 (n=144)
+  wattgpu                                        326.3 (n=160)    31.0 (n=144)
+  wattgpu notebook                                57.3 (n=160)     8.8 (n=144)
+  correction hybrid, with batches 1 and 2                                                                         
+  genz prefill                                    77.3 (n= 40)     7.9 (n= 36)
+  peak scaling                                    52.7 (n= 28)     6.7 (n= 24)
+
+Batch 1, 8k prompts: 112 runs; queued 4; measured TTFT below the floor 0
+  method                                                   TTFT    TTFT, one run             E2EL    E2EL, one run
+  floor                                           70.7 (n=112)    29.5 (n=112)    41.0 (n=112)    13.2 (n=112)
+  correction hybrid                              107.5 (n=112)    34.8 (n=112)    45.8 (n=112)    10.5 (n=112)
+  correction hybrid, 26 features                 188.8 (n=112)    43.4 (n=112)    49.5 (n=112)    12.1 (n=112)
+  direct hybrid                                   53.7 (n=112)    44.2 (n=112)
+  median efficiency                              170.9 (n=112)    29.5 (n=112)
+  wattgpu                                         67.8 (n=112)   139.5 (n=112)
+  wattgpu notebook                                64.4 (n=112)    44.0 (n=112)
+  correction hybrid, with batches 1 and 2                                                                         
+  genz prefill                                    71.6 (n= 28)    27.7 (n= 28)
+  peak scaling                                    37.0 (n= 20)    32.9 (n= 20)
+
+Batch 2, 1k prompts: 153 runs; queued 13; measured TTFT below the floor 0
+  method                                                   TTFT    TTFT, one run             E2EL    E2EL, one run
+  floor                                           78.6 (n=153)    15.0 (n=138)    27.3 (n=153)     3.6 (n=138)
+  correction hybrid                               55.9 (n=153)    18.9 (n=138)    38.4 (n=153)     4.0 (n=138)
+  correction hybrid, 26 features                  91.6 (n=153)    19.3 (n=138)    39.3 (n=153)     4.1 (n=138)
+  direct hybrid                                   53.4 (n=153)    16.1 (n=138)
+  median efficiency                               99.9 (n=153)    15.0 (n=138)
+  wattgpu                                        457.2 (n=153)    95.4 (n=138)
+  wattgpu notebook                                99.8 (n=153)    17.0 (n=138)
+  correction hybrid, with batches 1 and 2                                                                         
+  genz prefill                                    74.8 (n= 29)    18.9 (n= 26)
+  peak scaling                                   4.2- 99.3 (n=6)   4.2- 99.4 (n=5)
+
+Batch 2, 8k prompts: 105 runs; queued 24; measured TTFT below the floor 0
+  method                                                   TTFT    TTFT, one run             E2EL    E2EL, one run
+  floor                                           65.1 (n=105)    74.0 (n=105)    29.1 (n=105)     9.1 (n=105)
+  correction hybrid                               71.2 (n=105)    40.8 (n=105)    47.9 (n=105)     9.7 (n=105)
+  correction hybrid, 26 features                 102.4 (n=105)    48.6 (n=105)    53.2 (n=105)    10.1 (n=105)
+  direct hybrid                                   69.6 (n=105)    48.6 (n=105)
+  median efficiency                              222.7 (n=105)    74.0 (n=105)
+  wattgpu                                        114.2 (n=105)   162.6 (n=105)
+  wattgpu notebook                                93.4 (n=105)    50.8 (n=105)
+  correction hybrid, with batches 1 and 2                                                                         
+  genz prefill                                    46.1 (n= 21)    92.1 (n= 21)
+  peak scaling                                   3.2- 99.7 (n=5)   7.9- 99.7 (n=5)
+
+Batch 3, 1k prompts: 36 runs; queued 11; measured TTFT below the floor 0
+  method                                                   TTFT    TTFT, one run             E2EL    E2EL, one run
+  floor                                           66.2 (n= 36)    45.7 (n= 27)    22.0 (n= 36)     8.3 (n= 27)
+  correction hybrid                              110.4 (n= 36)    31.7 (n= 27)    59.1 (n= 36)     7.5 (n= 27)
+  correction hybrid, 26 features                 139.2 (n= 36)    40.0 (n= 27)    57.2 (n= 36)     8.8 (n= 27)
+  direct hybrid                                   89.1 (n= 36)    41.1 (n= 27)
+  median efficiency                              211.9 (n= 36)    45.7 (n= 27)
+  wattgpu                                        251.2 (n= 36)   107.7 (n= 27)
+  wattgpu notebook                                98.3 (n= 36)    35.1 (n= 27)
+  correction hybrid, with batches 1 and 2         53.6 (n= 36)    17.0 (n= 27)    11.0 (n= 36)     8.0 (n= 27)
+  genz prefill                                    60.7 (n= 12)   8.6- 99.8 (n=9)
+  peak scaling                                    99.8 (n= 36)    50.8 (n= 27)
+
+Batch 3, 8k prompts: 27 runs; queued 17; measured TTFT below the floor 0
+  method                                                   TTFT    TTFT, one run             E2EL    E2EL, one run
+  floor                                           99.0 (n= 27)    96.2 (n= 27)    57.4 (n= 27)    45.0 (n= 27)
+  correction hybrid                               80.1 (n= 27)    62.3 (n= 27)    68.5 (n= 27)    31.6 (n= 27)
+  correction hybrid, 26 features                  98.7 (n= 27)    96.3 (n= 27)    76.9 (n= 27)    38.1 (n= 27)
+  direct hybrid                                   98.6 (n= 27)    98.9 (n= 27)
+  median efficiency                               98.6 (n= 27)    96.2 (n= 27)
+  wattgpu                                         97.2 (n= 27)   103.8 (n= 27)
+  wattgpu notebook                                96.9 (n= 27)    98.9 (n= 27)
+  correction hybrid, with batches 1 and 2         69.3 (n= 27)    61.0 (n= 27)    36.1 (n= 27)    37.6 (n= 27)
+  genz prefill                                  10.9- 99.9 (n=9)  66.2- 99.8 (n=9)
+  peak scaling                                    90.0 (n= 27)    75.2 (n= 27)
+
+Batch 4, 1k prompts: 64 runs; queued 4; measured TTFT below the floor 0
+  method                                                   TTFT    TTFT, one run             E2EL    E2EL, one run
+  floor                                           84.7 (n= 64)    23.0 (n= 48)    42.0 (n= 64)    10.7 (n= 48)
+  correction hybrid                               47.1 (n= 64)    21.9 (n= 48)    36.5 (n= 64)     7.6 (n= 48)
+  correction hybrid, 26 features                  48.4 (n= 64)    22.7 (n= 48)    34.2 (n= 64)     8.7 (n= 48)
+  direct hybrid                                   57.1 (n= 64)    23.8 (n= 48)
+  median efficiency                               83.3 (n= 64)    23.0 (n= 48)
+  wattgpu                                        679.0 (n= 64)   180.1 (n= 48)
+  wattgpu notebook                               109.7 (n= 64)    24.8 (n= 48)
+  correction hybrid, with batches 1 and 2         33.1 (n= 64)    14.2 (n= 48)    13.0 (n= 64)    12.0 (n= 48)
+  genz prefill                                                                  
+  peak scaling                                    39.7 (n= 12)   1.7-4972.8 (n=9)
+
+Batch 4, 8k prompts: 48 runs; queued 9; measured TTFT below the floor 0
+  method                                                   TTFT    TTFT, one run             E2EL    E2EL, one run
+  floor                                           85.2 (n= 48)    59.4 (n= 48)    51.7 (n= 48)    20.4 (n= 48)
+  correction hybrid                               68.4 (n= 48)    52.4 (n= 48)    41.4 (n= 48)    14.3 (n= 48)
+  correction hybrid, 26 features                  81.0 (n= 48)    66.4 (n= 48)    47.4 (n= 48)    15.3 (n= 48)
+  direct hybrid                                   53.8 (n= 48)    58.7 (n= 48)
+  median efficiency                               95.8 (n= 48)    59.4 (n= 48)
+  wattgpu                                        123.3 (n= 48)   114.7 (n= 48)
+  wattgpu notebook                                60.6 (n= 48)    55.3 (n= 48)
+  correction hybrid, with batches 1 and 2         61.7 (n= 48)    34.7 (n= 48)    30.9 (n= 48)    18.0 (n= 48)
+  genz prefill                                                                  
+  peak scaling                                  14.2-6282.5 (n=9)  10.6-4731.4 (n=9)
+
+Batch 5, 1k prompts: 28 runs; queued 2; measured TTFT below the floor 0
+  method                                                   TTFT    TTFT, one run             E2EL    E2EL, one run
+  floor                                           78.9 (n= 28)    17.2 (n= 21)    31.4 (n= 28)     4.0 (n= 21)
+  correction hybrid                               92.2 (n= 28)    22.4 (n= 21)    41.8 (n= 28)     8.5 (n= 21)
+  correction hybrid, 26 features                  99.7 (n= 28)    26.1 (n= 21)    42.3 (n= 28)     8.4 (n= 21)
+  direct hybrid                                   99.4 (n= 28)    17.9 (n= 21)
+  median efficiency                              113.1 (n= 28)    17.2 (n= 21)
+  wattgpu                                       1303.3 (n= 28)   101.7 (n= 21)
+  wattgpu notebook                               398.6 (n= 28)    40.7 (n= 21)
+  correction hybrid, with batches 1 and 2         49.8 (n= 28)    18.7 (n= 21)     3.9 (n= 28)     3.9 (n= 21)
+  genz prefill                                  65.4- 81.2 (n=8)   6.7- 29.8 (n=6)
+  peak scaling                                    23.4 (n= 12)   2.4- 36.2 (n=9)
+
+Batch 5, 8k prompts: 21 runs; queued 6; measured TTFT below the floor 0
+  method                                                   TTFT    TTFT, one run             E2EL    E2EL, one run
+  floor                                           79.3 (n= 21)    90.6 (n= 21)    30.1 (n= 21)    10.9 (n= 21)
+  correction hybrid                               68.4 (n= 21)    49.1 (n= 21)    51.7 (n= 21)     7.5 (n= 21)
+  correction hybrid, 26 features                  97.9 (n= 21)    37.3 (n= 21)    54.6 (n= 21)     8.5 (n= 21)
+  direct hybrid                                   58.6 (n= 21)    59.9 (n= 21)
+  median efficiency                              105.2 (n= 21)    90.6 (n= 21)
+  wattgpu                                        153.1 (n= 21)   128.0 (n= 21)
+  wattgpu notebook                                99.5 (n= 21)    69.1 (n= 21)
+  correction hybrid, with batches 1 and 2         23.8 (n= 21)    22.8 (n= 21)     4.9 (n= 21)     4.7 (n= 21)
+  genz prefill                                  36.9- 97.2 (n=6)  72.7-135.6 (n=6)
+  peak scaling                                   0.9-1247.3 (n=9)  19.7-1686.1 (n=9)
+
+Batch reference, 1k prompts: 44 runs; queued 0; measured TTFT below the floor 0
+  method                                                   TTFT    TTFT, one run             E2EL    E2EL, one run
+  floor                                           72.3 (n= 44)    22.8 (n= 33)    32.7 (n= 44)     3.3 (n= 33)
+  correction hybrid                               60.6 (n= 44)    26.8 (n= 33)    40.6 (n= 44)     5.5 (n= 33)
+  correction hybrid, 26 features                  81.3 (n= 44)    24.9 (n= 33)    41.2 (n= 44)     5.3 (n= 33)
+  direct hybrid                                   42.4 (n= 44)    22.6 (n= 33)
+  median efficiency                              156.0 (n= 44)    22.8 (n= 33)
+  wattgpu                                        380.3 (n= 44)   646.5 (n= 33)
+  wattgpu notebook                                88.3 (n= 44)    19.4 (n= 33)
+  correction hybrid, with batches 1 and 2         21.3 (n= 44)    11.8 (n= 33)     6.4 (n= 44)     3.9 (n= 33)
+  genz prefill                                  44.2- 80.9 (n=8)   4.0- 53.7 (n=6)
+  peak scaling                                    31.2 (n= 40)    13.4 (n= 30)
+
+Batch reference, 8k prompts: 33 runs; queued 9; measured TTFT below the floor 0
+  method                                                   TTFT    TTFT, one run             E2EL    E2EL, one run
+  floor                                           56.1 (n= 33)    81.5 (n= 33)    27.6 (n= 33)    11.5 (n= 33)
+  correction hybrid                               97.9 (n= 33)    39.8 (n= 33)    54.9 (n= 33)     8.9 (n= 33)
+  correction hybrid, 26 features                 196.9 (n= 33)    73.2 (n= 33)    60.6 (n= 33)    10.4 (n= 33)
+  direct hybrid                                   63.9 (n= 33)    38.7 (n= 33)
+  median efficiency                              305.5 (n= 33)    81.5 (n= 33)
+  wattgpu                                        112.6 (n= 33)   195.2 (n= 33)
+  wattgpu notebook                                52.1 (n= 33)    50.0 (n= 33)
+  correction hybrid, with batches 1 and 2         18.6 (n= 33)    13.6 (n= 33)     4.5 (n= 33)     6.0 (n= 33)
+  genz prefill                                  15.0- 94.1 (n=6)  42.2-123.5 (n=6)
+  peak scaling                                    61.1 (n= 30)    28.2 (n= 30)
+
+Queued runs of every batch, pooled: 100
+  floor                                           99.6 (n=100)
+  correction hybrid                               66.5 (n=100)
+  correction hybrid, 26 features                  96.9 (n=100)
+  direct hybrid                                   98.9 (n=100)
+  median efficiency                               95.8 (n=100)
+  wattgpu                                         97.2 (n=100)
+  wattgpu notebook                                98.7 (n=100)
+  correction hybrid, with batches 1 and 2         76.6 (n= 58)
+  genz prefill                                    99.4 (n= 27)
+  peak scaling                                    98.1 (n= 50)

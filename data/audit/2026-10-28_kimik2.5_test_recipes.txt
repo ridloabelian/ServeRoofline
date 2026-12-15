@@ -1,0 +1,105 @@
+run 23509758624 commit 79ea3651a b200 vllm int4: ['benchmarks/single_node/kimik2.5_int4_b200.sh']
+    79ea3651a_benchmarks__single_node__kimik2.5_int4_b200.sh:34: --gpu-memory-utilization 0.95 \
+    79ea3651a_benchmarks__single_node__kimik2.5_int4_b200.sh:37: --max-num-seqs $CONC \
+    79ea3651a_benchmarks__single_node__kimik2.5_int4_b200.sh:53: --model "$MODEL" \
+run 23637554623 commit 02770ff4a mi325x vllm int4: ['benchmarks/single_node/kimik2.5_int4_mi325x.sh']
+    02770ff4a_benchmarks__single_node__kimik2.5_int4_mi325x.sh:39: --gpu-memory-utilization 0.95 \
+    02770ff4a_benchmarks__single_node__kimik2.5_int4_mi325x.sh:41: --block-size=64 \
+    02770ff4a_benchmarks__single_node__kimik2.5_int4_mi325x.sh:43: --max-num-seqs 256 \
+    02770ff4a_benchmarks__single_node__kimik2.5_int4_mi325x.sh:52: --model "$MODEL" \
+run 23669977901 commit 79a42e20a b200 vllm fp4: ['benchmarks/single_node/kimik2.5_fp4_b200.sh']
+    79a42e20a_benchmarks__single_node__kimik2.5_fp4_b200.sh:35: --gpu-memory-utilization 0.90 \
+    79a42e20a_benchmarks__single_node__kimik2.5_fp4_b200.sh:37: --max-num-seqs $CONC \
+    79a42e20a_benchmarks__single_node__kimik2.5_fp4_b200.sh:52: --model "$MODEL" \
+run 23669977901 commit 79a42e20a h200 vllm int4: ['benchmarks/single_node/kimik2.5_int4_h200.sh']
+    79a42e20a_benchmarks__single_node__kimik2.5_int4_h200.sh:35: --gpu-memory-utilization 0.95 \
+    79a42e20a_benchmarks__single_node__kimik2.5_int4_h200.sh:38: --max-num-seqs $CONC \
+    79a42e20a_benchmarks__single_node__kimik2.5_int4_h200.sh:54: --model "$MODEL" \
+run 23669977901 commit 79a42e20a mi355x vllm fp4: ['benchmarks/single_node/kimik2.5_fp4_mi355x.sh']
+    79a42e20a_benchmarks__single_node__kimik2.5_fp4_mi355x.sh:53: EP=" --enable-expert-parallel"
+    79a42e20a_benchmarks__single_node__kimik2.5_fp4_mi355x.sh:68: --gpu-memory-utilization 0.90 \
+    79a42e20a_benchmarks__single_node__kimik2.5_fp4_mi355x.sh:70: --block-size=1 \
+    79a42e20a_benchmarks__single_node__kimik2.5_fp4_mi355x.sh:82: --model "$MODEL" \
+run 23669977901 commit 79a42e20a mi355x vllm int4: ['benchmarks/single_node/kimik2.5_int4_mi355x.sh']
+    79a42e20a_benchmarks__single_node__kimik2.5_int4_mi355x.sh:36: --gpu-memory-utilization 0.95 \
+    79a42e20a_benchmarks__single_node__kimik2.5_int4_mi355x.sh:38: --block-size=64 \
+    79a42e20a_benchmarks__single_node__kimik2.5_int4_mi355x.sh:41: --max-num-seqs 256 \
+    79a42e20a_benchmarks__single_node__kimik2.5_int4_mi355x.sh:50: --model "$MODEL" \
+run 25984994682 commit d2819bd1a mi300x vllm int4: ['benchmarks/single_node/kimik2.5_int4_mi300x.sh']
+    d2819bd1a_benchmarks__single_node__kimik2.5_int4_mi300x.sh:43: --gpu-memory-utilization 0.95 \
+    d2819bd1a_benchmarks__single_node__kimik2.5_int4_mi300x.sh:45: --block-size=64 \
+    d2819bd1a_benchmarks__single_node__kimik2.5_int4_mi300x.sh:48: --max-num-seqs 256 \
+    d2819bd1a_benchmarks__single_node__kimik2.5_int4_mi300x.sh:57: --model "$MODEL" \
+run 26010694652 commit 0538c37c7 mi325x vllm int4: ['benchmarks/single_node/kimik2.5_int4_mi325x.sh']
+    0538c37c7_benchmarks__single_node__kimik2.5_int4_mi325x.sh:43: --gpu-memory-utilization 0.95 \
+    0538c37c7_benchmarks__single_node__kimik2.5_int4_mi325x.sh:45: --block-size=64 \
+    0538c37c7_benchmarks__single_node__kimik2.5_int4_mi325x.sh:48: --max-num-seqs 256 \
+    0538c37c7_benchmarks__single_node__kimik2.5_int4_mi325x.sh:57: --model "$MODEL" \
+run 26696219581 commit 5856170f7 h200 vllm int4: ['benchmarks/single_node/kimik2.5_int4_h200.sh']
+    5856170f7_benchmarks__single_node__kimik2.5_int4_h200.sh:40: --gpu-memory-utilization 0.95 \
+    5856170f7_benchmarks__single_node__kimik2.5_int4_h200.sh:43: --max-num-seqs $CONC \
+    5856170f7_benchmarks__single_node__kimik2.5_int4_h200.sh:58: --model "$MODEL" \
+run 27045004683 commit 0b74ce3fb b300 vllm fp4: ['benchmarks/single_node/fixed_seq_len/kimik2.5_fp4_b300.sh']
+    0b74ce3fb_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_b300.sh:53: --gpu-memory-utilization 0.90 \
+    0b74ce3fb_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_b300.sh:55: --max-num-seqs $CONC \
+    0b74ce3fb_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_b300.sh:70: --model "$MODEL" \
+run 27046359129 commit 5bc960051 b200 vllm fp4: ['benchmarks/single_node/fixed_seq_len/kimik2.5_fp4_b200.sh']
+    5bc960051_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_b200.sh:45: --gpu-memory-utilization 0.90 \
+    5bc960051_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_b200.sh:47: --max-num-seqs $CONC \
+    5bc960051_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_b200.sh:51: --kv-cache-dtype fp8 \
+    5bc960051_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_b200.sh:53: --max-num-batched-tokens "$((ISL * 2 ))" \
+    5bc960051_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_b200.sh:65: --model "$MODEL" \
+run 28720095124 commit 62627475e b300 vllm int4: ['benchmarks/single_node/fixed_seq_len/kimik2.5_int4_b300.sh']
+    62627475e_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_b300.sh:52: --gpu-memory-utilization 0.95 \
+    62627475e_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_b300.sh:55: --max-num-seqs $CONC \
+    62627475e_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_b300.sh:70: --model "$MODEL" \
+run 28720101205 commit 033a162ca b200 vllm int4: ['benchmarks/single_node/fixed_seq_len/kimik2.5_int4_b200.sh']
+    033a162ca_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_b200.sh:37: --gpu-memory-utilization 0.95 \
+    033a162ca_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_b200.sh:40: --max-num-seqs $CONC \
+    033a162ca_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_b200.sh:55: --model "$MODEL" \
+run 28720103583 commit a815e386d mi355x vllm fp4: ['benchmarks/single_node/fixed_seq_len/kimik2.5_fp4_mi355x.sh']
+    a815e386d_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_mi355x.sh:57: EP=" --enable-expert-parallel"
+    a815e386d_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_mi355x.sh:72: --gpu-memory-utilization 0.90 \
+    a815e386d_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_mi355x.sh:74: --block-size=1 \
+    a815e386d_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_mi355x.sh:86: --model "$MODEL" \
+run 28720109642 commit b5fb27f26 mi355x vllm int4: ['benchmarks/single_node/fixed_seq_len/kimik2.5_int4_mi355x.sh']
+    b5fb27f26_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_mi355x.sh:39: --gpu-memory-utilization 0.95 \
+    b5fb27f26_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_mi355x.sh:41: --block-size=64 \
+    b5fb27f26_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_mi355x.sh:44: --max-num-seqs 256 \
+    b5fb27f26_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_mi355x.sh:55: --model "$MODEL" \
+run 29068018278 commit 0ed7267ab mi355x atom fp4: ['benchmarks/single_node/fixed_seq_len/kimik2.5_fp4_mi355x_atom.sh']
+    0ed7267ab_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_mi355x_atom.sh:38: EP=" --enable-expert-parallel"
+    0ed7267ab_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_mi355x_atom.sh:49: --model $MODEL \
+    0ed7267ab_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_mi355x_atom.sh:53: --kv_cache_dtype fp8 $CALCULATED_MAX_MODEL_LEN $EP \
+    0ed7267ab_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_mi355x_atom.sh:64: --model "$MODEL" \
+run 29650514816 commit 62a18cd75 b200 vllm int4: ['benchmarks/single_node/fixed_seq_len/kimik2.5_int4_b200.sh']
+    62a18cd75_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_b200.sh:37: --gpu-memory-utilization 0.95 \
+    62a18cd75_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_b200.sh:40: --max-num-seqs $CONC \
+    62a18cd75_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_b200.sh:55: --model "$MODEL" \
+run 29650514816 commit 62a18cd75 b300 vllm int4: ['benchmarks/single_node/fixed_seq_len/kimik2.5_int4_b300.sh']
+    62a18cd75_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_b300.sh:52: --gpu-memory-utilization 0.95 \
+    62a18cd75_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_b300.sh:55: --max-num-seqs $CONC \
+    62a18cd75_benchmarks__single_node__fixed_seq_len__kimik2.5_int4_b300.sh:70: --model "$MODEL" \
+run 29953041481 commit 45c658415 mi355x vllm fp4: ['benchmarks/single_node/fixed_seq_len/kimik2.5_fp4_mi355x.sh']
+    45c658415_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_mi355x.sh:67: EP=" --enable-expert-parallel"
+    45c658415_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_mi355x.sh:79: --gpu-memory-utilization 0.85 \
+    45c658415_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_mi355x.sh:81: --kv-cache-dtype fp8 \
+    45c658415_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_mi355x.sh:82: --block-size 16 \
+    45c658415_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_mi355x.sh:83: --max-num-batched-tokens 16384 \
+    45c658415_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_mi355x.sh:84: --max-num-seqs 512 \
+    45c658415_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_mi355x.sh:96: --model "$MODEL" \
+run 31147925932 commit 11b75f153 b200 vllm fp4: ['benchmarks/single_node/fixed_seq_len/kimik2.5_fp4_b200.sh']
+    11b75f153_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_b200.sh:26: EP_ARGS=(--enable-expert-parallel)
+    11b75f153_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_b200.sh:63: --gpu-memory-utilization "$GMU" \
+    11b75f153_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_b200.sh:65: --max-num-seqs $CONC \
+    11b75f153_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_b200.sh:69: --kv-cache-dtype fp8 \
+    11b75f153_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_b200.sh:72: --attention-config '{"mla_prefill_backend":"FLASHINFER","use_prefill_query_quantization":true}' \
+    11b75f153_benchmarks__single_node__fixed_seq_len__kimik2.5_fp4_b200.sh:85: --model "$MODEL" \
+run 31148296509 commit 3b6a21fdc b300 vllm fp4: ['benchmarks/single_node/speedbench/kimik2.5_fp4_b300_vllm.sh']
+    3b6a21fdc_benchmarks__single_node__speedbench__kimik2.5_fp4_b300_vllm.sh:40: MODEL="${MODEL:?MODEL env var required (e.g. moonshotai/Kimi-K2.5-NVFP4)}"
+    3b6a21fdc_benchmarks__single_node__speedbench__kimik2.5_fp4_b300_vllm.sh:41: SERVE_MODEL="${MODEL_PATH:-$MODEL}"
+    3b6a21fdc_benchmarks__single_node__speedbench__kimik2.5_fp4_b300_vllm.sh:48: DRAFT_MODEL="lightseekorg/kimi-k2.5-eagle3-mla"
+    3b6a21fdc_benchmarks__single_node__speedbench__kimik2.5_fp4_b300_vllm.sh:205: EP_ARGS=(--enable-expert-parallel)
+    3b6a21fdc_benchmarks__single_node__speedbench__kimik2.5_fp4_b300_vllm.sh:273: --kv-cache-dtype fp8
+    3b6a21fdc_benchmarks__single_node__speedbench__kimik2.5_fp4_b300_vllm.sh:281: --gpu-memory-utilization "$GPU_MEM_UTIL"
+    3b6a21fdc_benchmarks__single_node__speedbench__kimik2.5_fp4_b300_vllm.sh:302: --model "$SERVE_MODEL" \

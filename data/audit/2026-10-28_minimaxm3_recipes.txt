@@ -1,0 +1,177 @@
+run 27513434236 commit e3e3f0716 h100 vllm fp8: ['benchmarks/single_node/fixed_seq_len/minimaxm3_fp8_h100.sh', 'benchmarks/single_node/fixed_seq_len/minimaxm3_fp8_h100_mtp.sh']
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h100.sh:57: PARALLEL_ARGS="--tensor-parallel-size=1 --data-parallel-size=$TP --enable-expert-parallel"
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h100.sh:59: PARALLEL_ARGS="--tensor-parallel-size=$TP --enable-expert-parallel"
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h100.sh:96: --gpu-memory-utilization $GMU \
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h100.sh:98: --block-size 128 \
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h100.sh:101: --max-num-batched-tokens "$((ISL * 2 ))" \
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h100.sh:111: --model "$MODEL" \
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h100_mtp.sh:33: DRAFT_MODEL="Inferact/MiniMax-M3-EAGLE3"
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h100_mtp.sh:72: PARALLEL_ARGS="--tensor-parallel-size=1 --data-parallel-size=$TP --enable-expert-parallel"
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h100_mtp.sh:74: PARALLEL_ARGS="--tensor-parallel-size=$TP --enable-expert-parallel"
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h100_mtp.sh:116: --gpu-memory-utilization $GMU \
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h100_mtp.sh:118: --block-size 128 \
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h100_mtp.sh:121: --max-num-batched-tokens "$((ISL * 2 ))" \
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h100_mtp.sh:136: --model "$MODEL" \
+run 27513434236 commit e3e3f0716 h200 vllm fp8: ['benchmarks/single_node/fixed_seq_len/minimaxm3_fp8_h200.sh', 'benchmarks/single_node/fixed_seq_len/minimaxm3_fp8_h200_mtp.sh']
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h200.sh:57: PARALLEL_ARGS="--tensor-parallel-size=1 --data-parallel-size=$TP --enable-expert-parallel"
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h200.sh:59: PARALLEL_ARGS="--tensor-parallel-size=$TP --enable-expert-parallel"
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h200.sh:81: --gpu-memory-utilization 0.90 \
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h200.sh:83: --block-size 128 \
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h200.sh:86: --max-num-batched-tokens "$((ISL * 2 ))" \
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h200.sh:96: --model "$MODEL" \
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h200_mtp.sh:32: DRAFT_MODEL="Inferact/MiniMax-M3-EAGLE3"
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h200_mtp.sh:71: PARALLEL_ARGS="--tensor-parallel-size=1 --data-parallel-size=$TP --enable-expert-parallel"
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h200_mtp.sh:73: PARALLEL_ARGS="--tensor-parallel-size=$TP --enable-expert-parallel"
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h200_mtp.sh:99: --gpu-memory-utilization 0.90 \
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h200_mtp.sh:101: --block-size 128 \
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h200_mtp.sh:104: --max-num-batched-tokens "$((ISL * 2 ))" \
+    e3e3f0716_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_h200_mtp.sh:119: --model "$MODEL" \
+run 27805371252 commit 8621edff9 b200 vllm fp8: ['benchmarks/single_node/fixed_seq_len/minimaxm3_fp8_b200.sh', 'benchmarks/single_node/fixed_seq_len/minimaxm3_fp8_b200_mtp.sh']
+    8621edff9_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200.sh:77: PARALLEL_ARGS="--tensor-parallel-size=1 --data-parallel-size=$TP --enable-expert-parallel"
+    8621edff9_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200.sh:79: PARALLEL_ARGS="--tensor-parallel-size=$TP --enable-expert-parallel"
+    8621edff9_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200.sh:94: --gpu-memory-utilization 0.90 \
+    8621edff9_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200.sh:96: --block-size 128 \
+    8621edff9_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200.sh:99: --kv-cache-dtype fp8 \
+    8621edff9_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200.sh:102: --max-num-batched-tokens "$((ISL * 2 ))" \
+    8621edff9_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200.sh:112: --model "$MODEL" \
+    8621edff9_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200_mtp.sh:34: DRAFT_MODEL="Inferact/MiniMax-M3-EAGLE3"
+    8621edff9_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200_mtp.sh:67: PARALLEL_ARGS="--tensor-parallel-size=1 --data-parallel-size=$TP --enable-expert-parallel"
+    8621edff9_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200_mtp.sh:69: PARALLEL_ARGS="--tensor-parallel-size=$TP --enable-expert-parallel"
+    8621edff9_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200_mtp.sh:87: --gpu-memory-utilization 0.90 \
+    8621edff9_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200_mtp.sh:89: --block-size 128 \
+    8621edff9_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200_mtp.sh:92: --max-num-batched-tokens "$((ISL * 2 ))" \
+    8621edff9_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200_mtp.sh:107: --model "$MODEL" \
+run 28604484366 commit 317de36ba b200 vllm fp4: ['benchmarks/single_node/fixed_seq_len/minimaxm3_fp4_b200.sh', 'benchmarks/single_node/fixed_seq_len/minimaxm3_fp4_b200_mtp.sh']
+    317de36ba_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200.sh:39: PARALLEL_ARGS="--tensor-parallel-size=1 --data-parallel-size=$TP --enable-expert-parallel"
+    317de36ba_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200.sh:41: PARALLEL_ARGS="--tensor-parallel-size=$TP --enable-expert-parallel"
+    317de36ba_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200.sh:55: --gpu-memory-utilization 0.95 \
+    317de36ba_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200.sh:57: --kv-cache-dtype fp8 \
+    317de36ba_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200.sh:58: --block-size 128 \
+    317de36ba_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200.sh:61: --max-num-batched-tokens "$((ISL * 2 ))" \
+    317de36ba_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200.sh:70: --model "$MODEL" \
+    317de36ba_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200_mtp.sh:23: DRAFT_MODEL="Inferact/MiniMax-M3-EAGLE3"
+    317de36ba_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200_mtp.sh:52: PARALLEL_ARGS="--tensor-parallel-size=1 --data-parallel-size=$TP --enable-expert-parallel"
+    317de36ba_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200_mtp.sh:54: PARALLEL_ARGS="--tensor-parallel-size=$TP --enable-expert-parallel"
+    317de36ba_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200_mtp.sh:71: --gpu-memory-utilization 0.90 \
+    317de36ba_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200_mtp.sh:73: --block-size 128 \
+    317de36ba_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200_mtp.sh:76: --max-num-batched-tokens "$((ISL * 2 ))" \
+    317de36ba_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200_mtp.sh:88: --model "$MODEL" \
+run 28646817197 commit 6506d10f4 mi355x atom fp4: ['benchmarks/single_node/fixed_seq_len/minimaxm3_fp4_mi355x_atom.sh', 'benchmarks/single_node/fixed_seq_len/minimaxm3_fp4_mi355x_atom_mtp.sh']
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom.sh:27: PARALLEL_ARGS=(-tp "$TP" --enable-expert-parallel --enable-dp-attention )
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom.sh:29: PARALLEL_ARGS=(-tp "$TP" --enable-dp-attention )
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom.sh:47: --model $MODEL \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom.sh:52: --block-size 128 \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom.sh:53: --gpu-memory-utilization $MEM_FRAC_STATIC \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom.sh:55: --max-num-batched-tokens $MAX_NUM_BATCHED_TOKENS \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom.sh:56: --max-num-seqs $MAX_NUM_SEQS \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom.sh:57: --kv_cache_dtype fp8 \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom.sh:69: --model "$MODEL" \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom_mtp.sh:27: PARALLEL_ARGS=(-tp "$TP" --enable-expert-parallel --enable-dp-attention )
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom_mtp.sh:29: PARALLEL_ARGS=(-tp "$TP" --enable-dp-attention )
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom_mtp.sh:47: --model $MODEL \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom_mtp.sh:52: --block-size 128 \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom_mtp.sh:53: --gpu-memory-utilization $MEM_FRAC_STATIC \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom_mtp.sh:55: --max-num-batched-tokens $MAX_NUM_BATCHED_TOKENS \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom_mtp.sh:56: --max-num-seqs $MAX_NUM_SEQS \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom_mtp.sh:57: --kv_cache_dtype fp8 \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_atom_mtp.sh:69: --model "$MODEL" \
+run 28646817197 commit 6506d10f4 mi355x atom fp8: ['benchmarks/single_node/fixed_seq_len/minimaxm3_fp8_mi355x_atom.sh', 'benchmarks/single_node/fixed_seq_len/minimaxm3_fp8_mi355x_atom_mtp.sh']
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom.sh:27: PARALLEL_ARGS=(-tp "$TP" --enable-expert-parallel --enable-dp-attention )
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom.sh:29: PARALLEL_ARGS=(-tp "$TP" --enable-dp-attention )
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom.sh:47: --model $MODEL \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom.sh:52: --block-size 128 \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom.sh:53: --gpu-memory-utilization $MEM_FRAC_STATIC \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom.sh:55: --max-num-batched-tokens $MAX_NUM_BATCHED_TOKENS \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom.sh:56: --max-num-seqs $MAX_NUM_SEQS \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom.sh:57: --kv_cache_dtype fp8 \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom.sh:69: --model "$MODEL" \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom_mtp.sh:27: PARALLEL_ARGS=(-tp "$TP" --enable-expert-parallel --enable-dp-attention )
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom_mtp.sh:29: PARALLEL_ARGS=(-tp "$TP" --enable-dp-attention )
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom_mtp.sh:47: --model $MODEL \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom_mtp.sh:52: --block-size 128 \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom_mtp.sh:53: --gpu-memory-utilization $MEM_FRAC_STATIC \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom_mtp.sh:55: --max-num-batched-tokens $MAX_NUM_BATCHED_TOKENS \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom_mtp.sh:56: --max-num-seqs $MAX_NUM_SEQS \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom_mtp.sh:57: --kv_cache_dtype fp8 \
+    6506d10f4_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_atom_mtp.sh:69: --model "$MODEL" \
+run 28818573150 commit d22dc4746 mi355x vllm fp4: ['benchmarks/single_node/fixed_seq_len/minimaxm3_fp4_mi355x_vllm.sh', 'benchmarks/single_node/fixed_seq_len/minimaxm3_fp4_mi355x_vllm_mtp.sh']
+    d22dc4746_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm.sh:61: --enable-expert-parallel
+    d22dc4746_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm.sh:64: PARALLEL_ARGS+=(--enable-expert-parallel)
+    d22dc4746_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm.sh:73: --block-size 128 \
+    d22dc4746_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm.sh:79: --kv-cache-dtype fp8 \
+    d22dc4746_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm.sh:88: --model "$MODEL" \
+    d22dc4746_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm_mtp.sh:23: DRAFT_MODEL="Inferact/MiniMax-M3-EAGLE3"
+    d22dc4746_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm_mtp.sh:61: --enable-expert-parallel
+    d22dc4746_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm_mtp.sh:64: PARALLEL_ARGS+=(--enable-expert-parallel)
+    d22dc4746_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm_mtp.sh:75: --block-size 128 \
+    d22dc4746_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm_mtp.sh:92: --model "$MODEL" \
+run 28849512251 commit 61b7b712c mi300x vllm fp8: ['benchmarks/single_node/fixed_seq_len/minimaxm3_fp8_mi300x.sh', 'benchmarks/single_node/fixed_seq_len/minimaxm3_fp8_mi300x_mtp.sh']
+    61b7b712c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi300x.sh:56: --enable-expert-parallel
+    61b7b712c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi300x.sh:59: PARALLEL_ARGS+=(--enable-expert-parallel)
+    61b7b712c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi300x.sh:67: --block-size 128 \
+    61b7b712c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi300x.sh:73: --max-num-batched-tokens 16384 \
+    61b7b712c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi300x.sh:82: --model "$MODEL" \
+    61b7b712c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi300x_mtp.sh:33: DRAFT_MODEL="Inferact/MiniMax-M3-EAGLE3"
+    61b7b712c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi300x_mtp.sh:63: --enable-expert-parallel
+    61b7b712c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi300x_mtp.sh:66: PARALLEL_ARGS+=(--enable-expert-parallel)
+    61b7b712c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi300x_mtp.sh:77: --block-size 128 \
+    61b7b712c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi300x_mtp.sh:78: --kv-cache-dtype fp8 \
+    61b7b712c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi300x_mtp.sh:96: --model "$MODEL" \
+run 29479669373 commit 735b3b5fd mi355x vllm fp8: ['benchmarks/single_node/fixed_seq_len/minimaxm3_fp8_mi355x.sh', 'benchmarks/single_node/fixed_seq_len/minimaxm3_fp8_mi355x_mtp.sh']
+    735b3b5fd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x.sh:88: --enable-expert-parallel
+    735b3b5fd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x.sh:91: PARALLEL_ARGS+=(--enable-expert-parallel)
+    735b3b5fd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x.sh:121: --block-size 128 \
+    735b3b5fd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x.sh:126: --max-num-batched-tokens "$MAX_NUM_BATCHED_TOKENS" \
+    735b3b5fd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x.sh:127: --kv-cache-dtype fp8 \
+    735b3b5fd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x.sh:138: --model "$MODEL" \
+    735b3b5fd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_mtp.sh:36: DRAFT_MODEL="${DRAFT_MODEL:-Inferact/MiniMax-M3-EAGLE3}"
+    735b3b5fd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_mtp.sh:73: --enable-expert-parallel
+    735b3b5fd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_mtp.sh:76: PARALLEL_ARGS+=(--enable-expert-parallel)
+    735b3b5fd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_mtp.sh:82: if printf '%s\n' "${PARALLEL_ARGS[@]}" | grep -qxF -- '--enable-expert-parallel'; then
+    735b3b5fd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_mtp.sh:186: --block-size 128 \
+    735b3b5fd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_mtp.sh:191: --max-num-batched-tokens "$MAX_NUM_BATCHED_TOKENS" \
+    735b3b5fd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_mtp.sh:192: --kv-cache-dtype fp8 \
+    735b3b5fd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_mi355x_mtp.sh:208: --model "$MODEL" \
+run 30208026609 commit 2ded36494 b200 vllm fp8: ['benchmarks/single_node/fixed_seq_len/minimaxm3_fp8_b200.sh', 'benchmarks/single_node/fixed_seq_len/minimaxm3_fp8_b200_mtp.sh']
+    2ded36494_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200.sh:44: PARALLEL_ARGS="--tensor-parallel-size=1 --data-parallel-size=$TP --enable-expert-parallel"
+    2ded36494_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200.sh:46: PARALLEL_ARGS="--tensor-parallel-size=$TP --enable-expert-parallel"
+    2ded36494_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200.sh:61: --gpu-memory-utilization 0.90 \
+    2ded36494_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200.sh:63: --block-size 128 \
+    2ded36494_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200.sh:66: --kv-cache-dtype fp8 \
+    2ded36494_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200.sh:69: --max-num-batched-tokens "$((ISL * 2 ))" \
+    2ded36494_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200.sh:79: --model "$MODEL" \
+    2ded36494_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200_mtp.sh:63: DRAFT_MODEL="Inferact/MiniMax-M3-EAGLE3"
+    2ded36494_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200_mtp.sh:96: PARALLEL_ARGS="--tensor-parallel-size=1 --data-parallel-size=$TP --enable-expert-parallel"
+    2ded36494_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200_mtp.sh:98: PARALLEL_ARGS="--tensor-parallel-size=$TP --enable-expert-parallel"
+    2ded36494_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200_mtp.sh:116: --gpu-memory-utilization 0.90 \
+    2ded36494_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200_mtp.sh:118: --block-size 128 \
+    2ded36494_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200_mtp.sh:121: --kv-cache-dtype fp8 \
+    2ded36494_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200_mtp.sh:124: --max-num-batched-tokens "$((ISL * 2 ))" \
+    2ded36494_benchmarks__single_node__fixed_seq_len__minimaxm3_fp8_b200_mtp.sh:139: --model "$MODEL" \
+run 30841588412 commit ab38a78dd b200 vllm fp4: ['benchmarks/single_node/fixed_seq_len/minimaxm3_fp4_b200.sh', 'benchmarks/single_node/fixed_seq_len/minimaxm3_fp4_b200_mtp.sh']
+    ab38a78dd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200.sh:37: PARALLEL_ARGS="--tensor-parallel-size=1 --data-parallel-size=$TP --enable-expert-parallel"
+    ab38a78dd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200.sh:39: PARALLEL_ARGS="--tensor-parallel-size=$TP --enable-expert-parallel"
+    ab38a78dd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200.sh:52: CONC_ARGS="--no-enable-chunked-prefill --attention_config.minimax_m3_msa_decode_backend cutlass"
+    ab38a78dd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200.sh:59: --gpu-memory-utilization 0.95 \
+    ab38a78dd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200.sh:61: --kv-cache-dtype fp8 \
+    ab38a78dd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200.sh:62: --block-size 128 \
+    ab38a78dd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200.sh:65: --max-num-batched-tokens "$((ISL * 2 ))" \
+    ab38a78dd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200.sh:75: --model "$MODEL" \
+    ab38a78dd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200_mtp.sh:23: DRAFT_MODEL="Inferact/MiniMax-M3-EAGLE3"
+    ab38a78dd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200_mtp.sh:52: PARALLEL_ARGS="--tensor-parallel-size=1 --data-parallel-size=$TP --enable-expert-parallel"
+    ab38a78dd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200_mtp.sh:54: PARALLEL_ARGS="--tensor-parallel-size=$TP --enable-expert-parallel"
+    ab38a78dd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200_mtp.sh:99: --gpu-memory-utilization 0.9 \
+    ab38a78dd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200_mtp.sh:101: --block-size 128 \
+    ab38a78dd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200_mtp.sh:104: --max-num-batched-tokens "$((ISL * 2 ))" \
+    ab38a78dd_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_b200_mtp.sh:116: --model "$MODEL" \
+run 30865586311 commit 32d8ec23c mi355x vllm fp4: ['benchmarks/single_node/fixed_seq_len/minimaxm3_fp4_mi355x_vllm.sh', 'benchmarks/single_node/fixed_seq_len/minimaxm3_fp4_mi355x_vllm_mtp.sh']
+    32d8ec23c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm.sh:61: --enable-expert-parallel
+    32d8ec23c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm.sh:64: PARALLEL_ARGS+=(--enable-expert-parallel)
+    32d8ec23c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm.sh:73: --block-size 128 \
+    32d8ec23c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm.sh:79: --kv-cache-dtype fp8 \
+    32d8ec23c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm.sh:88: --model "$MODEL" \
+    32d8ec23c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm_mtp.sh:23: DRAFT_MODEL="Inferact/MiniMax-M3-EAGLE3"
+    32d8ec23c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm_mtp.sh:61: --enable-expert-parallel
+    32d8ec23c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm_mtp.sh:64: PARALLEL_ARGS+=(--enable-expert-parallel)
+    32d8ec23c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm_mtp.sh:75: --block-size 128 \
+    32d8ec23c_benchmarks__single_node__fixed_seq_len__minimaxm3_fp4_mi355x_vllm_mtp.sh:92: --model "$MODEL" \

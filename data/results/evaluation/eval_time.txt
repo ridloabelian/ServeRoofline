@@ -1,0 +1,43 @@
+3286 runs, dates 2025-10-29 to 2026-10-22; train before each cut, score until the next
+
+cut 2026-03-01: train 818 (4 models, 6 GPUs), score 343 (165 with known model and GPU, 178 new)
+  roofline    all  27.1% p90   58.5%  known  28.7%  new  26.0%
+  correction  all  21.3% p90   50.7%  known  17.7%  new  25.6%
+  direct      all  28.0% p90   53.7%  known  23.4%  new  31.7%
+  boosting    all  19.9% p90   60.7%  known  19.8%  new  21.2%
+
+cut 2026-05-01: train 1161 (8 models, 6 GPUs), score 683 (584 with known model and GPU, 99 new)
+  roofline    all  25.4% p90   74.0%  known  23.9%  new  33.5%
+  correction  all  18.4% p90   53.7%  known  18.9%  new  15.2%
+  direct      all  15.8% p90   48.5%  known  16.6%  new  13.4%
+  boosting    all  21.1% p90   58.8%  known  21.9%  new  18.7%
+
+cut 2026-06-01: train 1844 (8 models, 7 GPUs), score 527 (260 with known model and GPU, 267 new)
+  roofline    all  16.1% p90   47.6%  known  14.1%  new  20.4%
+  correction  all  13.9% p90   40.1%  known  11.6%  new  16.5%
+  direct      all  13.4% p90   35.9%  known  12.5%  new  14.7%
+  boosting    all  14.2% p90   51.7%  known  12.3%  new  16.2%
+
+cut 2026-07-01: train 2371 (10 models, 7 GPUs), score 592 (592 with known model and GPU, 0 new)
+  roofline    all  27.2% p90   58.1%  known  27.2%  new   nan%
+  correction  all  13.8% p90   45.5%  known  13.8%  new   nan%
+  direct      all  14.9% p90   45.6%  known  14.9%  new   nan%
+  boosting    all  17.1% p90   47.9%  known  17.1%  new   nan%
+
+cut 2026-08-01: train 2963 (10 models, 7 GPUs), score 128 (128 with known model and GPU, 0 new)
+  roofline    all  32.4% p90   47.7%  known  32.4%  new   nan%
+  correction  all   8.4% p90   21.4%  known   8.4%  new   nan%
+  direct      all   6.8% p90   21.5%  known   6.8%  new   nan%
+  boosting    all  10.6% p90   23.3%  known  10.6%  new   nan%
+
+cut 2026-09-01: train 3091 (10 models, 7 GPUs), score 82 (82 with known model and GPU, 0 new)
+  roofline    all  20.5% p90   46.0%  known  20.5%  new   nan%
+  correction  all  11.3% p90   26.4%  known  11.3%  new   nan%
+  direct      all   8.4% p90   27.1%  known   8.4%  new   nan%
+  boosting    all  12.6% p90   27.2%  known  12.6%  new   nan%
+
+cut 2026-10-01: train 3173 (10 models, 7 GPUs), score 113 (113 with known model and GPU, 0 new)
+  roofline    all  21.5% p90   45.5%  known  21.5%  new   nan%
+  correction  all   5.6% p90   23.6%  known   5.6%  new   nan%
+  direct      all  10.8% p90   26.1%  known  10.8%  new   nan%
+  boosting    all   9.7% p90   21.7%  known   9.7%  new   nan%

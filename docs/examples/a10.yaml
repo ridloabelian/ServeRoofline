@@ -1,0 +1,7 @@
+name: A10
+memory_gb: 24
+bandwidth_gb_s: 600
+bf16_tflops: 125
+link_gb_s: 64
+vendor: nvidia
+tflops: dense

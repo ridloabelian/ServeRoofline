@@ -1,0 +1,30 @@
+run 18924448230 commit 9596d23d7 mi325x vllm fp8: ['benchmarks/70b_fp8_mi325x_docker.sh', 'benchmarks/70b_fp8_mi325x_slurm.sh']
+    9596d23d7_benchmarks__70b_fp8_mi325x_docker.sh:43: --gpu-memory-utilization=0.94 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_docker.sh:44: --dtype=float16 --kv-cache-dtype=fp8 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_docker.sh:48: --max-num-seqs=$CONC \
+    9596d23d7_benchmarks__70b_fp8_mi325x_docker.sh:49: --max-num-batched-tokens=131072 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_slurm.sh:54: --gpu-memory-utilization=0.94 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_slurm.sh:55: --dtype=float16 --kv-cache-dtype=fp8 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_slurm.sh:59: --max-num-seqs=$CONC \
+    9596d23d7_benchmarks__70b_fp8_mi325x_slurm.sh:60: --max-num-batched-tokens=131072 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_slurm.sh:78: --model $MODEL --backend vllm \
+run 18924487526 commit 9596d23d7 mi325x vllm fp8: ['benchmarks/70b_fp8_mi325x_docker.sh', 'benchmarks/70b_fp8_mi325x_slurm.sh']
+    9596d23d7_benchmarks__70b_fp8_mi325x_docker.sh:43: --gpu-memory-utilization=0.94 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_docker.sh:44: --dtype=float16 --kv-cache-dtype=fp8 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_docker.sh:48: --max-num-seqs=$CONC \
+    9596d23d7_benchmarks__70b_fp8_mi325x_docker.sh:49: --max-num-batched-tokens=131072 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_slurm.sh:54: --gpu-memory-utilization=0.94 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_slurm.sh:55: --dtype=float16 --kv-cache-dtype=fp8 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_slurm.sh:59: --max-num-seqs=$CONC \
+    9596d23d7_benchmarks__70b_fp8_mi325x_slurm.sh:60: --max-num-batched-tokens=131072 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_slurm.sh:78: --model $MODEL --backend vllm \
+run 18924543242 commit 9596d23d7 mi325x vllm fp8: ['benchmarks/70b_fp8_mi325x_docker.sh', 'benchmarks/70b_fp8_mi325x_slurm.sh']
+    9596d23d7_benchmarks__70b_fp8_mi325x_docker.sh:43: --gpu-memory-utilization=0.94 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_docker.sh:44: --dtype=float16 --kv-cache-dtype=fp8 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_docker.sh:48: --max-num-seqs=$CONC \
+    9596d23d7_benchmarks__70b_fp8_mi325x_docker.sh:49: --max-num-batched-tokens=131072 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_slurm.sh:54: --gpu-memory-utilization=0.94 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_slurm.sh:55: --dtype=float16 --kv-cache-dtype=fp8 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_slurm.sh:59: --max-num-seqs=$CONC \
+    9596d23d7_benchmarks__70b_fp8_mi325x_slurm.sh:60: --max-num-batched-tokens=131072 \
+    9596d23d7_benchmarks__70b_fp8_mi325x_slurm.sh:78: --model $MODEL --backend vllm \

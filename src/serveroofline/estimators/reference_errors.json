@@ -1,0 +1,101 @@
+{
+ "Cross-validation, one GPU held out": {
+  "absent": "The GPU",
+  "runs": 3286,
+  "hybrid_ix": 11.7,
+  "too_slow": 58.9,
+  "hybrid_ixb": 11.3,
+  "roofline": 68.5,
+  "roofline_one_run": null
+ },
+ "Cross-validation, GPU family and design held out": {
+  "absent": "GPU family, attention design",
+  "runs": 3286,
+  "hybrid_ix": 27.5,
+  "too_slow": 64.5,
+  "hybrid_ixb": 23.5,
+  "roofline": 68.5,
+  "roofline_one_run": null
+ },
+ "Batch 1": {
+  "absent": "All GPUs; 2 of 3 models",
+  "runs": 224,
+  "hybrid_ix": 41.8,
+  "too_slow": 86.6,
+  "hybrid_ixb": null,
+  "roofline": 37.0,
+  "roofline_one_run": null
+ },
+ "Batch 2": {
+  "absent": "L40S; 7 of 8 models",
+  "runs": 258,
+  "hybrid_ix": 40.8,
+  "too_slow": 95.0,
+  "hybrid_ixb": null,
+  "roofline": 25.6,
+  "roofline_one_run": 4.1
+ },
+ "Batch 3": {
+  "absent": "All GPUs and models",
+  "runs": 45,
+  "hybrid_ix": 63.0,
+  "too_slow": 95.6,
+  "hybrid_ixb": 11.5,
+  "roofline": 17.6,
+  "roofline_one_run": 5.5
+ },
+ "Batch 4, new model families": {
+  "absent": "A40, RTX PRO 4500; all models",
+  "runs": 35,
+  "hybrid_ix": 55.5,
+  "too_slow": 100.0,
+  "hybrid_ixb": 10.4,
+  "roofline": 25.3,
+  "roofline_one_run": 3.8
+ },
+ "Batch 4, two and four H100 SXM": {
+  "absent": "Both models",
+  "runs": 20,
+  "hybrid_ix": 20.6,
+  "too_slow": 70.0,
+  "hybrid_ixb": 14.7,
+  "roofline": 40.8,
+  "roofline_one_run": 6.2
+ },
+ "Batch 4, MI350X, default kernels": {
+  "absent": "The GPU and all models",
+  "runs": 20,
+  "hybrid_ix": 23.9,
+  "too_slow": 55.0,
+  "hybrid_ixb": 24.4,
+  "roofline": 75.4,
+  "roofline_one_run": 23.3
+ },
+ "Batch 4, MI350X, AITER kernels": {
+  "absent": "The GPU and all models",
+  "runs": 20,
+  "hybrid_ix": 44.7,
+  "too_slow": 100.0,
+  "hybrid_ixb": 22.4,
+  "roofline": 55.9,
+  "roofline_one_run": 21.7
+ },
+ "Batch 5, SGLang": {
+  "absent": "All models",
+  "runs": 20,
+  "hybrid_ix": 46.3,
+  "too_slow": 100.0,
+  "hybrid_ixb": 3.1,
+  "roofline": 29.3,
+  "roofline_one_run": 4.2
+ },
+ "Batch 5, vLLM": {
+  "absent": "All models",
+  "runs": 15,
+  "hybrid_ix": 47.5,
+  "too_slow": 93.3,
+  "hybrid_ixb": null,
+  "roofline": 27.1,
+  "roofline_one_run": 6.7
+ }
+}

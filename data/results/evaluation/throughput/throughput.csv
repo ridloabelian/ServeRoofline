@@ -1,0 +1,356 @@
+test,part,method,setting,runs,median,p90,tpot_median
+"cross-validation, near GPU",all,floor (measured TPOT),,3286,3.7271,8.1232,0.0000
+"cross-validation, near GPU",all,roofline TPOT,zero-shot,3286,231.9771,772.7966,68.4544
+"cross-validation, near GPU",all,median efficiency,zero-shot,3286,36.1186,175.8133,38.8797
+"cross-validation, near GPU",all,gradient boosting,zero-shot,3286,12.4171,38.9397,11.6622
+"cross-validation, near GPU",all,direct hybrid,zero-shot,3286,12.7095,38.4329,12.4317
+"cross-validation, near GPU",all,correction hybrid,zero-shot,3286,12.0734,36.1624,11.6701
+"cross-validation, near GPU",all,calibrated roofline,zero-shot,3286,20.9840,53.1871,24.3900
+"cross-validation, near GPU",all,WattGPU,zero-shot,3286,27.0058,77.1497,24.1787
+"cross-validation, near GPU",without 8k/1k at 64,floor (measured TPOT),,3100,3.7808,7.9438,0.0000
+"cross-validation, near GPU",without 8k/1k at 64,roofline TPOT,zero-shot,3100,238.8463,793.4091,69.1105
+"cross-validation, near GPU",without 8k/1k at 64,median efficiency,zero-shot,3100,36.7611,181.8493,39.5326
+"cross-validation, near GPU",without 8k/1k at 64,gradient boosting,zero-shot,3100,12.5415,38.9089,11.6237
+"cross-validation, near GPU",without 8k/1k at 64,direct hybrid,zero-shot,3100,12.6767,38.1754,12.3898
+"cross-validation, near GPU",without 8k/1k at 64,correction hybrid,zero-shot,3100,12.0239,36.1488,11.5388
+"cross-validation, near GPU",without 8k/1k at 64,calibrated roofline,zero-shot,3100,20.6150,53.1562,24.2345
+"cross-validation, near GPU",without 8k/1k at 64,WattGPU,zero-shot,3100,27.4227,78.2586,24.2451
+"cross-validation, near GPU",8k/1k at 64,floor (measured TPOT),,186,2.9574,11.8502,0.0000
+"cross-validation, near GPU",8k/1k at 64,roofline TPOT,zero-shot,186,165.5171,331.5442,59.5461
+"cross-validation, near GPU",8k/1k at 64,median efficiency,zero-shot,186,24.4126,51.6147,35.1130
+"cross-validation, near GPU",8k/1k at 64,gradient boosting,zero-shot,186,10.0785,39.0766,12.0383
+"cross-validation, near GPU",8k/1k at 64,direct hybrid,zero-shot,186,12.9477,39.4575,13.0454
+"cross-validation, near GPU",8k/1k at 64,correction hybrid,zero-shot,186,12.8658,38.5840,12.6567
+"cross-validation, near GPU",8k/1k at 64,calibrated roofline,zero-shot,186,26.8791,54.0490,30.5938
+"cross-validation, near GPU",8k/1k at 64,WattGPU,zero-shot,186,21.0096,52.8554,22.0903
+"cross-validation, GPU family",all,floor (measured TPOT),,3286,3.7271,8.1232,0.0000
+"cross-validation, GPU family",all,roofline TPOT,zero-shot,3286,231.9771,772.7966,68.4544
+"cross-validation, GPU family",all,median efficiency,zero-shot,3286,36.8427,171.9871,39.8651
+"cross-validation, GPU family",all,gradient boosting,zero-shot,3286,21.0775,50.3669,24.3670
+"cross-validation, GPU family",all,direct hybrid,zero-shot,3286,17.6707,48.6696,22.0839
+"cross-validation, GPU family",all,correction hybrid,zero-shot,3286,16.5523,49.7608,19.7481
+"cross-validation, GPU family",all,calibrated roofline,zero-shot,3286,22.1444,54.7055,26.4169
+"cross-validation, GPU family",all,WattGPU,zero-shot,3286,30.5968,76.4518,33.3770
+"cross-validation, GPU family",without 8k/1k at 64,floor (measured TPOT),,3100,3.7808,7.9438,0.0000
+"cross-validation, GPU family",without 8k/1k at 64,roofline TPOT,zero-shot,3100,238.8463,793.4091,69.1105
+"cross-validation, GPU family",without 8k/1k at 64,median efficiency,zero-shot,3100,37.4839,180.3110,40.1148
+"cross-validation, GPU family",without 8k/1k at 64,gradient boosting,zero-shot,3100,21.3262,50.2161,24.4615
+"cross-validation, GPU family",without 8k/1k at 64,direct hybrid,zero-shot,3100,17.5189,48.0295,22.0781
+"cross-validation, GPU family",without 8k/1k at 64,correction hybrid,zero-shot,3100,16.4697,49.7235,19.5565
+"cross-validation, GPU family",without 8k/1k at 64,calibrated roofline,zero-shot,3100,21.8907,54.4891,26.1195
+"cross-validation, GPU family",without 8k/1k at 64,WattGPU,zero-shot,3100,30.6909,77.6552,33.4002
+"cross-validation, GPU family",8k/1k at 64,floor (measured TPOT),,186,2.9574,11.8502,0.0000
+"cross-validation, GPU family",8k/1k at 64,roofline TPOT,zero-shot,186,165.5171,331.5442,59.5461
+"cross-validation, GPU family",8k/1k at 64,median efficiency,zero-shot,186,25.7821,53.9130,35.9107
+"cross-validation, GPU family",8k/1k at 64,gradient boosting,zero-shot,186,19.8791,52.7007,23.2727
+"cross-validation, GPU family",8k/1k at 64,direct hybrid,zero-shot,186,18.8342,63.9844,22.5001
+"cross-validation, GPU family",8k/1k at 64,correction hybrid,zero-shot,186,17.0270,52.1873,22.6707
+"cross-validation, GPU family",8k/1k at 64,calibrated roofline,zero-shot,186,27.0955,61.6866,29.1091
+"cross-validation, GPU family",8k/1k at 64,WattGPU,zero-shot,186,28.6475,55.9030,31.7845
+"cross-validation, newer generation",all,floor (measured TPOT),,2188,3.8605,8.2050,0.0000
+"cross-validation, newer generation",all,roofline TPOT,zero-shot,2188,214.3410,730.9867,66.8334
+"cross-validation, newer generation",all,median efficiency,zero-shot,2188,36.4291,143.3967,42.2518
+"cross-validation, newer generation",all,gradient boosting,zero-shot,2188,27.0618,61.3259,36.0829
+"cross-validation, newer generation",all,direct hybrid,zero-shot,2188,23.1882,49.8924,31.5686
+"cross-validation, newer generation",all,correction hybrid,zero-shot,2188,20.8570,49.7200,25.3821
+"cross-validation, newer generation",all,calibrated roofline,zero-shot,2188,25.3878,52.4589,32.9394
+"cross-validation, newer generation",all,WattGPU,zero-shot,2188,45.9437,70.3652,90.6989
+"cross-validation, newer generation",without 8k/1k at 64,floor (measured TPOT),,2066,3.9150,8.1735,0.0000
+"cross-validation, newer generation",without 8k/1k at 64,roofline TPOT,zero-shot,2066,220.6207,752.4708,67.5011
+"cross-validation, newer generation",without 8k/1k at 64,median efficiency,zero-shot,2066,37.0978,147.9404,41.9859
+"cross-validation, newer generation",without 8k/1k at 64,gradient boosting,zero-shot,2066,26.4130,60.8308,34.6260
+"cross-validation, newer generation",without 8k/1k at 64,direct hybrid,zero-shot,2066,23.0126,49.9263,31.2748
+"cross-validation, newer generation",without 8k/1k at 64,correction hybrid,zero-shot,2066,20.8631,49.4719,25.3255
+"cross-validation, newer generation",without 8k/1k at 64,calibrated roofline,zero-shot,2066,25.5778,53.4320,32.9394
+"cross-validation, newer generation",without 8k/1k at 64,WattGPU,zero-shot,2066,45.6267,70.4289,89.2349
+"cross-validation, newer generation",8k/1k at 64,floor (measured TPOT),,122,3.1045,8.2071,0.0000
+"cross-validation, newer generation",8k/1k at 64,roofline TPOT,zero-shot,122,149.8581,288.6326,57.9612
+"cross-validation, newer generation",8k/1k at 64,median efficiency,zero-shot,122,32.0938,53.0127,49.9968
+"cross-validation, newer generation",8k/1k at 64,gradient boosting,zero-shot,122,40.3552,63.4627,75.0543
+"cross-validation, newer generation",8k/1k at 64,direct hybrid,zero-shot,122,27.2097,49.3053,36.4979
+"cross-validation, newer generation",8k/1k at 64,correction hybrid,zero-shot,122,20.6626,50.9232,27.8504
+"cross-validation, newer generation",8k/1k at 64,calibrated roofline,zero-shot,122,23.0668,44.1699,33.1289
+"cross-validation, newer generation",8k/1k at 64,WattGPU,zero-shot,122,49.1212,67.4815,107.6354
+"cross-validation, model",all,floor (measured TPOT),,3286,3.7271,8.1232,0.0000
+"cross-validation, model",all,roofline TPOT,zero-shot,3286,231.9771,772.7966,68.4544
+"cross-validation, model",all,median efficiency,zero-shot,3286,35.4023,175.6717,39.0687
+"cross-validation, model",all,gradient boosting,zero-shot,3286,28.9728,85.4005,28.7534
+"cross-validation, model",all,direct hybrid,zero-shot,3286,22.1671,57.6837,21.7823
+"cross-validation, model",all,correction hybrid,zero-shot,3286,21.9804,50.1425,22.2745
+"cross-validation, model",all,calibrated roofline,zero-shot,3286,22.7553,75.0677,23.6145
+"cross-validation, model",all,WattGPU,zero-shot,3286,33.3358,77.0194,31.5204
+"cross-validation, model",without 8k/1k at 64,floor (measured TPOT),,3100,3.7808,7.9438,0.0000
+"cross-validation, model",without 8k/1k at 64,roofline TPOT,zero-shot,3100,238.8463,793.4091,69.1105
+"cross-validation, model",without 8k/1k at 64,median efficiency,zero-shot,3100,35.8131,183.0766,39.6584
+"cross-validation, model",without 8k/1k at 64,gradient boosting,zero-shot,3100,28.9036,83.5359,28.1939
+"cross-validation, model",without 8k/1k at 64,direct hybrid,zero-shot,3100,22.4007,57.5301,22.0179
+"cross-validation, model",without 8k/1k at 64,correction hybrid,zero-shot,3100,22.0409,50.2705,22.2745
+"cross-validation, model",without 8k/1k at 64,calibrated roofline,zero-shot,3100,22.7376,75.7343,23.4679
+"cross-validation, model",without 8k/1k at 64,WattGPU,zero-shot,3100,33.7111,76.2051,31.9119
+"cross-validation, model",8k/1k at 64,floor (measured TPOT),,186,2.9574,11.8502,0.0000
+"cross-validation, model",8k/1k at 64,roofline TPOT,zero-shot,186,165.5171,331.5442,59.5461
+"cross-validation, model",8k/1k at 64,median efficiency,zero-shot,186,25.8659,50.4487,34.9777
+"cross-validation, model",8k/1k at 64,gradient boosting,zero-shot,186,30.4418,120.4396,36.3000
+"cross-validation, model",8k/1k at 64,direct hybrid,zero-shot,186,18.6585,60.9986,18.5245
+"cross-validation, model",8k/1k at 64,correction hybrid,zero-shot,186,21.3331,45.6790,22.4092
+"cross-validation, model",8k/1k at 64,calibrated roofline,zero-shot,186,23.2096,51.3719,26.6194
+"cross-validation, model",8k/1k at 64,WattGPU,zero-shot,186,25.8163,93.7249,25.4313
+"cross-validation, architecture",all,floor (measured TPOT),,3286,3.7271,8.1232,0.0000
+"cross-validation, architecture",all,roofline TPOT,zero-shot,3286,231.9771,772.7966,68.4544
+"cross-validation, architecture",all,median efficiency,zero-shot,3286,35.4070,175.2855,39.2171
+"cross-validation, architecture",all,gradient boosting,zero-shot,3286,27.8394,72.6759,28.2632
+"cross-validation, architecture",all,direct hybrid,zero-shot,3286,24.0957,64.0424,24.1489
+"cross-validation, architecture",all,correction hybrid,zero-shot,3286,23.8046,57.5610,24.7205
+"cross-validation, architecture",all,calibrated roofline,zero-shot,3286,22.8386,60.4293,25.6651
+"cross-validation, architecture",all,WattGPU,zero-shot,3286,35.1554,86.5181,32.7832
+"cross-validation, architecture",without 8k/1k at 64,floor (measured TPOT),,3100,3.7808,7.9438,0.0000
+"cross-validation, architecture",without 8k/1k at 64,roofline TPOT,zero-shot,3100,238.8463,793.4091,69.1105
+"cross-validation, architecture",without 8k/1k at 64,median efficiency,zero-shot,3100,35.7984,183.0766,39.6647
+"cross-validation, architecture",without 8k/1k at 64,gradient boosting,zero-shot,3100,27.5714,72.3879,28.1806
+"cross-validation, architecture",without 8k/1k at 64,direct hybrid,zero-shot,3100,24.3155,63.7795,24.3199
+"cross-validation, architecture",without 8k/1k at 64,correction hybrid,zero-shot,3100,23.8463,57.5947,24.5741
+"cross-validation, architecture",without 8k/1k at 64,calibrated roofline,zero-shot,3100,22.6827,60.8515,25.3576
+"cross-validation, architecture",without 8k/1k at 64,WattGPU,zero-shot,3100,35.6373,85.5417,33.1037
+"cross-validation, architecture",8k/1k at 64,floor (measured TPOT),,186,2.9574,11.8502,0.0000
+"cross-validation, architecture",8k/1k at 64,roofline TPOT,zero-shot,186,165.5171,331.5442,59.5461
+"cross-validation, architecture",8k/1k at 64,median efficiency,zero-shot,186,25.8052,50.4487,34.9777
+"cross-validation, architecture",8k/1k at 64,gradient boosting,zero-shot,186,29.9688,83.4635,30.9656
+"cross-validation, architecture",8k/1k at 64,direct hybrid,zero-shot,186,19.6578,71.3296,21.7586
+"cross-validation, architecture",8k/1k at 64,correction hybrid,zero-shot,186,23.1552,52.8163,25.9941
+"cross-validation, architecture",8k/1k at 64,calibrated roofline,zero-shot,186,25.4255,55.9576,29.7616
+"cross-validation, architecture",8k/1k at 64,WattGPU,zero-shot,186,27.6644,98.8853,25.1113
+"cross-validation, both",all,floor (measured TPOT),,3286,3.7271,8.1232,0.0000
+"cross-validation, both",all,roofline TPOT,zero-shot,3286,231.9771,772.7966,68.4544
+"cross-validation, both",all,median efficiency,zero-shot,3286,37.0919,169.8326,39.9939
+"cross-validation, both",all,gradient boosting,zero-shot,3286,31.5440,73.5429,33.9811
+"cross-validation, both",all,direct hybrid,zero-shot,3286,24.9337,58.3346,28.3499
+"cross-validation, both",all,correction hybrid,zero-shot,3286,25.1454,55.5639,27.4741
+"cross-validation, both",all,calibrated roofline,zero-shot,3286,26.2867,79.2864,28.6615
+"cross-validation, both",all,WattGPU,zero-shot,3286,36.7528,81.1785,39.3740
+"cross-validation, both",without 8k/1k at 64,floor (measured TPOT),,3100,3.7808,7.9438,0.0000
+"cross-validation, both",without 8k/1k at 64,roofline TPOT,zero-shot,3100,238.8463,793.4091,69.1105
+"cross-validation, both",without 8k/1k at 64,median efficiency,zero-shot,3100,37.7732,175.1659,40.1574
+"cross-validation, both",without 8k/1k at 64,gradient boosting,zero-shot,3100,31.5440,72.8625,33.8337
+"cross-validation, both",without 8k/1k at 64,direct hybrid,zero-shot,3100,25.0960,58.2793,28.8511
+"cross-validation, both",without 8k/1k at 64,correction hybrid,zero-shot,3100,25.2511,55.7115,27.1994
+"cross-validation, both",without 8k/1k at 64,calibrated roofline,zero-shot,3100,26.1007,80.3282,28.5248
+"cross-validation, both",without 8k/1k at 64,WattGPU,zero-shot,3100,36.7657,80.9121,39.4374
+"cross-validation, both",8k/1k at 64,floor (measured TPOT),,186,2.9574,11.8502,0.0000
+"cross-validation, both",8k/1k at 64,roofline TPOT,zero-shot,186,165.5171,331.5442,59.5461
+"cross-validation, both",8k/1k at 64,median efficiency,zero-shot,186,26.8039,53.3620,37.4843
+"cross-validation, both",8k/1k at 64,gradient boosting,zero-shot,186,31.8873,90.8210,36.4677
+"cross-validation, both",8k/1k at 64,direct hybrid,zero-shot,186,21.6891,62.5239,22.6695
+"cross-validation, both",8k/1k at 64,correction hybrid,zero-shot,186,23.1590,50.2145,29.0315
+"cross-validation, both",8k/1k at 64,calibrated roofline,zero-shot,186,29.1179,70.2895,32.6104
+"cross-validation, both",8k/1k at 64,WattGPU,zero-shot,186,35.9753,83.2572,38.2424
+"cross-validation, GPU family",all,"roofline TPOT, one run",one run,3028,31.5508,86.6001,32.3560
+"cross-validation, GPU family",all,"calibrated roofline, one run",one run,3028,13.6319,51.3647,13.2187
+"cross-validation, GPU family",all,"correction hybrid, one run",one run,3028,14.5124,44.0320,14.0512
+"cross-validation, GPU family",without 8k/1k at 64,"roofline TPOT, one run",one run,2951,31.7825,87.6789,32.1501
+"cross-validation, GPU family",without 8k/1k at 64,"calibrated roofline, one run",one run,2951,13.5354,50.8260,13.1759
+"cross-validation, GPU family",without 8k/1k at 64,"correction hybrid, one run",one run,2951,14.4754,43.8270,14.0051
+"cross-validation, GPU family",8k/1k at 64,"roofline TPOT, one run",one run,77,26.9644,55.4903,36.5276
+"cross-validation, GPU family",8k/1k at 64,"calibrated roofline, one run",one run,77,17.7640,66.0341,19.3763
+"cross-validation, GPU family",8k/1k at 64,"correction hybrid, one run",one run,77,16.7874,78.1412,16.2655
+"cross-validation, near GPU",all,"roofline TPOT, one run",one run,3028,31.5508,86.6001,32.3560
+"cross-validation, near GPU",all,"calibrated roofline, one run",one run,3028,13.8928,47.7881,12.5537
+"cross-validation, near GPU",all,"correction hybrid, one run",one run,3028,12.0096,41.0374,11.3064
+"cross-validation, near GPU",without 8k/1k at 64,"roofline TPOT, one run",one run,2951,31.7825,87.6789,32.1501
+"cross-validation, near GPU",without 8k/1k at 64,"calibrated roofline, one run",one run,2951,13.8315,46.7814,12.4881
+"cross-validation, near GPU",without 8k/1k at 64,"correction hybrid, one run",one run,2951,11.9024,40.6392,11.2615
+"cross-validation, near GPU",8k/1k at 64,"roofline TPOT, one run",one run,77,26.9644,55.4903,36.5276
+"cross-validation, near GPU",8k/1k at 64,"calibrated roofline, one run",one run,77,19.2535,70.6939,20.6804
+"cross-validation, near GPU",8k/1k at 64,"correction hybrid, one run",one run,77,17.3527,65.1242,14.1809
+"cross-validation, newer generation",all,"roofline TPOT, one run",one run,2050,33.5578,85.0014,34.2686
+"cross-validation, newer generation",all,"calibrated roofline, one run",one run,2050,11.2768,44.0134,11.7312
+"cross-validation, newer generation",all,"correction hybrid, one run",one run,2050,16.2868,44.3275,15.1734
+"cross-validation, newer generation",without 8k/1k at 64,"roofline TPOT, one run",one run,1987,33.6893,87.1184,34.0328
+"cross-validation, newer generation",without 8k/1k at 64,"calibrated roofline, one run",one run,1987,11.1649,44.1082,11.5831
+"cross-validation, newer generation",without 8k/1k at 64,"correction hybrid, one run",one run,1987,16.1236,44.5020,15.0950
+"cross-validation, newer generation",8k/1k at 64,"roofline TPOT, one run",one run,63,30.2293,56.4248,41.7400
+"cross-validation, newer generation",8k/1k at 64,"calibrated roofline, one run",one run,63,14.0200,39.8713,18.3846
+"cross-validation, newer generation",8k/1k at 64,"correction hybrid, one run",one run,63,20.8388,42.7668,20.9493
+Batch 1,all,floor (measured TPOT),,224,5.1771,11.1713,0.0000
+Batch 1,all,roofline TPOT,zero-shot,224,68.9963,168.8144,36.9994
+Batch 1,all,calibrated roofline,zero-shot,224,25.4167,39.8686,41.2967
+Batch 1,all,correction hybrid (IX),zero-shot,224,26.2951,39.8125,41.7716
+Batch 1,without 8k/1k at 64,floor (measured TPOT),,208,5.2148,11.1437,0.0000
+Batch 1,without 8k/1k at 64,roofline TPOT,zero-shot,208,68.1054,166.3879,36.5105
+Batch 1,without 8k/1k at 64,calibrated roofline,zero-shot,208,26.0559,40.5283,43.3995
+Batch 1,without 8k/1k at 64,correction hybrid (IX),zero-shot,208,26.1767,39.7526,41.5067
+Batch 1,8k/1k at 64,floor (measured TPOT),,16,3.9371,19.3489,0.0000
+Batch 1,8k/1k at 64,roofline TPOT,zero-shot,16,92.4369,241.6515,46.0843
+Batch 1,8k/1k at 64,calibrated roofline,zero-shot,16,13.5253,31.0154,29.5843
+Batch 1,8k/1k at 64,correction hybrid (IX),zero-shot,16,30.9583,44.6303,45.4364
+Batch 2,all,floor (measured TPOT),,258,4.3092,20.3022,0.0000
+Batch 2,all,roofline TPOT,zero-shot,258,41.4413,83.5981,25.6232
+Batch 2,all,calibrated roofline,zero-shot,258,28.2637,43.7029,46.9005
+Batch 2,all,correction hybrid (IX),zero-shot,258,27.9423,37.1815,40.8328
+Batch 2,all,WattGPU,zero-shot,258,58.2159,220.1438,55.1196
+Batch 2,all,"roofline TPOT, one run",one run,258,4.4021,53.2571,3.7976
+Batch 2,all,"calibrated roofline, one run",one run,258,8.6264,32.4144,5.7178
+Batch 2,all,"correction hybrid (IX), one run",one run,258,4.4488,21.5109,5.2794
+Batch 2,without 8k/1k at 64,floor (measured TPOT),,243,4.1911,11.8982,0.0000
+Batch 2,without 8k/1k at 64,roofline TPOT,zero-shot,243,41.2380,83.4397,25.6202
+Batch 2,without 8k/1k at 64,calibrated roofline,zero-shot,243,29.2344,43.8622,47.6828
+Batch 2,without 8k/1k at 64,correction hybrid (IX),zero-shot,243,27.9481,37.1021,40.7314
+Batch 2,without 8k/1k at 64,WattGPU,zero-shot,243,58.5189,252.6824,56.4372
+Batch 2,without 8k/1k at 64,"roofline TPOT, one run",one run,243,4.2422,49.5725,3.4825
+Batch 2,without 8k/1k at 64,"calibrated roofline, one run",one run,243,7.4106,31.2329,5.2080
+Batch 2,without 8k/1k at 64,"correction hybrid (IX), one run",one run,243,4.4310,20.9169,5.0330
+Batch 2,8k/1k at 64,floor (measured TPOT),,15,7.1135,59.6778,0.0000
+Batch 2,8k/1k at 64,roofline TPOT,zero-shot,15,45.3674,101.2178,26.3153
+Batch 2,8k/1k at 64,calibrated roofline,zero-shot,15,17.6853,23.7941,35.8962
+Batch 2,8k/1k at 64,correction hybrid (IX),zero-shot,15,24.7362,40.8429,42.3175
+Batch 2,8k/1k at 64,WattGPU,zero-shot,15,44.4326,112.4508,41.9361
+Batch 2,8k/1k at 64,"roofline TPOT, one run",one run,15,21.0900,66.0441,7.3914
+Batch 2,8k/1k at 64,"calibrated roofline, one run",one run,15,31.5268,50.3819,16.6500
+Batch 2,8k/1k at 64,"correction hybrid (IX), one run",one run,15,5.0374,43.1811,8.0772
+Batch 3,all,floor (measured TPOT),,45,6.1663,31.6707,0.0000
+Batch 3,all,roofline TPOT,zero-shot,45,26.7624,68.3739,17.6154
+Batch 3,all,calibrated roofline,zero-shot,45,28.7763,42.2136,52.9735
+Batch 3,all,correction hybrid (IX),zero-shot,45,35.6222,41.4696,62.9802
+Batch 3,all,correction hybrid (IX+B),zero-shot,45,6.9490,17.8168,11.4705
+Batch 3,all,WattGPU,zero-shot,45,29.7916,289.2002,37.9871
+Batch 3,all,"roofline TPOT, one run",one run,45,5.7658,34.7608,5.4852
+Batch 3,all,"calibrated roofline, one run",one run,45,11.0561,39.3665,6.2132
+Batch 3,all,"correction hybrid (IX), one run",one run,45,6.0317,26.0915,6.1399
+Batch 3,all,"correction hybrid (IX+B), one run",one run,45,7.3687,26.7511,4.1772
+Batch 3,all,"calibrated roofline (IX+B), one run",one run,45,11.9482,39.3181,6.4585
+Batch 3,without 8k/1k at 64,floor (measured TPOT),,45,6.1663,31.6707,0.0000
+Batch 3,without 8k/1k at 64,roofline TPOT,zero-shot,45,26.7624,68.3739,17.6154
+Batch 3,without 8k/1k at 64,calibrated roofline,zero-shot,45,28.7763,42.2136,52.9735
+Batch 3,without 8k/1k at 64,correction hybrid (IX),zero-shot,45,35.6222,41.4696,62.9802
+Batch 3,without 8k/1k at 64,correction hybrid (IX+B),zero-shot,45,6.9490,17.8168,11.4705
+Batch 3,without 8k/1k at 64,WattGPU,zero-shot,45,29.7916,289.2002,37.9871
+Batch 3,without 8k/1k at 64,"roofline TPOT, one run",one run,45,5.7658,34.7608,5.4852
+Batch 3,without 8k/1k at 64,"calibrated roofline, one run",one run,45,11.0561,39.3665,6.2132
+Batch 3,without 8k/1k at 64,"correction hybrid (IX), one run",one run,45,6.0317,26.0915,6.1399
+Batch 3,without 8k/1k at 64,"correction hybrid (IX+B), one run",one run,45,7.3687,26.7511,4.1772
+Batch 3,without 8k/1k at 64,"calibrated roofline (IX+B), one run",one run,45,11.9482,39.3181,6.4585
+"Batch 4, new model families",all,floor (measured TPOT),,35,3.9169,7.3219,0.0000
+"Batch 4, new model families",all,roofline TPOT,zero-shot,35,37.9640,71.8495,25.2803
+"Batch 4, new model families",all,calibrated roofline,zero-shot,35,26.8614,43.8012,43.5569
+"Batch 4, new model families",all,correction hybrid (IX),zero-shot,35,34.4869,41.9902,55.5041
+"Batch 4, new model families",all,correction hybrid (IX+B),zero-shot,35,7.6931,19.6955,10.4376
+"Batch 4, new model families",all,WattGPU,zero-shot,35,56.5813,151.0117,49.1244
+"Batch 4, new model families",all,"roofline TPOT, one run",one run,35,3.0798,17.2527,3.8474
+"Batch 4, new model families",all,"calibrated roofline, one run",one run,35,7.1104,35.1862,3.9654
+"Batch 4, new model families",all,"correction hybrid (IX), one run",one run,35,5.1359,11.2107,4.8774
+"Batch 4, new model families",all,"correction hybrid (IX+B), one run",one run,35,10.6204,22.2186,6.1965
+"Batch 4, new model families",all,"calibrated roofline (IX+B), one run",one run,35,7.8308,38.0750,4.2480
+"Batch 4, new model families",without 8k/1k at 64,floor (measured TPOT),,35,3.9169,7.3219,0.0000
+"Batch 4, new model families",without 8k/1k at 64,roofline TPOT,zero-shot,35,37.9640,71.8495,25.2803
+"Batch 4, new model families",without 8k/1k at 64,calibrated roofline,zero-shot,35,26.8614,43.8012,43.5569
+"Batch 4, new model families",without 8k/1k at 64,correction hybrid (IX),zero-shot,35,34.4869,41.9902,55.5041
+"Batch 4, new model families",without 8k/1k at 64,correction hybrid (IX+B),zero-shot,35,7.6931,19.6955,10.4376
+"Batch 4, new model families",without 8k/1k at 64,WattGPU,zero-shot,35,56.5813,151.0117,49.1244
+"Batch 4, new model families",without 8k/1k at 64,"roofline TPOT, one run",one run,35,3.0798,17.2527,3.8474
+"Batch 4, new model families",without 8k/1k at 64,"calibrated roofline, one run",one run,35,7.1104,35.1862,3.9654
+"Batch 4, new model families",without 8k/1k at 64,"correction hybrid (IX), one run",one run,35,5.1359,11.2107,4.8774
+"Batch 4, new model families",without 8k/1k at 64,"correction hybrid (IX+B), one run",one run,35,10.6204,22.2186,6.1965
+"Batch 4, new model families",without 8k/1k at 64,"calibrated roofline (IX+B), one run",one run,35,7.8308,38.0750,4.2480
+"Batch 4, two and four H100 SXM",all,floor (measured TPOT),,20,4.4563,6.3209,0.0000
+"Batch 4, two and four H100 SXM",all,roofline TPOT,zero-shot,20,77.1314,368.2634,40.8021
+"Batch 4, two and four H100 SXM",all,calibrated roofline,zero-shot,20,28.8093,34.3048,47.8092
+"Batch 4, two and four H100 SXM",all,correction hybrid (IX),zero-shot,20,17.2443,28.5166,20.6205
+"Batch 4, two and four H100 SXM",all,correction hybrid (IX+B),zero-shot,20,16.4908,50.3556,14.6888
+"Batch 4, two and four H100 SXM",all,WattGPU,zero-shot,20,19.4122,70.3018,24.3585
+"Batch 4, two and four H100 SXM",all,"roofline TPOT, one run",one run,20,5.0307,149.7945,6.2086
+"Batch 4, two and four H100 SXM",all,"calibrated roofline, one run",one run,20,9.0534,28.4066,5.9996
+"Batch 4, two and four H100 SXM",all,"correction hybrid (IX), one run",one run,20,6.9207,25.3178,7.2303
+"Batch 4, two and four H100 SXM",all,"correction hybrid (IX+B), one run",one run,20,4.8022,25.0524,10.9212
+"Batch 4, two and four H100 SXM",all,"calibrated roofline (IX+B), one run",one run,20,7.8596,27.9559,5.3080
+"Batch 4, two and four H100 SXM",without 8k/1k at 64,floor (measured TPOT),,20,4.4563,6.3209,0.0000
+"Batch 4, two and four H100 SXM",without 8k/1k at 64,roofline TPOT,zero-shot,20,77.1314,368.2634,40.8021
+"Batch 4, two and four H100 SXM",without 8k/1k at 64,calibrated roofline,zero-shot,20,28.8093,34.3048,47.8092
+"Batch 4, two and four H100 SXM",without 8k/1k at 64,correction hybrid (IX),zero-shot,20,17.2443,28.5166,20.6205
+"Batch 4, two and four H100 SXM",without 8k/1k at 64,correction hybrid (IX+B),zero-shot,20,16.4908,50.3556,14.6888
+"Batch 4, two and four H100 SXM",without 8k/1k at 64,WattGPU,zero-shot,20,19.4122,70.3018,24.3585
+"Batch 4, two and four H100 SXM",without 8k/1k at 64,"roofline TPOT, one run",one run,20,5.0307,149.7945,6.2086
+"Batch 4, two and four H100 SXM",without 8k/1k at 64,"calibrated roofline, one run",one run,20,9.0534,28.4066,5.9996
+"Batch 4, two and four H100 SXM",without 8k/1k at 64,"correction hybrid (IX), one run",one run,20,6.9207,25.3178,7.2303
+"Batch 4, two and four H100 SXM",without 8k/1k at 64,"correction hybrid (IX+B), one run",one run,20,4.8022,25.0524,10.9212
+"Batch 4, two and four H100 SXM",without 8k/1k at 64,"calibrated roofline (IX+B), one run",one run,20,7.8596,27.9559,5.3080
+"Batch 4, MI350X, default kernels",all,floor (measured TPOT),,20,3.3054,7.8310,0.0000
+"Batch 4, MI350X, default kernels",all,roofline TPOT,zero-shot,20,331.2153,437.1554,75.4315
+"Batch 4, MI350X, default kernels",all,calibrated roofline,zero-shot,20,39.3249,70.3583,51.8862
+"Batch 4, MI350X, default kernels",all,correction hybrid (IX),zero-shot,20,25.0580,67.3235,23.9192
+"Batch 4, MI350X, default kernels",all,correction hybrid (IX+B),zero-shot,20,26.2747,98.2585,24.4197
+"Batch 4, MI350X, default kernels",all,WattGPU,zero-shot,20,53.6962,66.6276,107.9342
+"Batch 4, MI350X, default kernels",all,"roofline TPOT, one run",one run,20,22.7961,60.3656,23.3023
+"Batch 4, MI350X, default kernels",all,"calibrated roofline, one run",one run,20,39.0942,155.6441,37.0400
+"Batch 4, MI350X, default kernels",all,"correction hybrid (IX), one run",one run,20,28.1220,73.1444,33.0608
+"Batch 4, MI350X, default kernels",all,"correction hybrid (IX+B), one run",one run,20,26.0773,107.4183,30.6546
+"Batch 4, MI350X, default kernels",all,"calibrated roofline (IX+B), one run",one run,20,44.1831,169.1753,38.7178
+"Batch 4, MI350X, default kernels",without 8k/1k at 64,floor (measured TPOT),,20,3.3054,7.8310,0.0000
+"Batch 4, MI350X, default kernels",without 8k/1k at 64,roofline TPOT,zero-shot,20,331.2153,437.1554,75.4315
+"Batch 4, MI350X, default kernels",without 8k/1k at 64,calibrated roofline,zero-shot,20,39.3249,70.3583,51.8862
+"Batch 4, MI350X, default kernels",without 8k/1k at 64,correction hybrid (IX),zero-shot,20,25.0580,67.3235,23.9192
+"Batch 4, MI350X, default kernels",without 8k/1k at 64,correction hybrid (IX+B),zero-shot,20,26.2747,98.2585,24.4197
+"Batch 4, MI350X, default kernels",without 8k/1k at 64,WattGPU,zero-shot,20,53.6962,66.6276,107.9342
+"Batch 4, MI350X, default kernels",without 8k/1k at 64,"roofline TPOT, one run",one run,20,22.7961,60.3656,23.3023
+"Batch 4, MI350X, default kernels",without 8k/1k at 64,"calibrated roofline, one run",one run,20,39.0942,155.6441,37.0400
+"Batch 4, MI350X, default kernels",without 8k/1k at 64,"correction hybrid (IX), one run",one run,20,28.1220,73.1444,33.0608
+"Batch 4, MI350X, default kernels",without 8k/1k at 64,"correction hybrid (IX+B), one run",one run,20,26.0773,107.4183,30.6546
+"Batch 4, MI350X, default kernels",without 8k/1k at 64,"calibrated roofline (IX+B), one run",one run,20,44.1831,169.1753,38.7178
+"Batch 4, MI350X, AITER kernels",all,floor (measured TPOT),,20,3.7080,8.0327,0.0000
+"Batch 4, MI350X, AITER kernels",all,roofline TPOT,zero-shot,20,134.9360,330.6656,55.9460
+"Batch 4, MI350X, AITER kernels",all,calibrated roofline,zero-shot,20,37.9591,60.2774,70.1318
+"Batch 4, MI350X, AITER kernels",all,correction hybrid (IX),zero-shot,20,26.6654,42.6554,44.7282
+"Batch 4, MI350X, AITER kernels",all,correction hybrid (IX+B),zero-shot,20,17.0257,33.8283,22.3574
+"Batch 4, MI350X, AITER kernels",all,WattGPU,zero-shot,20,58.7569,69.2861,156.4740
+"Batch 4, MI350X, AITER kernels",all,"roofline TPOT, one run",one run,20,14.7159,30.3175,21.6642
+"Batch 4, MI350X, AITER kernels",all,"calibrated roofline, one run",one run,20,23.7841,48.2659,18.9042
+"Batch 4, MI350X, AITER kernels",all,"correction hybrid (IX), one run",one run,20,18.3493,30.9592,24.5677
+"Batch 4, MI350X, AITER kernels",all,"correction hybrid (IX+B), one run",one run,20,13.7641,33.0713,14.7904
+"Batch 4, MI350X, AITER kernels",all,"calibrated roofline (IX+B), one run",one run,20,24.0843,51.4043,21.7682
+"Batch 4, MI350X, AITER kernels",without 8k/1k at 64,floor (measured TPOT),,20,3.7080,8.0327,0.0000
+"Batch 4, MI350X, AITER kernels",without 8k/1k at 64,roofline TPOT,zero-shot,20,134.9360,330.6656,55.9460
+"Batch 4, MI350X, AITER kernels",without 8k/1k at 64,calibrated roofline,zero-shot,20,37.9591,60.2774,70.1318
+"Batch 4, MI350X, AITER kernels",without 8k/1k at 64,correction hybrid (IX),zero-shot,20,26.6654,42.6554,44.7282
+"Batch 4, MI350X, AITER kernels",without 8k/1k at 64,correction hybrid (IX+B),zero-shot,20,17.0257,33.8283,22.3574
+"Batch 4, MI350X, AITER kernels",without 8k/1k at 64,WattGPU,zero-shot,20,58.7569,69.2861,156.4740
+"Batch 4, MI350X, AITER kernels",without 8k/1k at 64,"roofline TPOT, one run",one run,20,14.7159,30.3175,21.6642
+"Batch 4, MI350X, AITER kernels",without 8k/1k at 64,"calibrated roofline, one run",one run,20,23.7841,48.2659,18.9042
+"Batch 4, MI350X, AITER kernels",without 8k/1k at 64,"correction hybrid (IX), one run",one run,20,18.3493,30.9592,24.5677
+"Batch 4, MI350X, AITER kernels",without 8k/1k at 64,"correction hybrid (IX+B), one run",one run,20,13.7641,33.0713,14.7904
+"Batch 4, MI350X, AITER kernels",without 8k/1k at 64,"calibrated roofline (IX+B), one run",one run,20,24.0843,51.4043,21.7682
+"Batch 5, SGLang",all,floor (measured TPOT),,20,5.5057,143.1236,0.0000
+"Batch 5, SGLang",all,roofline TPOT,zero-shot,20,49.9001,138.7894,29.2754
+"Batch 5, SGLang",all,calibrated roofline,zero-shot,20,39.3949,51.5144,80.8286
+"Batch 5, SGLang",all,correction hybrid (IX),zero-shot,20,30.1478,55.1808,46.3457
+"Batch 5, SGLang",all,correction hybrid (IX+B),zero-shot,20,8.5627,94.1899,3.0995
+"Batch 5, SGLang",all,WattGPU,zero-shot,20,49.3130,97.7292,91.6815
+"Batch 5, SGLang",all,"roofline TPOT, one run",one run,20,2.9254,107.4441,4.2410
+"Batch 5, SGLang",all,"calibrated roofline, one run",one run,20,18.7745,111.9808,6.4282
+"Batch 5, SGLang",all,"correction hybrid (IX), one run",one run,20,4.9942,109.4526,5.1496
+"Batch 5, SGLang",all,"correction hybrid (IX+B), one run",one run,20,8.1138,114.3754,2.5230
+"Batch 5, SGLang",all,"calibrated roofline (IX+B), one run",one run,20,18.3491,112.1899,6.6359
+"Batch 5, SGLang",without 8k/1k at 64,floor (measured TPOT),,20,5.5057,143.1236,0.0000
+"Batch 5, SGLang",without 8k/1k at 64,roofline TPOT,zero-shot,20,49.9001,138.7894,29.2754
+"Batch 5, SGLang",without 8k/1k at 64,calibrated roofline,zero-shot,20,39.3949,51.5144,80.8286
+"Batch 5, SGLang",without 8k/1k at 64,correction hybrid (IX),zero-shot,20,30.1478,55.1808,46.3457
+"Batch 5, SGLang",without 8k/1k at 64,correction hybrid (IX+B),zero-shot,20,8.5627,94.1899,3.0995
+"Batch 5, SGLang",without 8k/1k at 64,WattGPU,zero-shot,20,49.3130,97.7292,91.6815
+"Batch 5, SGLang",without 8k/1k at 64,"roofline TPOT, one run",one run,20,2.9254,107.4441,4.2410
+"Batch 5, SGLang",without 8k/1k at 64,"calibrated roofline, one run",one run,20,18.7745,111.9808,6.4282
+"Batch 5, SGLang",without 8k/1k at 64,"correction hybrid (IX), one run",one run,20,4.9942,109.4526,5.1496
+"Batch 5, SGLang",without 8k/1k at 64,"correction hybrid (IX+B), one run",one run,20,8.1138,114.3754,2.5230
+"Batch 5, SGLang",without 8k/1k at 64,"calibrated roofline (IX+B), one run",one run,20,18.3491,112.1899,6.6359
+"Batch 5, vLLM",all,floor (measured TPOT),,15,4.7347,5.9098,0.0000
+"Batch 5, vLLM",all,roofline TPOT,zero-shot,15,43.7046,114.5347,27.1180
+"Batch 5, vLLM",all,calibrated roofline,zero-shot,15,38.1399,44.8362,66.1943
+"Batch 5, vLLM",all,correction hybrid (IX),zero-shot,15,29.7405,35.0001,47.4709
+"Batch 5, vLLM",all,WattGPU,zero-shot,15,48.1219,63.0224,102.6475
+"Batch 5, vLLM",all,"roofline TPOT, one run",one run,15,2.0177,75.3435,6.6807
+"Batch 5, vLLM",all,"calibrated roofline, one run",one run,15,14.1413,26.9758,9.0440
+"Batch 5, vLLM",all,"correction hybrid (IX), one run",one run,15,4.0604,17.1526,6.2551
+"Batch 5, vLLM",without 8k/1k at 64,floor (measured TPOT),,15,4.7347,5.9098,0.0000
+"Batch 5, vLLM",without 8k/1k at 64,roofline TPOT,zero-shot,15,43.7046,114.5347,27.1180
+"Batch 5, vLLM",without 8k/1k at 64,calibrated roofline,zero-shot,15,38.1399,44.8362,66.1943
+"Batch 5, vLLM",without 8k/1k at 64,correction hybrid (IX),zero-shot,15,29.7405,35.0001,47.4709
+"Batch 5, vLLM",without 8k/1k at 64,WattGPU,zero-shot,15,48.1219,63.0224,102.6475
+"Batch 5, vLLM",without 8k/1k at 64,"roofline TPOT, one run",one run,15,2.0177,75.3435,6.6807
+"Batch 5, vLLM",without 8k/1k at 64,"calibrated roofline, one run",one run,15,14.1413,26.9758,9.0440
+"Batch 5, vLLM",without 8k/1k at 64,"correction hybrid (IX), one run",one run,15,4.0604,17.1526,6.2551

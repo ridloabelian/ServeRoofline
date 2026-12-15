@@ -1,0 +1,31 @@
+WattGPU baseline. Median TPOT error, with 90th and 99th percentiles.
+
+Cross-validation, as released
+  near GPU           n= 3286   24.2% (  60%,  146%)
+  GPU family         n= 3286   33.4% (  81%,  222%)
+  newer generation   n= 2188   90.7% ( 243%,  401%)
+  model              n= 3286   31.5% ( 117%,  224%)
+  architecture       n= 3286   32.8% ( 118%,  224%)
+  both               n= 3286   39.4% ( 153%,  314%)
+Independent test, as released
+  A100, RTX A6000  Gemma 4 26B    n= 56   46.4% (  69%,   76%)  too slow   5%
+  A100, RTX A6000  Llama 3.3 70B  n= 42   57.3% (  78%,   89%)  too slow   0%
+  A100, RTX A6000  Qwen3.5-9B     n= 84   39.2% (  76%,  101%)  too slow  51%
+  RTX PRO 6000     Gemma 4 26B    n= 14   18.0% (  42%,   74%)  too slow  57%
+  RTX PRO 6000     Llama 3.3 70B  n= 14   46.1% (  56%,   57%)  too slow   0%
+  RTX PRO 6000     Qwen3.5-9B     n= 14   25.6% (  37%,   49%)  too slow  93%
+
+Cross-validation, adapted
+  near GPU           n= 3286   22.8% (  56%,  157%)
+  GPU family         n= 3286   30.7% (  76%,  233%)
+  newer generation   n= 2188  101.5% ( 232%,  379%)
+  model              n= 3286   37.3% ( 171%,  440%)
+  architecture       n= 3286   39.7% ( 171%,  440%)
+  both               n= 3286   51.2% ( 254%,  480%)
+Independent test, adapted
+  A100, RTX A6000  Gemma 4 26B    n= 56   25.8% (  79%,  145%)  too slow  48%
+  A100, RTX A6000  Llama 3.3 70B  n= 42   57.9% (  84%,   92%)  too slow   0%
+  A100, RTX A6000  Qwen3.5-9B     n= 84   73.9% ( 221%,  264%)  too slow  76%
+  RTX PRO 6000     Gemma 4 26B    n= 14   17.5% (  77%,  147%)  too slow  64%
+  RTX PRO 6000     Llama 3.3 70B  n= 14   41.7% (  54%,   54%)  too slow   7%
+  RTX PRO 6000     Qwen3.5-9B     n= 14   34.2% (  60%,   77%)  too slow 100%

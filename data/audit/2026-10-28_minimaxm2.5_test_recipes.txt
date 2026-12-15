@@ -1,0 +1,30 @@
+run 23675296196 commit 0f78cf4eb mi325x vllm fp8: ['benchmarks/single_node/minimaxm2.5_fp8_mi325x.sh']
+    0f78cf4eb_benchmarks__single_node__minimaxm2.5_fp8_mi325x.sh:39: --gpu-memory-utilization 0.95 \
+    0f78cf4eb_benchmarks__single_node__minimaxm2.5_fp8_mi325x.sh:41: --block-size=32 \
+    0f78cf4eb_benchmarks__single_node__minimaxm2.5_fp8_mi325x.sh:52: --model "$MODEL" \
+run 26006186869 commit a1d561ed3 b300 vllm fp8: ['benchmarks/single_node/minimaxm2.5_fp8_b300.sh']
+    a1d561ed3_benchmarks__single_node__minimaxm2.5_fp8_b300.sh:34: EP=" --enable-expert-parallel"
+    a1d561ed3_benchmarks__single_node__minimaxm2.5_fp8_b300.sh:50: --gpu-memory-utilization 0.90 \
+    a1d561ed3_benchmarks__single_node__minimaxm2.5_fp8_b300.sh:52: --block-size=32 \
+    a1d561ed3_benchmarks__single_node__minimaxm2.5_fp8_b300.sh:53: --kv-cache-dtype fp8 \
+    a1d561ed3_benchmarks__single_node__minimaxm2.5_fp8_b300.sh:55: --max-num-batched-tokens "$((ISL * 2 ))" \
+    a1d561ed3_benchmarks__single_node__minimaxm2.5_fp8_b300.sh:65: --model "$MODEL" \
+run 26696258504 commit 5733b6445 mi325x vllm fp8: ['benchmarks/single_node/minimaxm2.5_fp8_mi325x.sh']
+    5733b6445_benchmarks__single_node__minimaxm2.5_fp8_mi325x.sh:43: EP=" --enable-expert-parallel"
+    5733b6445_benchmarks__single_node__minimaxm2.5_fp8_mi325x.sh:59: --gpu-memory-utilization 0.95 \
+    5733b6445_benchmarks__single_node__minimaxm2.5_fp8_mi325x.sh:61: --block-size=32 \
+    5733b6445_benchmarks__single_node__minimaxm2.5_fp8_mi325x.sh:73: --model "$MODEL" \
+run 26980953103 commit 5fa9848fc b300 vllm fp4: ['benchmarks/single_node/fixed_seq_len/minimaxm2.5_fp4_b300.sh']
+    5fa9848fc_benchmarks__single_node__fixed_seq_len__minimaxm2.5_fp4_b300.sh:45: PARALLEL_ARGS="--tensor-parallel-size 1 --data-parallel-size $TP --enable-expert-parallel"
+    5fa9848fc_benchmarks__single_node__fixed_seq_len__minimaxm2.5_fp4_b300.sh:47: PARALLEL_ARGS="--tensor-parallel-size $TP --enable-expert-parallel"
+    5fa9848fc_benchmarks__single_node__fixed_seq_len__minimaxm2.5_fp4_b300.sh:62: --gpu-memory-utilization 0.90 \
+    5fa9848fc_benchmarks__single_node__fixed_seq_len__minimaxm2.5_fp4_b300.sh:64: --kv-cache-dtype fp8 \
+    5fa9848fc_benchmarks__single_node__fixed_seq_len__minimaxm2.5_fp4_b300.sh:66: --max-num-batched-tokens "$((ISL * 2 ))" \
+    5fa9848fc_benchmarks__single_node__fixed_seq_len__minimaxm2.5_fp4_b300.sh:76: --model "$MODEL" \
+run 27439020618 commit 726a9db9e b300 trt fp4: ['benchmarks/single_node/fixed_seq_len/minimaxm2.5_fp4_b300_trt.sh']
+    726a9db9e_benchmarks__single_node__fixed_seq_len__minimaxm2.5_fp4_b300_trt.sh:67: max_num_tokens: $MAX_NUM_TOKENS
+    726a9db9e_benchmarks__single_node__fixed_seq_len__minimaxm2.5_fp4_b300_trt.sh:69: free_gpu_memory_fraction: 0.9
+    726a9db9e_benchmarks__single_node__fixed_seq_len__minimaxm2.5_fp4_b300_trt.sh:71: dtype: fp8
+    726a9db9e_benchmarks__single_node__fixed_seq_len__minimaxm2.5_fp4_b300_trt.sh:120: --max_batch_size $CONC \
+    726a9db9e_benchmarks__single_node__fixed_seq_len__minimaxm2.5_fp4_b300_trt.sh:121: --tp_size=$TP --ep_size=$EP_SIZE \
+    726a9db9e_benchmarks__single_node__fixed_seq_len__minimaxm2.5_fp4_b300_trt.sh:131: --model "$MODEL" \

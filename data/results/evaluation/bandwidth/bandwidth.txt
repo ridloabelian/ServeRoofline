@@ -1,0 +1,45 @@
+Bandwidth scaling, on the runs it covers. Median TPOT error, with 90th and 99th percentiles.
+
+Cross-validation
+  near GPU (covered 2473)
+    bandwidth scaling       21.4% (  60%,  165%)  n=2473
+    correction hybrid       10.7% (  37%,   80%)  n=2473
+    calibrated roofline     24.3% (  60%,  128%)  n=2473
+    roofline TPOT           69.1% (  88%,   95%)  n=2473
+  GPU family (covered 2277)
+    bandwidth scaling       27.3% (  67%,  184%)  n=2277
+    correction hybrid       19.3% (  52%,  102%)  n=2277
+    calibrated roofline     27.2% (  69%,  117%)  n=2277
+    roofline TPOT           69.1% (  88%,   95%)  n=2277
+  newer generation (covered 680)
+    bandwidth scaling       20.6% (  78%,  157%)  n=680
+    correction hybrid       19.6% (  80%,  163%)  n=680
+    calibrated roofline     29.3% (  68%,  119%)  n=680
+    roofline TPOT           67.2% (  87%,   94%)  n=680
+  model (covered 0)
+    bandwidth scaling      no prediction
+    correction hybrid      no prediction
+    calibrated roofline    no prediction
+    roofline TPOT          no prediction
+  architecture (covered 0)
+    bandwidth scaling      no prediction
+    correction hybrid      no prediction
+    calibrated roofline    no prediction
+    roofline TPOT          no prediction
+  both (covered 0)
+    bandwidth scaling      no prediction
+    correction hybrid      no prediction
+    calibrated roofline    no prediction
+    roofline TPOT          no prediction
+
+First independent test: Bench runs of models measured on InferenceX 56, covered 40
+  A100, RTX A6000
+    bandwidth scaling       28.0% (  59%,   92%)  n=30  too slow  67%
+    correction hybrid        7.9% (  19%,   29%)  n=30  too slow  50%
+    calibrated roofline     19.1% (  40%,   46%)  n=30  too slow  93%
+    roofline TPOT           47.9% (  62%,   67%)  n=30  too slow   0%
+  RTX PRO 6000
+    bandwidth scaling       67.1% ( 197%,  326%)  n=10  too slow 100%
+    correction hybrid       47.6% (  54%,   55%)  n=10  too slow 100%
+    calibrated roofline     38.8% (  40%,   40%)  n=10  too slow 100%
+    roofline TPOT           16.3% (  19%,   25%)  n=10  too slow   0%

@@ -1,0 +1,55 @@
+GenZ baseline, on the runs it covers. Median TPOT error, with 90th and 99th percentiles.
+
+InferenceX runs 3286, covered models 967, placed by GenZ 678
+
+Cross-validation
+  near GPU (n=678)
+    genz                    58.8% (  76%,   84%)  n=678
+    genz_calibrated         25.3% (  56%,   77%)  n=678
+    correction hybrid        9.3% (  24%,   42%)  n=678
+    calibrated roofline     17.4% (  49%,   81%)  n=678
+    roofline TPOT           64.8% (  82%,   91%)  n=678
+  GPU family (n=678)
+    genz                    58.8% (  76%,   84%)  n=678
+    genz_calibrated         26.0% (  59%,   84%)  n=678
+    correction hybrid       10.4% (  31%,   50%)  n=678
+    calibrated roofline     17.9% (  47%,   83%)  n=678
+    roofline TPOT           64.8% (  82%,   91%)  n=678
+  newer generation (n=383)
+    genz                    63.3% (  78%,   84%)  n=383
+    genz_calibrated         25.3% (  53%,   68%)  n=383
+    correction hybrid        9.3% (  28%,   57%)  n=383
+    calibrated roofline     23.8% (  51%,   73%)  n=383
+    roofline TPOT           68.9% (  86%,   91%)  n=383
+  model (n=678)
+    genz                    58.8% (  76%,   84%)  n=678
+    genz_calibrated        no prediction
+    correction hybrid       37.5% (  86%,  149%)  n=678
+    calibrated roofline     26.9% (  61%,  102%)  n=678
+    roofline TPOT           64.8% (  82%,   91%)  n=678
+  architecture (n=678)
+    genz                    58.8% (  76%,   84%)  n=678
+    genz_calibrated        no prediction
+    correction hybrid       37.5% (  86%,  149%)  n=678
+    calibrated roofline     39.4% (  88%,  136%)  n=678
+    roofline TPOT           64.8% (  82%,   91%)  n=678
+  both (n=678)
+    genz                    58.8% (  76%,   84%)  n=678
+    genz_calibrated        no prediction
+    correction hybrid       39.5% (  84%,  115%)  n=678
+    calibrated roofline     43.3% ( 112%,  268%)  n=678
+    roofline TPOT           64.8% (  82%,   91%)  n=678
+
+First independent test, Llama 3.3 70B only (n=56, placed 54)
+  A100, RTX A6000 (n=42)
+    genz                    56.9% (  83%,   90%)  n=42  too slow   0%
+    genz_calibrated         35.6% (  67%,   76%)  n=42  too slow  52%
+    correction hybrid        8.4% (  24%,   45%)  n=42  too slow  60%
+    calibrated roofline     20.2% (  41%,   54%)  n=42  too slow  95%
+    roofline TPOT           45.5% (  59%,   67%)  n=42  too slow   0%
+  RTX PRO 6000 (n=12)
+    genz                    26.2% (  35%,   40%)  n=12  too slow   0%
+    genz_calibrated         79.0% (  87%,   88%)  n=12  too slow 100%
+    correction hybrid       44.7% (  49%,   54%)  n=12  too slow 100%
+    calibrated roofline     38.8% (  40%,   43%)  n=12  too slow 100%
+    roofline TPOT           16.3% (  18%,   25%)  n=12  too slow   0%

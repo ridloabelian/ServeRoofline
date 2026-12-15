@@ -1,0 +1,66 @@
+{
+ "created": "2026-11-24T05:52:35+00:00",
+ "version": "notebook",
+ "target": "log of median TPOT in seconds; predictions are exp of the output",
+ "runs": 3286,
+ "settings": {
+  "max_depth": 5,
+  "n_estimators": 100,
+  "reg_lambda": 100
+ },
+ "numeric": [
+  "concurrency",
+  "isl",
+  "osl",
+  "gpu_count",
+  "total_b_params",
+  "hidden_size",
+  "num_attention_heads",
+  "num_key_value_heads",
+  "num_layers",
+  "memory_bandwidth_gb_s",
+  "memory_size_gb",
+  "tflops_16b",
+  "release_year",
+  "bandwidth_latency",
+  "compute_latency_s"
+ ],
+ "categorical": [
+  "precision",
+  "engine",
+  "model_type",
+  "memory_type"
+ ],
+ "model_sha256": "b38af54ac9ff5c3bb804c6d84c9bcf01de5372a4016906578e1a0e42fa670610",
+ "files": {
+  "scripts/eval_wattgpu.py": "4d2b09960a79d78bcceebd17e68c1956999fa8c303cbc343e74f7e2daf8097d9",
+  "scripts/eval_wattgpu_notebook.py": "2cbcd429a532b79047c04e3a9ecaff86e5e0c1a195ba55558ab4ff6b66d3f5ea",
+  "src/serveroofline/wattgpu_specs.py": "91afe23b9c2063b756913ea098bfd3c596e450d4d4459d976add41fbc3dbe674",
+  "src/serveroofline/specs.py": "96eb78c850be57f8a5d25a70e3db2470ea050c7a6b958ae8eb167f336fb696e2",
+  "src/serveroofline/calibrate.py": "fb7278e5bbe6daa992ffec29443050b488edbbf44f6028129d29e88e1fda2407",
+  "data/splits/2026-10-28.json": "9738d4533091cbd275e7cbcac6ae75b776fb1ea05a926ef806575c67fda61bd8",
+  "data/raw/2026-10-28/benchmarks_deepseek_r1_0528.json": "f47d66cc724d9279aed967b878e5596aa87aa0d9630faabcead6ef7f82716124",
+  "data/raw/2026-10-28/benchmarks_deepseek_v4_1_flash.json": "edc8e582cc700384b8905e40f9490cf3a866b087f64118382848a5a6e6d0e85f",
+  "data/raw/2026-10-28/benchmarks_deepseek_v4_pro.json": "180bc6524967d460b7d6ed15607117222870a5a4975d72e41d79131f06d476ec",
+  "data/raw/2026-10-28/benchmarks_glm_5.json": "20ca439e5ce31c56f74c0794925a50d3b1c2e1c7c4738f3953b97a34e0f0b6f9",
+  "data/raw/2026-10-28/benchmarks_glm_5_2.json": "a86aa00ed55599035505476f5b06c295de43383b04e68ccd6ba90aa977e68f02",
+  "data/raw/2026-10-28/benchmarks_gpt_oss_120b.json": "d1f0e612bee7eb1d3a2001cfa3ff7c1468dea1eb6cd6a7b92e9cc1f9953eb990",
+  "data/raw/2026-10-28/benchmarks_kimi_k2_5.json": "bf24c2b54c6a0858a7929302bdd056c7053ce6f699a8acf0ada063c2e30b722e",
+  "data/raw/2026-10-28/benchmarks_kimi_k3.json": "bf55d91c2c0d6998543462b9ba41348b3f813738e95eddcca6474a0eb15ebc2f",
+  "data/raw/2026-10-28/benchmarks_llama_3_3_70b_instruct_fp8.json": "d2ce48fdbd84936994d68bb28413f0e842da3b01a2c7a0958e4041699dc19792",
+  "data/raw/2026-10-28/benchmarks_minimax_m2_5.json": "2d24657c2e27b03bf1d80c6ce8d4ea32296f7510e3b17f7ebbb576e3b509d85c",
+  "data/raw/2026-10-28/benchmarks_minimax_m3.json": "1a30d29b5443e30eaf70f619a2266792b09e6ff78dc9a3fea324aa1a5ca6c93f",
+  "data/raw/2026-10-28/benchmarks_minimax_m3_1_flash.json": "463cc6587a6944c741fcf1cd608b2cc1d3b83062d26adb42f63efc1df2f65621",
+  "data/raw/2026-10-28/benchmarks_muse_spark_open.json": "4fe06a7fd872c66666c091a0a4c6858dd38a406a83707b19897c19fbc89525f4",
+  "data/raw/2026-10-28/benchmarks_qwen3_8_27b.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "data/raw/2026-10-28/benchmarks_qwen3_8_27b_eager.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "data/raw/2026-10-28/benchmarks_qwen3_8_flash_next.json": "d503a6c03f891eb7fcea8d8e8faa68356095e941a36c3abe5fed93d4fa0acc68",
+  "data/raw/2026-10-28/benchmarks_qwen_3_5_397b_a17b.json": "8531c09d7bc29fc24ba0bbcd6c015d2b899d592dc76bae9889da0c8c591a22a3"
+ },
+ "packages": {
+  "xgboost": "2.1.4",
+  "scikit-learn": "1.6.1",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ }
+}

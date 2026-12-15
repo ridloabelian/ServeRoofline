@@ -1,0 +1,44 @@
+One-run calibration from the run's own engine against another engine, on the same runs. Median TPOT error
+(90th percentile). Groups are held-out fold, GPU, GPU count and model served by two or more engines.
+
+near GPU: 1708 scored runs in 52 groups, engines ['atom', 'sglang', 'trt', 'vllm']
+  correction hybrid    own  11.0% ( 30%)  other  13.4% ( 39%)  paired difference median  +1.3%, other worse on  58% of runs
+  calibrated roofline  own  11.9% ( 36%)  other  18.3% ( 55%)  paired difference median  +3.5%, other worse on  65% of runs
+  roofline TPOT        own  32.2% ( 98%)  other  35.2% (135%)  paired difference median  +2.5%, other worse on  58% of runs
+
+GPU family: 1708 scored runs in 52 groups, engines ['atom', 'sglang', 'trt', 'vllm']
+  correction hybrid    own  12.5% ( 36%)  other  15.2% ( 50%)  paired difference median  +2.4%, other worse on  58% of runs
+  calibrated roofline  own  11.7% ( 39%)  other  20.2% ( 62%)  paired difference median  +3.7%, other worse on  66% of runs
+  roofline TPOT        own  32.2% ( 98%)  other  35.2% (135%)  paired difference median  +2.5%, other worse on  58% of runs
+
+newer generation: 1417 scored runs in 42 groups, engines ['atom', 'sglang', 'trt', 'vllm']
+  correction hybrid    own  14.1% ( 47%)  other  17.2% ( 59%)  paired difference median  +1.6%, other worse on  56% of runs
+  calibrated roofline  own  10.9% ( 43%)  other  13.6% ( 57%)  paired difference median  +1.3%, other worse on  58% of runs
+  roofline TPOT        own  34.6% (106%)  other  37.4% (151%)  paired difference median  +1.4%, other worse on  55% of runs
+
+All three levels, runs with the same GPU count and precision as the other engine's calibration run:
+  correction hybrid    n= 3174  own  11.4%  other  14.6%  paired difference median  +2.0%
+  calibrated roofline  n= 3174  own  11.2%  other  18.0%  paired difference median  +3.3%
+  roofline TPOT        n= 3174  own  33.6%  other  36.1%  paired difference median  +2.4%
+
+By engine pair, all three levels, roofline TPOT (uncalibrated) rescaled:
+  calibrated on atom    scored on atom    n=  957  median  37.8%
+  calibrated on atom    scored on sglang  n=  441  median  39.8%
+  calibrated on atom    scored on vllm    n=  537  median  34.3%
+  calibrated on sglang  scored on atom    n=  513  median  40.5%
+  calibrated on sglang  scored on sglang  n=  893  median  41.9%
+  calibrated on sglang  scored on trt     n=  331  median  49.6%
+  calibrated on sglang  scored on vllm    n=  301  median  47.1%
+  calibrated on trt     scored on sglang  n=  430  median  47.6%
+  calibrated on trt     scored on trt     n= 1195  median  24.6%
+  calibrated on trt     scored on vllm    n= 1181  median  27.4%
+  calibrated on vllm    scored on atom    n=  519  median  45.2%
+  calibrated on vllm    scored on sglang  n=  139  median 119.5%
+  calibrated on vllm    scored on trt     n=  987  median  23.7%
+  calibrated on vllm    scored on vllm    n= 1788  median  30.4%
+
+Largest pair, vLLM calibration scored on SGLang, by GPU and model:
+  b200    dsv4         n= 21  median  67.5%
+  b300    dsv4         n=  7  median  86.6%
+  h200    dsv4         n= 11  median  43.4%
+  mi355x  dsv4         n= 11  median 370.0%

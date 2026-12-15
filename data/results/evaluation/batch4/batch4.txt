@@ -1,0 +1,80 @@
+Batch 4, scored once.
+Median TPOT error (90th, 99th percentile), share predicted too slow, on check runs.
+
+Main benchmarks 98, check runs 70, benchmarks with failed requests excluded 0
+
+a40 x1 (n=15)
+  hybrid, zero-shot                    51.8% (  65,   74)  too slow 100%  n=15
+  roofline, zero-shot                  36.5% (  47,   49)  too slow 100%  n=15
+  limit, zero-shot                     23.1% (  35,   42)  too slow   0%  n=15
+  re_hybrid, zero-shot                  9.3% (  14,   20)  too slow  40%  n=15
+  re_roofline, zero-shot               11.0% (  26,   29)  too slow  80%  n=15
+  wattgpu, zero-shot                   52.3% (  64,   70)  too slow  27%  n=15
+  hybrid, one run                       4.4% (  13,   17)  too slow  53%  n=15
+  roofline, one run                     3.3% (  14,   23)  too slow  53%  n=15
+  limit, one run                        3.8% (  11,   12)  too slow  67%  n=15
+  re_hybrid, one run                   10.4% (  18,   24)  too slow  47%  n=15
+  re_roofline, one run                  3.6% (  15,   25)  too slow  53%  n=15
+
+h100 x1 (n=20)
+  hybrid, zero-shot                    24.9% (  75,   88)  too slow  95%  n=20
+  roofline, zero-shot                  44.3% ( 127,  161)  too slow  95%  n=20
+  limit, zero-shot                     30.2% (  52,   60)  too slow   5%  n=20
+  re_hybrid, zero-shot                  7.9% (  27,   58)  too slow  55%  n=20
+  re_roofline, zero-shot               22.7% ( 110,  143)  too slow  95%  n=20
+  wattgpu, zero-shot                   41.0% ( 255,  294)  too slow  85%  n=20
+  hybrid, one run                       7.6% (  18,   36)  too slow  55%  n=20
+  roofline, one run                     9.7% (  35,   38)  too slow  40%  n=20
+  limit, one run                        4.7% (  39,   53)  too slow  70%  n=20
+  re_hybrid, one run                    6.2% (  31,   33)  too slow  35%  n=20
+  re_roofline, one run                 10.5% (  32,   39)  too slow  40%  n=20
+
+h100 x2 (n=10)
+  hybrid, zero-shot                    20.6% (  34,   46)  too slow  80%  n=10
+  roofline, zero-shot                  45.9% (  52,   61)  too slow 100%  n=10
+  limit, zero-shot                     30.8% (  76,   76)  too slow   0%  n=10
+  re_hybrid, zero-shot                  7.7% (  18,   32)  too slow  60%  n=10
+  re_roofline, zero-shot               25.7% (  39,   43)  too slow 100%  n=10
+  wattgpu, zero-shot                   30.3% (  40,   42)  too slow  30%  n=10
+  hybrid, one run                      10.3% (  33,   43)  too slow  50%  n=10
+  roofline, one run                     4.0% (  16,   31)  too slow  10%  n=10
+  limit, one run                        4.4% (  57,   58)  too slow  50%  n=10
+  re_hybrid, one run                   10.9% (  17,   34)  too slow  50%  n=10
+  re_roofline, one run                  4.1% (  16,   27)  too slow  10%  n=10
+
+h100 x4 (n=10)
+  hybrid, zero-shot                    20.5% (  32,   47)  too slow  60%  n=10
+  roofline, zero-shot                  52.6% (  61,   61)  too slow 100%  n=10
+  limit, zero-shot                     43.4% (  87,   87)  too slow   0%  n=10
+  re_hybrid, zero-shot                 28.2% (  38,   49)  too slow  60%  n=10
+  re_roofline, zero-shot               37.5% (  49,   49)  too slow 100%  n=10
+  wattgpu, zero-shot                   20.4% (  41,   42)  too slow  90%  n=10
+  hybrid, one run                       4.3% (  18,   20)  too slow  60%  n=10
+  roofline, one run                     7.0% (  19,   31)  too slow  50%  n=10
+  limit, one run                        9.3% (  62,   63)  too slow  70%  n=10
+  re_hybrid, one run                   10.2% (  22,   30)  too slow  80%  n=10
+  re_roofline, one run                  7.7% (  19,   29)  too slow  40%  n=10
+
+rtxpro4500ws x1 (n=15)
+  hybrid, zero-shot                    65.8% (  84,   90)  too slow 100%  n=15
+  roofline, zero-shot                  56.2% (  76,   85)  too slow 100%  n=15
+  limit, zero-shot                     18.8% (  30,   42)  too slow   0%  n=15
+  re_hybrid, zero-shot                 10.4% (  17,   22)  too slow  87%  n=15
+  re_roofline, zero-shot               28.1% (  53,   63)  too slow  87%  n=15
+  wattgpu, zero-shot                   33.6% (  59,   89)  too slow  33%  n=15
+  hybrid, one run                       4.0% (  14,   18)  too slow  47%  n=15
+  roofline, one run                     4.2% (  23,   34)  too slow  40%  n=15
+  limit, one run                        2.5% (  18,   22)  too slow  53%  n=15
+  re_hybrid, one run                    4.6% (  11,   12)  too slow  27%  n=15
+  re_roofline, one run                  5.3% (  25,   36)  too slow  40%  n=15
+
+Hypotheses
+  H7 gemma4_26b: median share by GPU count 1: 0.85, 2: 0.57, 4: 0.35; hybrid median error 1: 37.2%, 2: 19.9%, 4: 10.7% -> holds
+  H7 qwen3_32b: median share by GPU count 1: 0.79, 2: 0.70, 4: 0.60; hybrid median error 1: 24.5%, 2: 20.6%, 4: 28.5% -> does not hold
+  H7 -> does not hold for every arm A model
+  H8 hybrid trained with batches 1 and 2 against InferenceX alone: -45.1 (-58.0, -41.8), n=35 -> holds
+  H1 roofline TPOT with one run: 3.8% -> holds
+
+FP8 against BF16, Qwen3-32B on one H100 SXM (median share of the bound; median error of the hybrid trained on InferenceX)
+  qwen3_32b: share 0.79, hybrid 24.5%, n=7
+  qwen3_32b_fp8: share 0.70, hybrid 13.7%, n=7

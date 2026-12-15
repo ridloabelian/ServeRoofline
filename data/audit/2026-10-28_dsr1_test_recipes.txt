@@ -1,0 +1,30 @@
+run 22469096331 commit f267602ff mi325x sglang fp8: ['benchmarks/single_node/dsr1_fp8_mi325x.sh']
+    f267602ff_benchmarks__single_node__dsr1_fp8_mi325x.sh:33: --mem-fraction-static=0.8 \
+    f267602ff_benchmarks__single_node__dsr1_fp8_mi325x.sh:35: --chunked-prefill-size=131072 \
+    f267602ff_benchmarks__single_node__dsr1_fp8_mi325x.sh:38: --kv-cache-dtype fp8_e4m3 \
+    f267602ff_benchmarks__single_node__dsr1_fp8_mi325x.sh:49: --model "$MODEL" \
+run 26008679544 commit 72d2bce57 mi325x sglang fp8: ['benchmarks/single_node/dsr1_fp8_mi325x.sh']
+    72d2bce57_benchmarks__single_node__dsr1_fp8_mi325x.sh:42: --mem-fraction-static=0.8 \
+    72d2bce57_benchmarks__single_node__dsr1_fp8_mi325x.sh:44: --chunked-prefill-size=131072 \
+    72d2bce57_benchmarks__single_node__dsr1_fp8_mi325x.sh:47: --kv-cache-dtype fp8_e4m3 \
+    72d2bce57_benchmarks__single_node__dsr1_fp8_mi325x.sh:58: --model "$MODEL" \
+run 26306422380 commit 6a4fe2a12 b300 sglang fp4: ['benchmarks/single_node/dsr1_fp4_b300.sh']
+    6a4fe2a12_benchmarks__single_node__dsr1_fp4_b300.sh:49: --cuda-graph-max-bs 256 --max-running-requests 256 --mem-fraction-static 0.85 --kv-cache-dtype fp8_e4m3 \
+    6a4fe2a12_benchmarks__single_node__dsr1_fp4_b300.sh:50: --chunked-prefill-size 16384 \
+    6a4fe2a12_benchmarks__single_node__dsr1_fp4_b300.sh:51: --ep-size $EP_SIZE --quantization modelopt_fp4 --enable-flashinfer-allreduce-fusion --scheduler-recv-interval $SCHEDULER_RECV_INTERVAL \
+    6a4fe2a12_benchmarks__single_node__dsr1_fp4_b300.sh:62: --model "$MODEL" \
+run 26306422380 commit 6a4fe2a12 b300 sglang fp8: ['benchmarks/single_node/dsr1_fp8_b300.sh', 'benchmarks/single_node/dsr1_fp8_b300_mtp.sh']
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b300.sh:81: --cuda-graph-max-bs $CUDA_GRAPH_MAX_BATCH_SIZE --max-running-requests $MAX_RUNNING_REQUESTS \
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b300.sh:82: --mem-fraction-static $MEM_FRAC_STATIC --kv-cache-dtype fp8_e4m3 --chunked-prefill-size $CHUNKED_PREFILL_SIZE --max-prefill-tokens $MAX_PREFILL_TOKENS
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b300.sh:84: --attention-backend trtllm_mla --stream-interval 30 --ep-size $EP_SIZE --moe-runner-backend flashinfer_trtllm --quantization fp8 $EVAL_CONTEXT_ARGS > 
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b300.sh:94: --model "$MODEL" \
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b300_mtp.sh:79: --max-running-requests $MAX_RUNNING_REQUESTS \
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b300_mtp.sh:80: --mem-fraction-static $MEM_FRAC_STATIC \
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b300_mtp.sh:81: --kv-cache-dtype fp8_e4m3 \
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b300_mtp.sh:82: --chunked-prefill-size $CHUNKED_PREFILL_SIZE \
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b300_mtp.sh:90: --ep-size $EP_SIZE \
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b300_mtp.sh:92: --quantization fp8 \
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b300_mtp.sh:107: --model "$MODEL" \
+run 37898647160 commit af75bc895 b300 sglang fp8: NO SCRIPT FOUND
+run 37935856210 commit be864cf6e b300 sglang fp4: NO SCRIPT FOUND
+run 39665000782 commit 123415dba mi325x sglang fp8: NO SCRIPT FOUND

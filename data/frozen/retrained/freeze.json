@@ -1,0 +1,127 @@
+{
+ "frozen_at_utc": "2026-11-24T05:53:09+00:00",
+ "runs": {
+  "inferencex": 3286,
+  "second test": 258,
+  "first test": 224,
+  "first test 1k/8k": 48
+ },
+ "features": [
+  "log2_batch",
+  "log2_isl",
+  "log2_osl",
+  "tp",
+  "fw_trt",
+  "fw_vllm",
+  "fw_sglang",
+  "fw_atom",
+  "amd",
+  "fp4",
+  "int4",
+  "ep_gt_1",
+  "dp_attention",
+  "mem_bw",
+  "peak_flops",
+  "mem_bytes",
+  "link_bw",
+  "log_total_params",
+  "log_active_params",
+  "layers",
+  "log_kv",
+  "log_v0",
+  "log_tm",
+  "log_tc",
+  "log_pm",
+  "log_pc"
+ ],
+ "correction_settings": {
+  "max_depth": 5,
+  "n_estimators": 200,
+  "reg_lambda": 100
+ },
+ "roofline": {
+  "variant": "V1",
+  "overhead_per": null,
+  "penalty": 1.0,
+  "theta": [
+   0.8000905396124326,
+   0.08329656177420906,
+   0.13834659621222425,
+   -0.17181762385907737,
+   -0.049825575398313296,
+   0.9206936365162037,
+   0.5253681831173269,
+   0.6488886889034263,
+   -0.7426766961739175,
+   -0.43157966581257273,
+   -2.334936889376511,
+   0.6083794166135184,
+   -0.5103628696474856,
+   0.03803823788100781,
+   -0.136054931273933,
+   5.444281560420346
+  ],
+  "scale": [
+   [
+    4.15779301460246,
+    11.790159578387026
+   ],
+   [
+    2.227249672809554,
+    1.1479784488679805
+   ]
+  ]
+ },
+ "wattgpu": {
+  "paper": {
+   "settings": {
+    "max_depth": 5,
+    "n_estimators": 200,
+    "reg_lambda": 100
+   },
+   "target": "TPOT in seconds"
+  },
+  "notebook": {
+   "settings": {
+    "max_depth": 5,
+    "n_estimators": 100,
+    "reg_lambda": 100
+   },
+   "target": "log TPOT in seconds"
+  }
+ },
+ "model_sha256": {
+  "correction_hybrid.json": "a46a48597d5ae20a6f6a2dd2095fde27def1cf28b6c8be8aadda7aef2ab953dd",
+  "wattgpu_paper.pkl": "59a120ffe104de2a5a0ec9dfb5d15e339641c3834eb0f45aa6795d98dc8cc3b8",
+  "wattgpu_notebook.pkl": "8d955ef56120e400a9d071da2bdc1ef1c3b6b6d4cac5df107eba9048bba555f5"
+ },
+ "training_error_not_an_accuracy_claim": 0.038766737293053355,
+ "sha256": {
+  "scripts/freeze_retrained.py": "eedcdf012157d95a848e562aed6da9998474237dd6fcc91c42e9b1b57285df05",
+  "scripts/score_new.py": "83e341089c1631e810a36d42bd7c93d80371a1c94c6fd06467ea36645bb80756",
+  "scripts/eval_wattgpu.py": "4d2b09960a79d78bcceebd17e68c1956999fa8c303cbc343e74f7e2daf8097d9",
+  "src/serveroofline/calibrate.py": "fb7278e5bbe6daa992ffec29443050b488edbbf44f6028129d29e88e1fda2407",
+  "src/serveroofline/moe.py": "d7e787275ddce8c6725604092f1985727470adc484b63351b490195483e6e6ab",
+  "src/serveroofline/roofline.py": "59f75dda0b6ca00e55e0c4f6f8f05923a2992c969d0062b739afdcd04f6dbe70",
+  "src/serveroofline/rules.py": "ceaf883eaa718428cc67017c165c9fdfc5b170e11e2e7456f1400383688dcccb",
+  "src/serveroofline/checkpoints.py": "d2fed5d90056db4c861858725539dec1574245325e3c857f11ad8e07716745f9",
+  "src/serveroofline/data/run_checkpoints.csv": "f17e322c2b3a12a2568e657651a7185d1434f401951886ccedf4529b8cca8faf",
+  "src/serveroofline/frozen.py": "3c5d673e50f5529f50d840efd8c1fd07bab300f178cece228becce97abcf43eb",
+  "src/serveroofline/specs.py": "96eb78c850be57f8a5d25a70e3db2470ea050c7a6b958ae8eb167f336fb696e2",
+  "src/serveroofline/batch1_specs.py": "7a0cdc4ca4f8f8519f218e271ffdc863ca04808d5362378156ffaeb450215d31",
+  "src/serveroofline/batch2_specs.py": "87ebdaaad4627eae2daed3e3bfe136280e975139d1ef52d612bd275a454932a7",
+  "src/serveroofline/wattgpu_specs.py": "91afe23b9c2063b756913ea098bfd3c596e450d4d4459d976add41fbc3dbe674",
+  "data/frozen/final/freeze.json": "36c22fc52e461d24b3d77e4764ce7448c2553965fa43d5781df1a37850b7cea6",
+  "batch1_a100_rtxa6000_scores.csv": "ac39d7887bf2d1e29f61e4136a11f49348288f81f7a6e156539c0f9e87734ceb",
+  "batch1_rtx6000pro_scores.csv": "bb1d783f5ee675e76aaf60113d93b8d42c97c6e53da75e0ad98f716dd7c62015",
+  "batch1_1k8k_scores.csv": "dbbc6250db8e5ae017efc1e297b939d18b7f323c1ae473f54f882eefcca4f3b7",
+  "batch2_scores.csv": "03cf299463935c62ca18fc508ce0f22cab5a0badda5e4f918768bd91f78aff71"
+ },
+ "packages": {
+  "xgboost": "2.1.4",
+  "scikit-learn": "1.6.1",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.2"
+ }
+}

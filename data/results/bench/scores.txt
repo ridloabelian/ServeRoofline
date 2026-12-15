@@ -1,0 +1,41 @@
+Independent test on a100, rtxa6000, frozen estimator, one scoring pass.
+
+By model
+  Gemma 4 26B                      n= 56  hybrid   31.0% p90   65.5% p99   78.5%  roofline   38.9%  limit   40.2%  over  89%  ratio 0.58 to 1.84
+  Llama 3.3 70B                    n= 42  hybrid    8.4% p90   23.5% p99   44.9%  roofline   20.2%  limit   45.5%  over  60%  ratio 0.69 to 1.54
+  Qwen3.5-9B                       n= 84  hybrid   48.4% p90   60.3% p99   80.3%  roofline   50.8%  limit   39.7%  over  92%  ratio 0.71 to 1.82
+
+By GPU
+  a100                             n= 98  hybrid   36.6% p90   59.4% p99   69.7%  roofline   37.8%  limit   43.3%  over  90%  ratio 0.87 to 1.74
+  rtxa6000                         n= 84  hybrid   30.3% p90   65.4% p99   82.4%  roofline   43.5%  limit   40.1%  over  76%  ratio 0.58 to 1.84
+
+By setup
+  ('Gemma 4 26B', 'a100', np.int64(1)) n= 14  hybrid   50.2% p90   68.7% p99   73.6%  roofline   41.5%  limit   23.2%  over 100%  ratio 1.03 to 1.74
+  ('Gemma 4 26B', 'a100', np.int64(2)) n= 14  hybrid   31.4% p90   62.8% p99   66.3%  roofline   38.9%  limit   44.1%  over 100%  ratio 1.07 to 1.67
+  ('Gemma 4 26B', 'rtxa6000', np.int64(2)) n= 14  hybrid   47.4% p90   70.5% p99   82.5%  roofline   53.5%  limit   32.2%  over 100%  ratio 1.09 to 1.84
+  ('Gemma 4 26B', 'rtxa6000', np.int64(4)) n= 14  hybrid   13.2% p90   28.8% p99   40.3%  roofline   25.5%  limit   59.8%  over  57%  ratio 0.58 to 1.24
+  ('Llama 3.3 70B', 'a100', np.int64(2)) n= 14  hybrid    7.0% p90   11.6% p99   13.2%  roofline   16.4%  limit   37.6%  over  50%  ratio 0.87 to 1.08
+  ('Llama 3.3 70B', 'a100', np.int64(4)) n= 14  hybrid    5.6% p90   13.5% p99   15.2%  roofline   13.4%  limit   49.1%  over  79%  ratio 0.94 to 1.15
+  ('Llama 3.3 70B', 'rtxa6000', np.int64(4)) n= 14  hybrid   18.6% p90   32.0% p99   50.9%  roofline   34.2%  limit   49.3%  over  50%  ratio 0.69 to 1.54
+  ('Qwen3.5-9B', 'a100', np.int64(1)) n= 14  hybrid   53.4% p90   59.5% p99   60.5%  roofline   46.2%  limit   30.0%  over 100%  ratio 1.48 to 1.61
+  ('Qwen3.5-9B', 'a100', np.int64(2)) n= 14  hybrid   46.6% p90   57.1% p99   60.8%  roofline   55.9%  limit   42.2%  over 100%  ratio 1.26 to 1.61
+  ('Qwen3.5-9B', 'a100', np.int64(4)) n= 14  hybrid   39.7% p90   49.7% p99   52.5%  roofline   69.7%  limit   56.2%  over 100%  ratio 1.08 to 1.53
+  ('Qwen3.5-9B', 'rtxa6000', np.int64(1)) n= 14  hybrid   59.4% p90   79.7% p99   81.9%  roofline   45.9%  limit   17.6%  over 100%  ratio 1.44 to 1.82
+  ('Qwen3.5-9B', 'rtxa6000', np.int64(2)) n= 14  hybrid   42.8% p90   56.1% p99   66.2%  roofline   55.6%  limit   31.0%  over 100%  ratio 1.11 to 1.68
+  ('Qwen3.5-9B', 'rtxa6000', np.int64(4)) n= 14  hybrid   25.9% p90   49.4% p99   58.6%  roofline   42.1%  limit   55.9%  over  50%  ratio 0.71 to 1.59
+
+By prompt shape
+  1k1k                             n= 91  hybrid   31.3% p90   59.5% p99   75.1%  roofline   40.5%  limit   40.2%  over  82%  ratio 0.69 to 1.84
+  8k1k                             n= 91  hybrid   35.0% p90   61.2% p99   80.1%  roofline   39.9%  limit   42.2%  over  85%  ratio 0.58 to 1.82
+
+Runs measured below the roofline limit, 5 of 182
+
+Sensitivity, true BF16 peak
+  Gemma 4 26B                      hybrid   31.0%
+  Llama 3.3 70B                    hybrid    8.4%
+  Qwen3.5-9B                       hybrid   48.4%
+
+Running batch below concurrency
+  Gemma 4 26B                      0 of 56
+  Llama 3.3 70B                    1 of 42
+  Qwen3.5-9B                       0 of 84

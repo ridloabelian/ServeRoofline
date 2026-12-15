@@ -1,0 +1,3 @@
+# InferenceX Actions run 39530755141, artifact 12315392770
+# server_logs_dsr1_8k1k_fp8_trt_tp8-pp1-dcp1-pcp1-ep8-dpafalse_disagg-false_spec-none_conc4_a1_h200-dgxc-slurm_02-639502d43fcf26a4f4f7
+# cache capacity only, extracted from the server logs

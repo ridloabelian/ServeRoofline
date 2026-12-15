@@ -1,0 +1,10 @@
+6640 single-turn rows written to data/splits/2026-10-28.json
+  train                 4068 rows  61.3%   369 curves  models  8  gpus  7
+  validation             653 rows   9.8%    53 curves  models  8  gpus  7
+  test_hardware         1134 rows  17.1%    96 curves  models  7  gpus  2
+  test_model             605 rows   9.1%    68 curves  models  2  gpus  6
+  test_both              148 rows   2.2%    19 curves  models  2  gpus  2
+  test_hardware_small     25 rows   0.4%     3 curves  models  1  gpus  2
+  excluded                 7 rows   0.1%     2 curves  models  2  gpus  2
+leakage checks passed
+duplicate checks passed (3 repeated configurations, each within one split)

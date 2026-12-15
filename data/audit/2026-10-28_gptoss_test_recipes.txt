@@ -1,0 +1,8 @@
+run 22865945355 commit 87250a0e2 mi325x vllm fp4: ['benchmarks/single_node/gptoss_fp4_mi325x.sh']
+    87250a0e2_benchmarks__single_node__gptoss_fp4_mi325x.sh:49: --gpu-memory-utilization 0.95 \
+    87250a0e2_benchmarks__single_node__gptoss_fp4_mi325x.sh:51: --block-size=64 \
+    87250a0e2_benchmarks__single_node__gptoss_fp4_mi325x.sh:60: --model "$MODEL" \
+run 26696264378 commit 7022b8918 mi325x vllm fp4: ['benchmarks/single_node/gptoss_fp4_mi325x.sh']
+    7022b8918_benchmarks__single_node__gptoss_fp4_mi325x.sh:56: --gpu-memory-utilization 0.95 \
+    7022b8918_benchmarks__single_node__gptoss_fp4_mi325x.sh:58: --block-size=64 \
+    7022b8918_benchmarks__single_node__gptoss_fp4_mi325x.sh:67: --model "$MODEL" \

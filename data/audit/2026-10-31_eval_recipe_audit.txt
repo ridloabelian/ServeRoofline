@@ -1,0 +1,53 @@
+llama70b: 681 usable runs
+dsr1: 286 usable runs
+minimaxm2.5: 409 usable runs
+gptoss: 395 usable runs
+glm: 170 usable runs
+kimik2.5: 143 usable runs
+minimaxm3: 446 usable runs
+qwen3.5: 350 usable runs
+dsv4: 310 usable runs
+
+flagged eager or no CUDA graphs, runs per model: {'dsv4': 7}
+
+cache bytes 1 but recipe sets no dtype: 18 rows
+  ('dsv4', '24943464864', 'mi355x', 'sglang', 'fp8', '8505ad068'): 6
+  ('dsv4', '29316772188', 'h200', 'sglang', 'fp8', '1ce6f5be2'): 12
+
+cache bytes 2 but recipe sets FP8: 34 rows
+  ('minimaxm3', '28671299958', 'b300', 'vllm', 'fp4', '040d8cc2e'): 22
+  ('minimaxm3', '30841588542', 'b300', 'vllm', 'fp4', 'fc5181f18'): 12
+
+eager or no CUDA graphs: 7 rows
+  ('dsv4', '24943464864', 'mi355x', 'sglang', 'fp8', '8505ad068'): 6
+  ('dsv4', '25037366122', 'mi355x', 'vllm', 'fp8', '18f85edb0'): 1
+
+fraction 0.9 not in recipe [0.8]: 1 rows
+  ('kimik2.5', '31148296509', 'b300', 'vllm', 'fp4', '3b6a21fdc'): 1
+
+no matching recipe (log or defaults): 130 rows
+  ('dsr1', '37898647160', 'b300', 'sglang', 'fp8', 'af75bc895'): 9
+  ('dsr1', '37935856210', 'b300', 'sglang', 'fp4', 'be864cf6e'): 13
+  ('dsr1', '38928303374', 'mi355x', 'atom', 'fp8', '4c080ec17'): 6
+  ('dsr1', '39166423424', 'mi355x', 'sglang', 'fp8', 'b27ceca91'): 7
+  ('dsr1', '39260981870', 'h200', 'sglang', 'fp8', 'd17e64670'): 5
+  ('dsr1', '39527054825', 'mi355x', 'atom', 'fp4', '44aaab1d0'): 8
+  ('dsr1', '39530755141', 'h200', 'trt', 'fp8', '36e0cebb2'): 5
+  ('dsr1', '39562635990', 'mi300x', 'sglang', 'fp8', 'c8fa96f46'): 5
+  ('dsr1', '39665000782', 'mi325x', 'sglang', 'fp8', '123415dba'): 5
+  ('qwen3.5', '36086631310', 'mi355x', 'sglang', 'fp8', '5b52e4a44'): 7
+  ('qwen3.5', '36507377618', 'mi355x', 'sglang', 'fp4', 'b9489aead'): 10
+  ('qwen3.5', '37713284788', 'b200', 'sglang', 'fp4', 'be27f890a'): 7
+  ('qwen3.5', '38143456084', 'mi355x', 'atom', 'fp4', 'ac737411f'): 10
+  ('qwen3.5', '38572671250', 'b300', 'sglang', 'fp8', '2e941106b'): 7
+  ('qwen3.5', '39261842343', 'mi325x', 'sglang', 'fp8', 'f1d43ab07'): 5
+  ('qwen3.5', '39448470381', 'mi355x', 'atom', 'fp8', 'b2be379a6'): 21
+
+recipe note contradicts name: 34 rows
+  ('minimaxm3', '28671299958', 'b300', 'vllm', 'fp4', '040d8cc2e'): 22
+  ('minimaxm3', '30841588542', 'b300', 'vllm', 'fp4', 'fc5181f18'): 12
+
+speedbench recipe only: 59 rows
+  ('kimik2.5', '31148296509', 'b300', 'vllm', 'fp4', '3b6a21fdc'): 25
+  ('minimaxm3', '28671299958', 'b300', 'vllm', 'fp4', '040d8cc2e'): 22
+  ('minimaxm3', '30841588542', 'b300', 'vllm', 'fp4', 'fc5181f18'): 12

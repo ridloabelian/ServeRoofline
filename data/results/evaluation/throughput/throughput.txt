@@ -1,0 +1,432 @@
+Median throughput error in percent (90th percentile), with the median TPOT error on the same runs
+
+cross-validation, near GPU, all
+  floor (measured TPOT)                    runs  3286  throughput    3.7 (   8.1)  TPOT    0.0
+  roofline TPOT                            runs  3286  throughput  232.0 ( 772.8)  TPOT   68.5
+  median efficiency                        runs  3286  throughput   36.1 ( 175.8)  TPOT   38.9
+  gradient boosting                        runs  3286  throughput   12.4 (  38.9)  TPOT   11.7
+  direct hybrid                            runs  3286  throughput   12.7 (  38.4)  TPOT   12.4
+  correction hybrid                        runs  3286  throughput   12.1 (  36.2)  TPOT   11.7
+  calibrated roofline                      runs  3286  throughput   21.0 (  53.2)  TPOT   24.4
+  WattGPU                                  runs  3286  throughput   27.0 (  77.1)  TPOT   24.2
+  roofline TPOT, one run                   runs  3028  throughput   31.6 (  86.6)  TPOT   32.4
+  calibrated roofline, one run             runs  3028  throughput   13.9 (  47.8)  TPOT   12.6
+  correction hybrid, one run               runs  3028  throughput   12.0 (  41.0)  TPOT   11.3
+
+cross-validation, near GPU, without 8k/1k at 64
+  floor (measured TPOT)                    runs  3100  throughput    3.8 (   7.9)  TPOT    0.0
+  roofline TPOT                            runs  3100  throughput  238.8 ( 793.4)  TPOT   69.1
+  median efficiency                        runs  3100  throughput   36.8 ( 181.8)  TPOT   39.5
+  gradient boosting                        runs  3100  throughput   12.5 (  38.9)  TPOT   11.6
+  direct hybrid                            runs  3100  throughput   12.7 (  38.2)  TPOT   12.4
+  correction hybrid                        runs  3100  throughput   12.0 (  36.1)  TPOT   11.5
+  calibrated roofline                      runs  3100  throughput   20.6 (  53.2)  TPOT   24.2
+  WattGPU                                  runs  3100  throughput   27.4 (  78.3)  TPOT   24.2
+  roofline TPOT, one run                   runs  2951  throughput   31.8 (  87.7)  TPOT   32.2
+  calibrated roofline, one run             runs  2951  throughput   13.8 (  46.8)  TPOT   12.5
+  correction hybrid, one run               runs  2951  throughput   11.9 (  40.6)  TPOT   11.3
+
+cross-validation, near GPU, 8k/1k at 64
+  floor (measured TPOT)                    runs   186  throughput    3.0 (  11.9)  TPOT    0.0
+  roofline TPOT                            runs   186  throughput  165.5 ( 331.5)  TPOT   59.5
+  median efficiency                        runs   186  throughput   24.4 (  51.6)  TPOT   35.1
+  gradient boosting                        runs   186  throughput   10.1 (  39.1)  TPOT   12.0
+  direct hybrid                            runs   186  throughput   12.9 (  39.5)  TPOT   13.0
+  correction hybrid                        runs   186  throughput   12.9 (  38.6)  TPOT   12.7
+  calibrated roofline                      runs   186  throughput   26.9 (  54.0)  TPOT   30.6
+  WattGPU                                  runs   186  throughput   21.0 (  52.9)  TPOT   22.1
+  roofline TPOT, one run                   runs    77  throughput   27.0 (  55.5)  TPOT   36.5
+  calibrated roofline, one run             runs    77  throughput   19.3 (  70.7)  TPOT   20.7
+  correction hybrid, one run               runs    77  throughput   17.4 (  65.1)  TPOT   14.2
+
+cross-validation, GPU family, all
+  floor (measured TPOT)                    runs  3286  throughput    3.7 (   8.1)  TPOT    0.0
+  roofline TPOT                            runs  3286  throughput  232.0 ( 772.8)  TPOT   68.5
+  median efficiency                        runs  3286  throughput   36.8 ( 172.0)  TPOT   39.9
+  gradient boosting                        runs  3286  throughput   21.1 (  50.4)  TPOT   24.4
+  direct hybrid                            runs  3286  throughput   17.7 (  48.7)  TPOT   22.1
+  correction hybrid                        runs  3286  throughput   16.6 (  49.8)  TPOT   19.7
+  calibrated roofline                      runs  3286  throughput   22.1 (  54.7)  TPOT   26.4
+  WattGPU                                  runs  3286  throughput   30.6 (  76.5)  TPOT   33.4
+  roofline TPOT, one run                   runs  3028  throughput   31.6 (  86.6)  TPOT   32.4
+  calibrated roofline, one run             runs  3028  throughput   13.6 (  51.4)  TPOT   13.2
+  correction hybrid, one run               runs  3028  throughput   14.5 (  44.0)  TPOT   14.1
+
+cross-validation, GPU family, without 8k/1k at 64
+  floor (measured TPOT)                    runs  3100  throughput    3.8 (   7.9)  TPOT    0.0
+  roofline TPOT                            runs  3100  throughput  238.8 ( 793.4)  TPOT   69.1
+  median efficiency                        runs  3100  throughput   37.5 ( 180.3)  TPOT   40.1
+  gradient boosting                        runs  3100  throughput   21.3 (  50.2)  TPOT   24.5
+  direct hybrid                            runs  3100  throughput   17.5 (  48.0)  TPOT   22.1
+  correction hybrid                        runs  3100  throughput   16.5 (  49.7)  TPOT   19.6
+  calibrated roofline                      runs  3100  throughput   21.9 (  54.5)  TPOT   26.1
+  WattGPU                                  runs  3100  throughput   30.7 (  77.7)  TPOT   33.4
+  roofline TPOT, one run                   runs  2951  throughput   31.8 (  87.7)  TPOT   32.2
+  calibrated roofline, one run             runs  2951  throughput   13.5 (  50.8)  TPOT   13.2
+  correction hybrid, one run               runs  2951  throughput   14.5 (  43.8)  TPOT   14.0
+
+cross-validation, GPU family, 8k/1k at 64
+  floor (measured TPOT)                    runs   186  throughput    3.0 (  11.9)  TPOT    0.0
+  roofline TPOT                            runs   186  throughput  165.5 ( 331.5)  TPOT   59.5
+  median efficiency                        runs   186  throughput   25.8 (  53.9)  TPOT   35.9
+  gradient boosting                        runs   186  throughput   19.9 (  52.7)  TPOT   23.3
+  direct hybrid                            runs   186  throughput   18.8 (  64.0)  TPOT   22.5
+  correction hybrid                        runs   186  throughput   17.0 (  52.2)  TPOT   22.7
+  calibrated roofline                      runs   186  throughput   27.1 (  61.7)  TPOT   29.1
+  WattGPU                                  runs   186  throughput   28.6 (  55.9)  TPOT   31.8
+  roofline TPOT, one run                   runs    77  throughput   27.0 (  55.5)  TPOT   36.5
+  calibrated roofline, one run             runs    77  throughput   17.8 (  66.0)  TPOT   19.4
+  correction hybrid, one run               runs    77  throughput   16.8 (  78.1)  TPOT   16.3
+
+cross-validation, newer generation, all
+  floor (measured TPOT)                    runs  2188  throughput    3.9 (   8.2)  TPOT    0.0
+  roofline TPOT                            runs  2188  throughput  214.3 ( 731.0)  TPOT   66.8
+  median efficiency                        runs  2188  throughput   36.4 ( 143.4)  TPOT   42.3
+  gradient boosting                        runs  2188  throughput   27.1 (  61.3)  TPOT   36.1
+  direct hybrid                            runs  2188  throughput   23.2 (  49.9)  TPOT   31.6
+  correction hybrid                        runs  2188  throughput   20.9 (  49.7)  TPOT   25.4
+  calibrated roofline                      runs  2188  throughput   25.4 (  52.5)  TPOT   32.9
+  WattGPU                                  runs  2188  throughput   45.9 (  70.4)  TPOT   90.7
+  roofline TPOT, one run                   runs  2050  throughput   33.6 (  85.0)  TPOT   34.3
+  calibrated roofline, one run             runs  2050  throughput   11.3 (  44.0)  TPOT   11.7
+  correction hybrid, one run               runs  2050  throughput   16.3 (  44.3)  TPOT   15.2
+
+cross-validation, newer generation, without 8k/1k at 64
+  floor (measured TPOT)                    runs  2066  throughput    3.9 (   8.2)  TPOT    0.0
+  roofline TPOT                            runs  2066  throughput  220.6 ( 752.5)  TPOT   67.5
+  median efficiency                        runs  2066  throughput   37.1 ( 147.9)  TPOT   42.0
+  gradient boosting                        runs  2066  throughput   26.4 (  60.8)  TPOT   34.6
+  direct hybrid                            runs  2066  throughput   23.0 (  49.9)  TPOT   31.3
+  correction hybrid                        runs  2066  throughput   20.9 (  49.5)  TPOT   25.3
+  calibrated roofline                      runs  2066  throughput   25.6 (  53.4)  TPOT   32.9
+  WattGPU                                  runs  2066  throughput   45.6 (  70.4)  TPOT   89.2
+  roofline TPOT, one run                   runs  1987  throughput   33.7 (  87.1)  TPOT   34.0
+  calibrated roofline, one run             runs  1987  throughput   11.2 (  44.1)  TPOT   11.6
+  correction hybrid, one run               runs  1987  throughput   16.1 (  44.5)  TPOT   15.1
+
+cross-validation, newer generation, 8k/1k at 64
+  floor (measured TPOT)                    runs   122  throughput    3.1 (   8.2)  TPOT    0.0
+  roofline TPOT                            runs   122  throughput  149.9 ( 288.6)  TPOT   58.0
+  median efficiency                        runs   122  throughput   32.1 (  53.0)  TPOT   50.0
+  gradient boosting                        runs   122  throughput   40.4 (  63.5)  TPOT   75.1
+  direct hybrid                            runs   122  throughput   27.2 (  49.3)  TPOT   36.5
+  correction hybrid                        runs   122  throughput   20.7 (  50.9)  TPOT   27.9
+  calibrated roofline                      runs   122  throughput   23.1 (  44.2)  TPOT   33.1
+  WattGPU                                  runs   122  throughput   49.1 (  67.5)  TPOT  107.6
+  roofline TPOT, one run                   runs    63  throughput   30.2 (  56.4)  TPOT   41.7
+  calibrated roofline, one run             runs    63  throughput   14.0 (  39.9)  TPOT   18.4
+  correction hybrid, one run               runs    63  throughput   20.8 (  42.8)  TPOT   20.9
+
+cross-validation, model, all
+  floor (measured TPOT)                    runs  3286  throughput    3.7 (   8.1)  TPOT    0.0
+  roofline TPOT                            runs  3286  throughput  232.0 ( 772.8)  TPOT   68.5
+  median efficiency                        runs  3286  throughput   35.4 ( 175.7)  TPOT   39.1
+  gradient boosting                        runs  3286  throughput   29.0 (  85.4)  TPOT   28.8
+  direct hybrid                            runs  3286  throughput   22.2 (  57.7)  TPOT   21.8
+  correction hybrid                        runs  3286  throughput   22.0 (  50.1)  TPOT   22.3
+  calibrated roofline                      runs  3286  throughput   22.8 (  75.1)  TPOT   23.6
+  WattGPU                                  runs  3286  throughput   33.3 (  77.0)  TPOT   31.5
+
+cross-validation, model, without 8k/1k at 64
+  floor (measured TPOT)                    runs  3100  throughput    3.8 (   7.9)  TPOT    0.0
+  roofline TPOT                            runs  3100  throughput  238.8 ( 793.4)  TPOT   69.1
+  median efficiency                        runs  3100  throughput   35.8 ( 183.1)  TPOT   39.7
+  gradient boosting                        runs  3100  throughput   28.9 (  83.5)  TPOT   28.2
+  direct hybrid                            runs  3100  throughput   22.4 (  57.5)  TPOT   22.0
+  correction hybrid                        runs  3100  throughput   22.0 (  50.3)  TPOT   22.3
+  calibrated roofline                      runs  3100  throughput   22.7 (  75.7)  TPOT   23.5
+  WattGPU                                  runs  3100  throughput   33.7 (  76.2)  TPOT   31.9
+
+cross-validation, model, 8k/1k at 64
+  floor (measured TPOT)                    runs   186  throughput    3.0 (  11.9)  TPOT    0.0
+  roofline TPOT                            runs   186  throughput  165.5 ( 331.5)  TPOT   59.5
+  median efficiency                        runs   186  throughput   25.9 (  50.4)  TPOT   35.0
+  gradient boosting                        runs   186  throughput   30.4 ( 120.4)  TPOT   36.3
+  direct hybrid                            runs   186  throughput   18.7 (  61.0)  TPOT   18.5
+  correction hybrid                        runs   186  throughput   21.3 (  45.7)  TPOT   22.4
+  calibrated roofline                      runs   186  throughput   23.2 (  51.4)  TPOT   26.6
+  WattGPU                                  runs   186  throughput   25.8 (  93.7)  TPOT   25.4
+
+cross-validation, architecture, all
+  floor (measured TPOT)                    runs  3286  throughput    3.7 (   8.1)  TPOT    0.0
+  roofline TPOT                            runs  3286  throughput  232.0 ( 772.8)  TPOT   68.5
+  median efficiency                        runs  3286  throughput   35.4 ( 175.3)  TPOT   39.2
+  gradient boosting                        runs  3286  throughput   27.8 (  72.7)  TPOT   28.3
+  direct hybrid                            runs  3286  throughput   24.1 (  64.0)  TPOT   24.1
+  correction hybrid                        runs  3286  throughput   23.8 (  57.6)  TPOT   24.7
+  calibrated roofline                      runs  3286  throughput   22.8 (  60.4)  TPOT   25.7
+  WattGPU                                  runs  3286  throughput   35.2 (  86.5)  TPOT   32.8
+
+cross-validation, architecture, without 8k/1k at 64
+  floor (measured TPOT)                    runs  3100  throughput    3.8 (   7.9)  TPOT    0.0
+  roofline TPOT                            runs  3100  throughput  238.8 ( 793.4)  TPOT   69.1
+  median efficiency                        runs  3100  throughput   35.8 ( 183.1)  TPOT   39.7
+  gradient boosting                        runs  3100  throughput   27.6 (  72.4)  TPOT   28.2
+  direct hybrid                            runs  3100  throughput   24.3 (  63.8)  TPOT   24.3
+  correction hybrid                        runs  3100  throughput   23.8 (  57.6)  TPOT   24.6
+  calibrated roofline                      runs  3100  throughput   22.7 (  60.9)  TPOT   25.4
+  WattGPU                                  runs  3100  throughput   35.6 (  85.5)  TPOT   33.1
+
+cross-validation, architecture, 8k/1k at 64
+  floor (measured TPOT)                    runs   186  throughput    3.0 (  11.9)  TPOT    0.0
+  roofline TPOT                            runs   186  throughput  165.5 ( 331.5)  TPOT   59.5
+  median efficiency                        runs   186  throughput   25.8 (  50.4)  TPOT   35.0
+  gradient boosting                        runs   186  throughput   30.0 (  83.5)  TPOT   31.0
+  direct hybrid                            runs   186  throughput   19.7 (  71.3)  TPOT   21.8
+  correction hybrid                        runs   186  throughput   23.2 (  52.8)  TPOT   26.0
+  calibrated roofline                      runs   186  throughput   25.4 (  56.0)  TPOT   29.8
+  WattGPU                                  runs   186  throughput   27.7 (  98.9)  TPOT   25.1
+
+cross-validation, both, all
+  floor (measured TPOT)                    runs  3286  throughput    3.7 (   8.1)  TPOT    0.0
+  roofline TPOT                            runs  3286  throughput  232.0 ( 772.8)  TPOT   68.5
+  median efficiency                        runs  3286  throughput   37.1 ( 169.8)  TPOT   40.0
+  gradient boosting                        runs  3286  throughput   31.5 (  73.5)  TPOT   34.0
+  direct hybrid                            runs  3286  throughput   24.9 (  58.3)  TPOT   28.3
+  correction hybrid                        runs  3286  throughput   25.1 (  55.6)  TPOT   27.5
+  calibrated roofline                      runs  3286  throughput   26.3 (  79.3)  TPOT   28.7
+  WattGPU                                  runs  3286  throughput   36.8 (  81.2)  TPOT   39.4
+
+cross-validation, both, without 8k/1k at 64
+  floor (measured TPOT)                    runs  3100  throughput    3.8 (   7.9)  TPOT    0.0
+  roofline TPOT                            runs  3100  throughput  238.8 ( 793.4)  TPOT   69.1
+  median efficiency                        runs  3100  throughput   37.8 ( 175.2)  TPOT   40.2
+  gradient boosting                        runs  3100  throughput   31.5 (  72.9)  TPOT   33.8
+  direct hybrid                            runs  3100  throughput   25.1 (  58.3)  TPOT   28.9
+  correction hybrid                        runs  3100  throughput   25.3 (  55.7)  TPOT   27.2
+  calibrated roofline                      runs  3100  throughput   26.1 (  80.3)  TPOT   28.5
+  WattGPU                                  runs  3100  throughput   36.8 (  80.9)  TPOT   39.4
+
+cross-validation, both, 8k/1k at 64
+  floor (measured TPOT)                    runs   186  throughput    3.0 (  11.9)  TPOT    0.0
+  roofline TPOT                            runs   186  throughput  165.5 ( 331.5)  TPOT   59.5
+  median efficiency                        runs   186  throughput   26.8 (  53.4)  TPOT   37.5
+  gradient boosting                        runs   186  throughput   31.9 (  90.8)  TPOT   36.5
+  direct hybrid                            runs   186  throughput   21.7 (  62.5)  TPOT   22.7
+  correction hybrid                        runs   186  throughput   23.2 (  50.2)  TPOT   29.0
+  calibrated roofline                      runs   186  throughput   29.1 (  70.3)  TPOT   32.6
+  WattGPU                                  runs   186  throughput   36.0 (  83.3)  TPOT   38.2
+
+Batch 1, all
+  floor (measured TPOT)                    runs   224  throughput    5.2 (  11.2)  TPOT    0.0
+  roofline TPOT                            runs   224  throughput   69.0 ( 168.8)  TPOT   37.0
+  calibrated roofline                      runs   224  throughput   25.4 (  39.9)  TPOT   41.3
+  correction hybrid (IX)                   runs   224  throughput   26.3 (  39.8)  TPOT   41.8
+
+Batch 1, without 8k/1k at 64
+  floor (measured TPOT)                    runs   208  throughput    5.2 (  11.1)  TPOT    0.0
+  roofline TPOT                            runs   208  throughput   68.1 ( 166.4)  TPOT   36.5
+  calibrated roofline                      runs   208  throughput   26.1 (  40.5)  TPOT   43.4
+  correction hybrid (IX)                   runs   208  throughput   26.2 (  39.8)  TPOT   41.5
+
+Batch 1, 8k/1k at 64
+  floor (measured TPOT)                    runs    16  throughput    3.9 (  19.3)  TPOT    0.0
+  roofline TPOT                            runs    16  throughput   92.4 ( 241.7)  TPOT   46.1
+  calibrated roofline                      runs    16  throughput   13.5 (  31.0)  TPOT   29.6
+  correction hybrid (IX)                   runs    16  throughput   31.0 (  44.6)  TPOT   45.4
+
+Batch 2, all
+  floor (measured TPOT)                    runs   258  throughput    4.3 (  20.3)  TPOT    0.0
+  roofline TPOT                            runs   258  throughput   41.4 (  83.6)  TPOT   25.6
+  calibrated roofline                      runs   258  throughput   28.3 (  43.7)  TPOT   46.9
+  correction hybrid (IX)                   runs   258  throughput   27.9 (  37.2)  TPOT   40.8
+  WattGPU                                  runs   258  throughput   58.2 ( 220.1)  TPOT   55.1
+  roofline TPOT, one run                   runs   258  throughput    4.4 (  53.3)  TPOT    3.8
+  calibrated roofline, one run             runs   258  throughput    8.6 (  32.4)  TPOT    5.7
+  correction hybrid (IX), one run          runs   258  throughput    4.4 (  21.5)  TPOT    5.3
+
+Batch 2, without 8k/1k at 64
+  floor (measured TPOT)                    runs   243  throughput    4.2 (  11.9)  TPOT    0.0
+  roofline TPOT                            runs   243  throughput   41.2 (  83.4)  TPOT   25.6
+  calibrated roofline                      runs   243  throughput   29.2 (  43.9)  TPOT   47.7
+  correction hybrid (IX)                   runs   243  throughput   27.9 (  37.1)  TPOT   40.7
+  WattGPU                                  runs   243  throughput   58.5 ( 252.7)  TPOT   56.4
+  roofline TPOT, one run                   runs   243  throughput    4.2 (  49.6)  TPOT    3.5
+  calibrated roofline, one run             runs   243  throughput    7.4 (  31.2)  TPOT    5.2
+  correction hybrid (IX), one run          runs   243  throughput    4.4 (  20.9)  TPOT    5.0
+
+Batch 2, 8k/1k at 64
+  floor (measured TPOT)                    runs    15  throughput    7.1 (  59.7)  TPOT    0.0
+  roofline TPOT                            runs    15  throughput   45.4 ( 101.2)  TPOT   26.3
+  calibrated roofline                      runs    15  throughput   17.7 (  23.8)  TPOT   35.9
+  correction hybrid (IX)                   runs    15  throughput   24.7 (  40.8)  TPOT   42.3
+  WattGPU                                  runs    15  throughput   44.4 ( 112.5)  TPOT   41.9
+  roofline TPOT, one run                   runs    15  throughput   21.1 (  66.0)  TPOT    7.4
+  calibrated roofline, one run             runs    15  throughput   31.5 (  50.4)  TPOT   16.7
+  correction hybrid (IX), one run          runs    15  throughput    5.0 (  43.2)  TPOT    8.1
+
+Batch 3, all
+  floor (measured TPOT)                    runs    45  throughput    6.2 (  31.7)  TPOT    0.0
+  roofline TPOT                            runs    45  throughput   26.8 (  68.4)  TPOT   17.6
+  calibrated roofline                      runs    45  throughput   28.8 (  42.2)  TPOT   53.0
+  correction hybrid (IX)                   runs    45  throughput   35.6 (  41.5)  TPOT   63.0
+  correction hybrid (IX+B)                 runs    45  throughput    6.9 (  17.8)  TPOT   11.5
+  WattGPU                                  runs    45  throughput   29.8 ( 289.2)  TPOT   38.0
+  roofline TPOT, one run                   runs    45  throughput    5.8 (  34.8)  TPOT    5.5
+  calibrated roofline, one run             runs    45  throughput   11.1 (  39.4)  TPOT    6.2
+  correction hybrid (IX), one run          runs    45  throughput    6.0 (  26.1)  TPOT    6.1
+  correction hybrid (IX+B), one run        runs    45  throughput    7.4 (  26.8)  TPOT    4.2
+  calibrated roofline (IX+B), one run      runs    45  throughput   11.9 (  39.3)  TPOT    6.5
+
+Batch 3, without 8k/1k at 64
+  floor (measured TPOT)                    runs    45  throughput    6.2 (  31.7)  TPOT    0.0
+  roofline TPOT                            runs    45  throughput   26.8 (  68.4)  TPOT   17.6
+  calibrated roofline                      runs    45  throughput   28.8 (  42.2)  TPOT   53.0
+  correction hybrid (IX)                   runs    45  throughput   35.6 (  41.5)  TPOT   63.0
+  correction hybrid (IX+B)                 runs    45  throughput    6.9 (  17.8)  TPOT   11.5
+  WattGPU                                  runs    45  throughput   29.8 ( 289.2)  TPOT   38.0
+  roofline TPOT, one run                   runs    45  throughput    5.8 (  34.8)  TPOT    5.5
+  calibrated roofline, one run             runs    45  throughput   11.1 (  39.4)  TPOT    6.2
+  correction hybrid (IX), one run          runs    45  throughput    6.0 (  26.1)  TPOT    6.1
+  correction hybrid (IX+B), one run        runs    45  throughput    7.4 (  26.8)  TPOT    4.2
+  calibrated roofline (IX+B), one run      runs    45  throughput   11.9 (  39.3)  TPOT    6.5
+
+Batch 4, new model families, all
+  floor (measured TPOT)                    runs    35  throughput    3.9 (   7.3)  TPOT    0.0
+  roofline TPOT                            runs    35  throughput   38.0 (  71.8)  TPOT   25.3
+  calibrated roofline                      runs    35  throughput   26.9 (  43.8)  TPOT   43.6
+  correction hybrid (IX)                   runs    35  throughput   34.5 (  42.0)  TPOT   55.5
+  correction hybrid (IX+B)                 runs    35  throughput    7.7 (  19.7)  TPOT   10.4
+  WattGPU                                  runs    35  throughput   56.6 ( 151.0)  TPOT   49.1
+  roofline TPOT, one run                   runs    35  throughput    3.1 (  17.3)  TPOT    3.8
+  calibrated roofline, one run             runs    35  throughput    7.1 (  35.2)  TPOT    4.0
+  correction hybrid (IX), one run          runs    35  throughput    5.1 (  11.2)  TPOT    4.9
+  correction hybrid (IX+B), one run        runs    35  throughput   10.6 (  22.2)  TPOT    6.2
+  calibrated roofline (IX+B), one run      runs    35  throughput    7.8 (  38.1)  TPOT    4.2
+
+Batch 4, new model families, without 8k/1k at 64
+  floor (measured TPOT)                    runs    35  throughput    3.9 (   7.3)  TPOT    0.0
+  roofline TPOT                            runs    35  throughput   38.0 (  71.8)  TPOT   25.3
+  calibrated roofline                      runs    35  throughput   26.9 (  43.8)  TPOT   43.6
+  correction hybrid (IX)                   runs    35  throughput   34.5 (  42.0)  TPOT   55.5
+  correction hybrid (IX+B)                 runs    35  throughput    7.7 (  19.7)  TPOT   10.4
+  WattGPU                                  runs    35  throughput   56.6 ( 151.0)  TPOT   49.1
+  roofline TPOT, one run                   runs    35  throughput    3.1 (  17.3)  TPOT    3.8
+  calibrated roofline, one run             runs    35  throughput    7.1 (  35.2)  TPOT    4.0
+  correction hybrid (IX), one run          runs    35  throughput    5.1 (  11.2)  TPOT    4.9
+  correction hybrid (IX+B), one run        runs    35  throughput   10.6 (  22.2)  TPOT    6.2
+  calibrated roofline (IX+B), one run      runs    35  throughput    7.8 (  38.1)  TPOT    4.2
+
+Batch 4, two and four H100 SXM, all
+  floor (measured TPOT)                    runs    20  throughput    4.5 (   6.3)  TPOT    0.0
+  roofline TPOT                            runs    20  throughput   77.1 ( 368.3)  TPOT   40.8
+  calibrated roofline                      runs    20  throughput   28.8 (  34.3)  TPOT   47.8
+  correction hybrid (IX)                   runs    20  throughput   17.2 (  28.5)  TPOT   20.6
+  correction hybrid (IX+B)                 runs    20  throughput   16.5 (  50.4)  TPOT   14.7
+  WattGPU                                  runs    20  throughput   19.4 (  70.3)  TPOT   24.4
+  roofline TPOT, one run                   runs    20  throughput    5.0 ( 149.8)  TPOT    6.2
+  calibrated roofline, one run             runs    20  throughput    9.1 (  28.4)  TPOT    6.0
+  correction hybrid (IX), one run          runs    20  throughput    6.9 (  25.3)  TPOT    7.2
+  correction hybrid (IX+B), one run        runs    20  throughput    4.8 (  25.1)  TPOT   10.9
+  calibrated roofline (IX+B), one run      runs    20  throughput    7.9 (  28.0)  TPOT    5.3
+
+Batch 4, two and four H100 SXM, without 8k/1k at 64
+  floor (measured TPOT)                    runs    20  throughput    4.5 (   6.3)  TPOT    0.0
+  roofline TPOT                            runs    20  throughput   77.1 ( 368.3)  TPOT   40.8
+  calibrated roofline                      runs    20  throughput   28.8 (  34.3)  TPOT   47.8
+  correction hybrid (IX)                   runs    20  throughput   17.2 (  28.5)  TPOT   20.6
+  correction hybrid (IX+B)                 runs    20  throughput   16.5 (  50.4)  TPOT   14.7
+  WattGPU                                  runs    20  throughput   19.4 (  70.3)  TPOT   24.4
+  roofline TPOT, one run                   runs    20  throughput    5.0 ( 149.8)  TPOT    6.2
+  calibrated roofline, one run             runs    20  throughput    9.1 (  28.4)  TPOT    6.0
+  correction hybrid (IX), one run          runs    20  throughput    6.9 (  25.3)  TPOT    7.2
+  correction hybrid (IX+B), one run        runs    20  throughput    4.8 (  25.1)  TPOT   10.9
+  calibrated roofline (IX+B), one run      runs    20  throughput    7.9 (  28.0)  TPOT    5.3
+
+Batch 4, MI350X, default kernels, all
+  floor (measured TPOT)                    runs    20  throughput    3.3 (   7.8)  TPOT    0.0
+  roofline TPOT                            runs    20  throughput  331.2 ( 437.2)  TPOT   75.4
+  calibrated roofline                      runs    20  throughput   39.3 (  70.4)  TPOT   51.9
+  correction hybrid (IX)                   runs    20  throughput   25.1 (  67.3)  TPOT   23.9
+  correction hybrid (IX+B)                 runs    20  throughput   26.3 (  98.3)  TPOT   24.4
+  WattGPU                                  runs    20  throughput   53.7 (  66.6)  TPOT  107.9
+  roofline TPOT, one run                   runs    20  throughput   22.8 (  60.4)  TPOT   23.3
+  calibrated roofline, one run             runs    20  throughput   39.1 ( 155.6)  TPOT   37.0
+  correction hybrid (IX), one run          runs    20  throughput   28.1 (  73.1)  TPOT   33.1
+  correction hybrid (IX+B), one run        runs    20  throughput   26.1 ( 107.4)  TPOT   30.7
+  calibrated roofline (IX+B), one run      runs    20  throughput   44.2 ( 169.2)  TPOT   38.7
+
+Batch 4, MI350X, default kernels, without 8k/1k at 64
+  floor (measured TPOT)                    runs    20  throughput    3.3 (   7.8)  TPOT    0.0
+  roofline TPOT                            runs    20  throughput  331.2 ( 437.2)  TPOT   75.4
+  calibrated roofline                      runs    20  throughput   39.3 (  70.4)  TPOT   51.9
+  correction hybrid (IX)                   runs    20  throughput   25.1 (  67.3)  TPOT   23.9
+  correction hybrid (IX+B)                 runs    20  throughput   26.3 (  98.3)  TPOT   24.4
+  WattGPU                                  runs    20  throughput   53.7 (  66.6)  TPOT  107.9
+  roofline TPOT, one run                   runs    20  throughput   22.8 (  60.4)  TPOT   23.3
+  calibrated roofline, one run             runs    20  throughput   39.1 ( 155.6)  TPOT   37.0
+  correction hybrid (IX), one run          runs    20  throughput   28.1 (  73.1)  TPOT   33.1
+  correction hybrid (IX+B), one run        runs    20  throughput   26.1 ( 107.4)  TPOT   30.7
+  calibrated roofline (IX+B), one run      runs    20  throughput   44.2 ( 169.2)  TPOT   38.7
+
+Batch 4, MI350X, AITER kernels, all
+  floor (measured TPOT)                    runs    20  throughput    3.7 (   8.0)  TPOT    0.0
+  roofline TPOT                            runs    20  throughput  134.9 ( 330.7)  TPOT   55.9
+  calibrated roofline                      runs    20  throughput   38.0 (  60.3)  TPOT   70.1
+  correction hybrid (IX)                   runs    20  throughput   26.7 (  42.7)  TPOT   44.7
+  correction hybrid (IX+B)                 runs    20  throughput   17.0 (  33.8)  TPOT   22.4
+  WattGPU                                  runs    20  throughput   58.8 (  69.3)  TPOT  156.5
+  roofline TPOT, one run                   runs    20  throughput   14.7 (  30.3)  TPOT   21.7
+  calibrated roofline, one run             runs    20  throughput   23.8 (  48.3)  TPOT   18.9
+  correction hybrid (IX), one run          runs    20  throughput   18.3 (  31.0)  TPOT   24.6
+  correction hybrid (IX+B), one run        runs    20  throughput   13.8 (  33.1)  TPOT   14.8
+  calibrated roofline (IX+B), one run      runs    20  throughput   24.1 (  51.4)  TPOT   21.8
+
+Batch 4, MI350X, AITER kernels, without 8k/1k at 64
+  floor (measured TPOT)                    runs    20  throughput    3.7 (   8.0)  TPOT    0.0
+  roofline TPOT                            runs    20  throughput  134.9 ( 330.7)  TPOT   55.9
+  calibrated roofline                      runs    20  throughput   38.0 (  60.3)  TPOT   70.1
+  correction hybrid (IX)                   runs    20  throughput   26.7 (  42.7)  TPOT   44.7
+  correction hybrid (IX+B)                 runs    20  throughput   17.0 (  33.8)  TPOT   22.4
+  WattGPU                                  runs    20  throughput   58.8 (  69.3)  TPOT  156.5
+  roofline TPOT, one run                   runs    20  throughput   14.7 (  30.3)  TPOT   21.7
+  calibrated roofline, one run             runs    20  throughput   23.8 (  48.3)  TPOT   18.9
+  correction hybrid (IX), one run          runs    20  throughput   18.3 (  31.0)  TPOT   24.6
+  correction hybrid (IX+B), one run        runs    20  throughput   13.8 (  33.1)  TPOT   14.8
+  calibrated roofline (IX+B), one run      runs    20  throughput   24.1 (  51.4)  TPOT   21.8
+
+Batch 5, SGLang, all
+  floor (measured TPOT)                    runs    20  throughput    5.5 ( 143.1)  TPOT    0.0
+  roofline TPOT                            runs    20  throughput   49.9 ( 138.8)  TPOT   29.3
+  calibrated roofline                      runs    20  throughput   39.4 (  51.5)  TPOT   80.8
+  correction hybrid (IX)                   runs    20  throughput   30.1 (  55.2)  TPOT   46.3
+  correction hybrid (IX+B)                 runs    20  throughput    8.6 (  94.2)  TPOT    3.1
+  WattGPU                                  runs    20  throughput   49.3 (  97.7)  TPOT   91.7
+  roofline TPOT, one run                   runs    20  throughput    2.9 ( 107.4)  TPOT    4.2
+  calibrated roofline, one run             runs    20  throughput   18.8 ( 112.0)  TPOT    6.4
+  correction hybrid (IX), one run          runs    20  throughput    5.0 ( 109.5)  TPOT    5.1
+  correction hybrid (IX+B), one run        runs    20  throughput    8.1 ( 114.4)  TPOT    2.5
+  calibrated roofline (IX+B), one run      runs    20  throughput   18.3 ( 112.2)  TPOT    6.6
+
+Batch 5, SGLang, without 8k/1k at 64
+  floor (measured TPOT)                    runs    20  throughput    5.5 ( 143.1)  TPOT    0.0
+  roofline TPOT                            runs    20  throughput   49.9 ( 138.8)  TPOT   29.3
+  calibrated roofline                      runs    20  throughput   39.4 (  51.5)  TPOT   80.8
+  correction hybrid (IX)                   runs    20  throughput   30.1 (  55.2)  TPOT   46.3
+  correction hybrid (IX+B)                 runs    20  throughput    8.6 (  94.2)  TPOT    3.1
+  WattGPU                                  runs    20  throughput   49.3 (  97.7)  TPOT   91.7
+  roofline TPOT, one run                   runs    20  throughput    2.9 ( 107.4)  TPOT    4.2
+  calibrated roofline, one run             runs    20  throughput   18.8 ( 112.0)  TPOT    6.4
+  correction hybrid (IX), one run          runs    20  throughput    5.0 ( 109.5)  TPOT    5.1
+  correction hybrid (IX+B), one run        runs    20  throughput    8.1 ( 114.4)  TPOT    2.5
+  calibrated roofline (IX+B), one run      runs    20  throughput   18.3 ( 112.2)  TPOT    6.6
+
+Batch 5, vLLM, all
+  floor (measured TPOT)                    runs    15  throughput    4.7 (   5.9)  TPOT    0.0
+  roofline TPOT                            runs    15  throughput   43.7 ( 114.5)  TPOT   27.1
+  calibrated roofline                      runs    15  throughput   38.1 (  44.8)  TPOT   66.2
+  correction hybrid (IX)                   runs    15  throughput   29.7 (  35.0)  TPOT   47.5
+  WattGPU                                  runs    15  throughput   48.1 (  63.0)  TPOT  102.6
+  roofline TPOT, one run                   runs    15  throughput    2.0 (  75.3)  TPOT    6.7
+  calibrated roofline, one run             runs    15  throughput   14.1 (  27.0)  TPOT    9.0
+  correction hybrid (IX), one run          runs    15  throughput    4.1 (  17.2)  TPOT    6.3
+
+Batch 5, vLLM, without 8k/1k at 64
+  floor (measured TPOT)                    runs    15  throughput    4.7 (   5.9)  TPOT    0.0
+  roofline TPOT                            runs    15  throughput   43.7 ( 114.5)  TPOT   27.1
+  calibrated roofline                      runs    15  throughput   38.1 (  44.8)  TPOT   66.2
+  correction hybrid (IX)                   runs    15  throughput   29.7 (  35.0)  TPOT   47.5
+  WattGPU                                  runs    15  throughput   48.1 (  63.0)  TPOT  102.6
+  roofline TPOT, one run                   runs    15  throughput    2.0 (  75.3)  TPOT    6.7
+  calibrated roofline, one run             runs    15  throughput   14.1 (  27.0)  TPOT    9.0
+  correction hybrid (IX), one run          runs    15  throughput    4.1 (  17.2)  TPOT    6.3

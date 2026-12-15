@@ -1,0 +1,148 @@
+run 20216754736 commit 029199755 h200 trt fp8: ['benchmarks/dsr1_fp8_h200_trt_slurm.sh']
+    029199755_benchmarks__dsr1_fp8_h200_trt_slurm.sh:34: max_batch_size: 128
+    029199755_benchmarks__dsr1_fp8_h200_trt_slurm.sh:39: free_gpu_memory_fraction: 0.75
+    029199755_benchmarks__dsr1_fp8_h200_trt_slurm.sh:65: --max_num_tokens=$MAX_NUM_TOKENS \
+    029199755_benchmarks__dsr1_fp8_h200_trt_slurm.sh:66: --tp_size=$TP --ep_size=$EP_SIZE \
+run 21012127808 commit 2be3de60f mi355x atom fp8: ['benchmarks/dsr1_fp8_mi355x_atom_slurm.sh']
+    2be3de60f_benchmarks__dsr1_fp8_mi355x_atom_slurm.sh:33: EP=" --enable-expert-parallel"
+    2be3de60f_benchmarks__dsr1_fp8_mi355x_atom_slurm.sh:45: --kv_cache_dtype fp8 $CALCULATED_MAX_MODEL_LEN $EP \
+    2be3de60f_benchmarks__dsr1_fp8_mi355x_atom_slurm.sh:46: --block-size $BLOCK_SIZE > $SERVER_LOG 2>&1 &
+run 21484110885 commit ec7bafaae b200 trt fp8: ['benchmarks/dsr1_fp8_b200_trt.sh']
+    ec7bafaae_benchmarks__dsr1_fp8_b200_trt.sh:66: max_batch_size: $CUDA_GRAPH_MAX_BATCH_SIZE
+    ec7bafaae_benchmarks__dsr1_fp8_b200_trt.sh:71: free_gpu_memory_fraction: $KV_CACHE_FREE_MEM_FRACTION
+    ec7bafaae_benchmarks__dsr1_fp8_b200_trt.sh:89: batch_wait_timeout_iters: 40
+    ec7bafaae_benchmarks__dsr1_fp8_b200_trt.sh:90: batch_wait_max_tokens_ratio: 0.8
+    ec7bafaae_benchmarks__dsr1_fp8_b200_trt.sh:101: # [2^i for i in range(8)] + [i for i in range(256, max_num_tokens, 256)] + [max_num_tokens]
+    ec7bafaae_benchmarks__dsr1_fp8_b200_trt.sh:122: --max_num_tokens=$MAX_NUM_TOKENS \
+    ec7bafaae_benchmarks__dsr1_fp8_b200_trt.sh:123: --tp_size=$TP --ep_size=$EP_SIZE \
+run 21640806486 commit 6eecc0e66 b200 trt fp4: ['benchmarks/dsr1_fp4_b200_trt.sh']
+    6eecc0e66_benchmarks__dsr1_fp4_b200_trt.sh:50: max_batch_size: $CUDA_GRAPH_MAX_BATCH_SIZE
+    6eecc0e66_benchmarks__dsr1_fp4_b200_trt.sh:55: free_gpu_memory_fraction: 0.8
+    6eecc0e66_benchmarks__dsr1_fp4_b200_trt.sh:78: # [2^i for i in range(8)] + [i for i in range(256, max_num_tokens, 256)] + [max_num_tokens]
+    6eecc0e66_benchmarks__dsr1_fp4_b200_trt.sh:96: --max_num_tokens=$MAX_NUM_TOKENS \
+    6eecc0e66_benchmarks__dsr1_fp4_b200_trt.sh:97: --tp_size=$TP --ep_size=$EP_SIZE \
+run 22411648488 commit 8944a358c mi355x atom fp4: ['benchmarks/single_node/dsr1_fp4_mi355x_atom.sh']
+    8944a358c_benchmarks__single_node__dsr1_fp4_mi355x_atom.sh:35: EP=" --enable-expert-parallel"
+    8944a358c_benchmarks__single_node__dsr1_fp4_mi355x_atom.sh:47: --kv_cache_dtype fp8 $CALCULATED_MAX_MODEL_LEN $EP \
+    8944a358c_benchmarks__single_node__dsr1_fp4_mi355x_atom.sh:48: --block-size $BLOCK_SIZE > $SERVER_LOG 2>&1 &
+run 22469096331 commit f267602ff mi300x sglang fp8: ['benchmarks/single_node/dsr1_fp8_mi300x.sh']
+    f267602ff_benchmarks__single_node__dsr1_fp8_mi300x.sh:43: --mem-fraction-static=0.8 \
+    f267602ff_benchmarks__single_node__dsr1_fp8_mi300x.sh:45: --chunked-prefill-size=131072 \
+    f267602ff_benchmarks__single_node__dsr1_fp8_mi300x.sh:48: --kv-cache-dtype fp8_e4m3 \
+    f267602ff_benchmarks__single_node__dsr1_fp8_mi300x.sh:49: --attention-backend aiter \
+run 22469096331 commit f267602ff mi355x sglang fp4: ['benchmarks/single_node/dsr1_fp4_mi355x.sh']
+    f267602ff_benchmarks__single_node__dsr1_fp4_mi355x.sh:37: --chunked-prefill-size=$PREFILL_SIZE \
+    f267602ff_benchmarks__single_node__dsr1_fp4_mi355x.sh:38: --mem-fraction-static=0.8 \
+    f267602ff_benchmarks__single_node__dsr1_fp4_mi355x.sh:43: --attention-backend aiter \
+    f267602ff_benchmarks__single_node__dsr1_fp4_mi355x.sh:44: --kv-cache-dtype fp8_e4m3 > $SERVER_LOG 2>&1 &
+run 22725876766 commit 9d39c92ee mi355x sglang fp8: ['benchmarks/single_node/dsr1_fp8_mi355x.sh']
+    9d39c92ee_benchmarks__single_node__dsr1_fp8_mi355x.sh:31: --attention-backend aiter \
+    9d39c92ee_benchmarks__single_node__dsr1_fp8_mi355x.sh:37: --chunked-prefill-size 196608 \
+    9d39c92ee_benchmarks__single_node__dsr1_fp8_mi355x.sh:38: --mem-fraction-static 0.8 --disable-radix-cache \
+    9d39c92ee_benchmarks__single_node__dsr1_fp8_mi355x.sh:41: --kv-cache-dtype fp8_e4m3 \
+run 23552373331 commit 12ba0ae07 b200 sglang fp4: ['benchmarks/single_node/dsr1_fp4_b200.sh']
+    12ba0ae07_benchmarks__single_node__dsr1_fp4_b200.sh:40: --cuda-graph-max-bs 256 --max-running-requests 256 --mem-fraction-static 0.85 --kv-cache-dtype fp8_e4m3 \
+    12ba0ae07_benchmarks__single_node__dsr1_fp4_b200.sh:41: --chunked-prefill-size 16384 \
+    12ba0ae07_benchmarks__single_node__dsr1_fp4_b200.sh:42: --ep-size $EP_SIZE --quantization modelopt_fp4 --enable-flashinfer-allreduce-fusion --scheduler-recv-interval $SCHEDULER_RECV_INTERVAL \
+    12ba0ae07_benchmarks__single_node__dsr1_fp4_b200.sh:43: --enable-symm-mem --disable-radix-cache --attention-backend trtllm_mla --moe-runner-backend flashinfer_trtllm --stream-interval 10 > $SERVER_LOG 2>&1 
+run 23552373331 commit 12ba0ae07 b200 sglang fp8: ['benchmarks/single_node/dsr1_fp8_b200.sh']
+    12ba0ae07_benchmarks__single_node__dsr1_fp8_b200.sh:36: # Setting these values (passed in to --cuda-graph-max-bs and --max-running-requests) as the maximum concurrency
+    12ba0ae07_benchmarks__single_node__dsr1_fp8_b200.sh:50: # Setting these values (passed in to --cuda-graph-max-bs and --max-running-requests) as the maximum concurrency
+    12ba0ae07_benchmarks__single_node__dsr1_fp8_b200.sh:72: --cuda-graph-max-bs $CUDA_GRAPH_MAX_BATCH_SIZE --max-running-requests $MAX_RUNNING_REQUESTS \
+    12ba0ae07_benchmarks__single_node__dsr1_fp8_b200.sh:73: --mem-fraction-static $MEM_FRAC_STATIC --kv-cache-dtype fp8_e4m3 --chunked-prefill-size $CHUNKED_PREFILL_SIZE --max-prefill-tokens $MAX_PREFILL_TOKENS
+    12ba0ae07_benchmarks__single_node__dsr1_fp8_b200.sh:75: --attention-backend trtllm_mla --stream-interval 30 --ep-size $EP_SIZE --moe-runner-backend flashinfer_trtllm --quantization fp8 > $SERVER_LOG 2>&1 &
+run 23552373331 commit 12ba0ae07 h200 sglang fp8: ['benchmarks/single_node/dsr1_fp8_h200.sh']
+    12ba0ae07_benchmarks__single_node__dsr1_fp8_h200.sh:34: --disable-radix-cache --max-running-requests 512 --cuda-graph-max-bs 512 \
+    12ba0ae07_benchmarks__single_node__dsr1_fp8_h200.sh:35: --chunked-prefill-size 32768 --max-prefill-tokens 32768 --mem-fraction-static 0.82 \
+    12ba0ae07_benchmarks__single_node__dsr1_fp8_h200.sh:36: --attention-backend flashinfer --stream-interval 10 \
+    12ba0ae07_benchmarks__single_node__dsr1_fp8_h200.sh:43: --disable-radix-cache --max-running-requests 256 --cuda-graph-max-bs 256 \
+    12ba0ae07_benchmarks__single_node__dsr1_fp8_h200.sh:44: --chunked-prefill-size 32768 --max-prefill-tokens 32768 --mem-fraction-static 0.82 \
+    12ba0ae07_benchmarks__single_node__dsr1_fp8_h200.sh:45: --attention-backend flashinfer --stream-interval 10 \
+run 25980019087 commit 2caa27420 h200 sglang fp8: ['benchmarks/single_node/dsr1_fp8_h200.sh']
+    2caa27420_benchmarks__single_node__dsr1_fp8_h200.sh:40: --disable-radix-cache --max-running-requests 512 --cuda-graph-max-bs 512 \
+    2caa27420_benchmarks__single_node__dsr1_fp8_h200.sh:41: --chunked-prefill-size 32768 --max-prefill-tokens 32768 --mem-fraction-static 0.82 \
+    2caa27420_benchmarks__single_node__dsr1_fp8_h200.sh:42: --attention-backend flashinfer --stream-interval 10 \
+    2caa27420_benchmarks__single_node__dsr1_fp8_h200.sh:49: --disable-radix-cache --max-running-requests 256 --cuda-graph-max-bs 256 \
+    2caa27420_benchmarks__single_node__dsr1_fp8_h200.sh:50: --chunked-prefill-size 32768 --max-prefill-tokens 32768 --mem-fraction-static 0.82 \
+    2caa27420_benchmarks__single_node__dsr1_fp8_h200.sh:51: --attention-backend flashinfer --stream-interval 10 \
+run 26008678094 commit c5edd53d6 mi300x sglang fp8: ['benchmarks/single_node/dsr1_fp8_mi300x.sh']
+    c5edd53d6_benchmarks__single_node__dsr1_fp8_mi300x.sh:51: --mem-fraction-static=0.8 \
+    c5edd53d6_benchmarks__single_node__dsr1_fp8_mi300x.sh:53: --chunked-prefill-size=131072 \
+    c5edd53d6_benchmarks__single_node__dsr1_fp8_mi300x.sh:56: --kv-cache-dtype fp8_e4m3 \
+    c5edd53d6_benchmarks__single_node__dsr1_fp8_mi300x.sh:57: --attention-backend aiter \
+run 26016868638 commit 1551f9941 h200 trt fp8: ['benchmarks/single_node/dsr1_fp8_h200_trt.sh']
+    1551f9941_benchmarks__single_node__dsr1_fp8_h200_trt.sh:37: max_batch_size: 128
+    1551f9941_benchmarks__single_node__dsr1_fp8_h200_trt.sh:42: free_gpu_memory_fraction: 0.75
+    1551f9941_benchmarks__single_node__dsr1_fp8_h200_trt.sh:79: --max_num_tokens=$MAX_NUM_TOKENS \
+    1551f9941_benchmarks__single_node__dsr1_fp8_h200_trt.sh:80: --tp_size=$TP --ep_size=$EP_SIZE \
+run 26016874169 commit fff537389 b200 trt fp8: ['benchmarks/single_node/dsr1_fp8_b200_trt.sh']
+    fff537389_benchmarks__single_node__dsr1_fp8_b200_trt.sh:58: max_batch_size: $CUDA_GRAPH_MAX_BATCH_SIZE
+    fff537389_benchmarks__single_node__dsr1_fp8_b200_trt.sh:63: free_gpu_memory_fraction: $KV_CACHE_FREE_MEM_FRACTION
+    fff537389_benchmarks__single_node__dsr1_fp8_b200_trt.sh:81: batch_wait_timeout_iters: 40
+    fff537389_benchmarks__single_node__dsr1_fp8_b200_trt.sh:82: batch_wait_max_tokens_ratio: 0.8
+    fff537389_benchmarks__single_node__dsr1_fp8_b200_trt.sh:102: # [2^i for i in range(8)] + [i for i in range(256, max_num_tokens, 256)] + [max_num_tokens]
+    fff537389_benchmarks__single_node__dsr1_fp8_b200_trt.sh:123: --max_num_tokens=$MAX_NUM_TOKENS \
+    fff537389_benchmarks__single_node__dsr1_fp8_b200_trt.sh:124: --tp_size=$TP --ep_size=$EP_SIZE \
+run 26016880548 commit 8339f64dd b200 trt fp4: ['benchmarks/single_node/dsr1_fp4_b200_trt.sh']
+    8339f64dd_benchmarks__single_node__dsr1_fp4_b200_trt.sh:50: max_batch_size: $CUDA_GRAPH_MAX_BATCH_SIZE
+    8339f64dd_benchmarks__single_node__dsr1_fp4_b200_trt.sh:55: free_gpu_memory_fraction: 0.8
+    8339f64dd_benchmarks__single_node__dsr1_fp4_b200_trt.sh:87: # [2^i for i in range(8)] + [i for i in range(256, max_num_tokens, 256)] + [max_num_tokens]
+    8339f64dd_benchmarks__single_node__dsr1_fp4_b200_trt.sh:105: --max_num_tokens=$MAX_NUM_TOKENS \
+    8339f64dd_benchmarks__single_node__dsr1_fp4_b200_trt.sh:106: --tp_size=$TP --ep_size=$EP_SIZE \
+run 26130617239 commit fa3adc6b0 mi355x atom fp4: ['benchmarks/single_node/dsr1_fp4_mi355x_atom.sh']
+    fa3adc6b0_benchmarks__single_node__dsr1_fp4_mi355x_atom.sh:40: EP=" --enable-expert-parallel"
+    fa3adc6b0_benchmarks__single_node__dsr1_fp4_mi355x_atom.sh:55: --kv_cache_dtype fp8 $CALCULATED_MAX_MODEL_LEN $EP \
+    fa3adc6b0_benchmarks__single_node__dsr1_fp4_mi355x_atom.sh:56: --block-size $BLOCK_SIZE > $SERVER_LOG 2>&1 &
+run 26130617530 commit e7003ff85 mi355x atom fp8: ['benchmarks/single_node/dsr1_fp8_mi355x_atom.sh']
+    e7003ff85_benchmarks__single_node__dsr1_fp8_mi355x_atom.sh:40: EP=" --enable-expert-parallel"
+    e7003ff85_benchmarks__single_node__dsr1_fp8_mi355x_atom.sh:55: --kv_cache_dtype fp8 $CALCULATED_MAX_MODEL_LEN $EP \
+    e7003ff85_benchmarks__single_node__dsr1_fp8_mi355x_atom.sh:56: --block-size $BLOCK_SIZE > $SERVER_LOG 2>&1 &
+run 26306422380 commit 6a4fe2a12 b200 sglang fp8: ['benchmarks/single_node/dsr1_fp8_b200.sh']
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b200.sh:36: # Setting these values (passed in to --cuda-graph-max-bs and --max-running-requests) as the maximum concurrency
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b200.sh:50: # Setting these values (passed in to --cuda-graph-max-bs and --max-running-requests) as the maximum concurrency
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b200.sh:77: --cuda-graph-max-bs $CUDA_GRAPH_MAX_BATCH_SIZE --max-running-requests $MAX_RUNNING_REQUESTS \
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b200.sh:78: --mem-fraction-static $MEM_FRAC_STATIC --kv-cache-dtype fp8_e4m3 --chunked-prefill-size $CHUNKED_PREFILL_SIZE --max-prefill-tokens $MAX_PREFILL_TOKENS
+    6a4fe2a12_benchmarks__single_node__dsr1_fp8_b200.sh:80: --attention-backend trtllm_mla --stream-interval 30 --ep-size $EP_SIZE --moe-runner-backend flashinfer_trtllm --quantization fp8 $EVAL_CONTEXT_ARGS > 
+run 26486957776 commit 7a8a5ab13 mi355x sglang fp8: ['benchmarks/single_node/dsr1_fp8_mi355x.sh']
+    7a8a5ab13_benchmarks__single_node__dsr1_fp8_mi355x.sh:39: --attention-backend aiter \
+    7a8a5ab13_benchmarks__single_node__dsr1_fp8_mi355x.sh:45: --chunked-prefill-size 196608 \
+    7a8a5ab13_benchmarks__single_node__dsr1_fp8_mi355x.sh:46: --mem-fraction-static 0.8 --disable-radix-cache \
+    7a8a5ab13_benchmarks__single_node__dsr1_fp8_mi355x.sh:49: --kv-cache-dtype fp8_e4m3 \
+run 27213443242 commit 02e3ef8c7 mi355x sglang fp4: ['benchmarks/single_node/agentic/dsr1_fp4_mi355x.sh', 'benchmarks/single_node/fixed_seq_len/dsr1_fp4_mi355x.sh']
+    02e3ef8c7_benchmarks__single_node__agentic__dsr1_fp4_mi355x.sh:42: --chunked-prefill-size=16384 \
+    02e3ef8c7_benchmarks__single_node__agentic__dsr1_fp4_mi355x.sh:43: --mem-fraction-static=0.8 \
+    02e3ef8c7_benchmarks__single_node__agentic__dsr1_fp4_mi355x.sh:46: --max-running-requests=$CONC \
+    02e3ef8c7_benchmarks__single_node__agentic__dsr1_fp4_mi355x.sh:47: --attention-backend aiter \
+    02e3ef8c7_benchmarks__single_node__agentic__dsr1_fp4_mi355x.sh:48: --kv-cache-dtype fp8_e4m3 \
+    02e3ef8c7_benchmarks__single_node__fixed_seq_len__dsr1_fp4_mi355x.sh:44: --chunked-prefill-size=$PREFILL_SIZE \
+    02e3ef8c7_benchmarks__single_node__fixed_seq_len__dsr1_fp4_mi355x.sh:45: --mem-fraction-static=0.8 \
+    02e3ef8c7_benchmarks__single_node__fixed_seq_len__dsr1_fp4_mi355x.sh:50: --attention-backend aiter \
+    02e3ef8c7_benchmarks__single_node__fixed_seq_len__dsr1_fp4_mi355x.sh:51: --kv-cache-dtype fp8_e4m3 $EVAL_CONTEXT_ARGS > $SERVER_LOG 2>&1 &
+run 28554749907 commit bcc72e9bc b200 sglang fp4: ['benchmarks/single_node/agentic/dsr1_fp4_b200.sh', 'benchmarks/single_node/fixed_seq_len/dsr1_fp4_b200.sh']
+    bcc72e9bc_benchmarks__single_node__agentic__dsr1_fp4_b200.sh:43: --max-running-requests $CONC \
+    bcc72e9bc_benchmarks__single_node__agentic__dsr1_fp4_b200.sh:44: --mem-fraction-static 0.85 \
+    bcc72e9bc_benchmarks__single_node__agentic__dsr1_fp4_b200.sh:45: --kv-cache-dtype fp8_e4m3 \
+    bcc72e9bc_benchmarks__single_node__agentic__dsr1_fp4_b200.sh:46: --chunked-prefill-size 16384 \
+    bcc72e9bc_benchmarks__single_node__agentic__dsr1_fp4_b200.sh:47: --ep-size $EP_SIZE \
+    bcc72e9bc_benchmarks__single_node__agentic__dsr1_fp4_b200.sh:52: --attention-backend trtllm_mla \
+    bcc72e9bc_benchmarks__single_node__fixed_seq_len__dsr1_fp4_b200.sh:53: --enable-dp-attention
+    bcc72e9bc_benchmarks__single_node__fixed_seq_len__dsr1_fp4_b200.sh:54: --enable-dp-attention-local-control-broadcast
+    bcc72e9bc_benchmarks__single_node__fixed_seq_len__dsr1_fp4_b200.sh:55: --enable-dp-lm-head
+    bcc72e9bc_benchmarks__single_node__fixed_seq_len__dsr1_fp4_b200.sh:77: --cuda-graph-max-bs 256 --max-running-requests 256 --mem-fraction-static 0.85 --kv-cache-dtype fp8_e4m3 \
+    bcc72e9bc_benchmarks__single_node__fixed_seq_len__dsr1_fp4_b200.sh:78: --chunked-prefill-size "$CHUNKED_PREFILL_SIZE" \
+    bcc72e9bc_benchmarks__single_node__fixed_seq_len__dsr1_fp4_b200.sh:79: --ep-size $EP_SIZE --quantization modelopt_fp4 --enable-flashinfer-allreduce-fusion --scheduler-recv-interval $SCHEDULER_RECV_INTERVAL \
+    bcc72e9bc_benchmarks__single_node__fixed_seq_len__dsr1_fp4_b200.sh:80: --enable-symm-mem --disable-piecewise-cuda-graph --attention-backend trtllm_mla --moe-runner-backend flashinfer_trtllm --stream-interval 10 "${SGLANG_
+run 34557177019 commit 25f8f98fa b200 sglang fp4: ['benchmarks/single_node/fixed_seq_len/dsr1_fp4_b200.sh']
+    25f8f98fa_benchmarks__single_node__fixed_seq_len__dsr1_fp4_b200.sh:53: --enable-dp-attention
+    25f8f98fa_benchmarks__single_node__fixed_seq_len__dsr1_fp4_b200.sh:54: --enable-dp-attention-local-control-broadcast
+    25f8f98fa_benchmarks__single_node__fixed_seq_len__dsr1_fp4_b200.sh:55: --enable-dp-lm-head
+    25f8f98fa_benchmarks__single_node__fixed_seq_len__dsr1_fp4_b200.sh:77: --cuda-graph-max-bs 256 --max-running-requests 256 --mem-fraction-static 0.85 --kv-cache-dtype fp8_e4m3 \
+    25f8f98fa_benchmarks__single_node__fixed_seq_len__dsr1_fp4_b200.sh:78: --chunked-prefill-size "$CHUNKED_PREFILL_SIZE" \
+    25f8f98fa_benchmarks__single_node__fixed_seq_len__dsr1_fp4_b200.sh:79: --ep-size $EP_SIZE --quantization modelopt_fp4 --enable-flashinfer-allreduce-fusion --scheduler-recv-interval $SCHEDULER_RECV_INTERVAL \
+    25f8f98fa_benchmarks__single_node__fixed_seq_len__dsr1_fp4_b200.sh:80: --enable-symm-mem --disable-piecewise-cuda-graph --attention-backend trtllm_mla --moe-runner-backend flashinfer_trtllm --stream-interval 10 "${SGLANG_
+run 38928303374 commit 4c080ec17 mi355x atom fp8: NO SCRIPT FOUND
+run 39166423424 commit b27ceca91 mi355x sglang fp8: NO SCRIPT FOUND
+run 39260981870 commit d17e64670 h200 sglang fp8: NO SCRIPT FOUND
+run 39527054825 commit 44aaab1d0 mi355x atom fp4: NO SCRIPT FOUND
+run 39530755141 commit 36e0cebb2 h200 trt fp8: NO SCRIPT FOUND
+run 39562635990 commit c8fa96f46 mi300x sglang fp8: NO SCRIPT FOUND

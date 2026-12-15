@@ -1,0 +1,37 @@
+roofline TPOT: median TPOT error in percent (90th percentile) with each setting as the calibration run, by batch
+batch                   2          3          4          5
+calibration_run                                           
+1k1k_1           5.3 (41)   4.8 (16)  4.4 (131)  5.0 (129)
+1k1k_8           4.3 (25)   5.4 (20)   4.7 (31)   6.7 (52)
+1k1k_64          9.0 (29)  11.8 (37)  15.1 (36)   5.6 (61)
+8k1k_2           4.0 (33)   5.3 (17)  4.6 (135)  4.3 (136)
+8k1k_16          4.7 (22)   6.6 (20)   5.1 (26)   6.1 (54)
+8k1k_64          6.3 (29)   6.6 (18)   7.5 (25)   8.9 (58)
+1k8k_8           5.1 (41)  16.4 (99)   6.5 (54)   5.2 (48)
+
+correction hybrid, InferenceX: median TPOT error in percent (90th percentile) with each setting as the calibration run, by batch
+batch                   2           3          4         5
+calibration_run                                           
+1k1k_1           6.1 (17)    6.9 (17)   8.4 (25)  4.9 (29)
+1k1k_8           5.7 (17)    6.5 (21)   6.3 (17)  6.3 (19)
+1k1k_64          8.3 (19)    8.1 (32)  12.5 (28)  9.3 (40)
+8k1k_2           5.9 (15)    7.1 (17)   7.0 (37)  5.4 (50)
+8k1k_16          5.3 (16)    8.5 (22)   8.1 (19)  5.9 (47)
+8k1k_64          6.4 (21)    8.0 (20)  10.1 (23)  7.3 (55)
+1k8k_8           7.7 (26)  20.7 (115)   8.8 (33)  9.7 (22)
+
+correction hybrid, InferenceX and batches 1 and 2: median TPOT error in percent (90th percentile) with each setting as the calibration run, by batch
+batch                    3          4         5
+calibration_run                                
+1k1k_1            4.3 (14)   8.8 (24)  3.1 (37)
+1k1k_8            4.5 (14)   7.3 (22)  2.5 (51)
+1k1k_64           7.8 (27)  10.2 (27)  2.9 (39)
+8k1k_2            3.9 (14)   8.7 (38)  5.1 (59)
+8k1k_16           5.5 (20)   8.7 (21)  3.0 (49)
+8k1k_64           5.2 (19)   9.4 (24)  3.9 (71)
+1k8k_8           12.3 (72)   9.4 (31)  4.1 (44)
+
+Batch 4, two and four H100: 20 scored runs of 2 models. Median TPOT error in percent (90th percentile)
+  roofline TPOT: no run 40.8 (77), run at the same GPU count 6.2 (58), run on one GPU 25.6 (73)
+  correction hybrid, InferenceX: no run 20.6 (34), run at the same GPU count 7.2 (21), run on one GPU 14.9 (39)
+  correction hybrid, InferenceX and batches 1 and 2: no run 14.7 (34), run at the same GPU count 10.9 (22), run on one GPU 16.7 (38)

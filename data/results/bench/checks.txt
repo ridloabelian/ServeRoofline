@@ -1,0 +1,29 @@
+Stalls: first-token p90 / median after the first wave, runs at 3 or above
+5 of 224 runs flagged
+
+  gemma4_26b_rtxa6000_tp2          8k1k_conc32    15.8
+  gemma4_26b_rtxa6000_tp4          8k1k_conc1     16.6
+  llama33_a100_tp4                 8k1k_conc4     8.1
+  llama33_rtx6000pro_tp1           1k1k_conc64    4.7
+  qwen35_9b_a100_tp2               1k1k_conc1     18.5
+
+Capacity at 8k/1k: requests the model fits in memory (physics); the KV cache tokens vLLM printed at start-up
+over the mean context (log), which for a model with sliding-window layers counts one pool only and so is not its
+request capacity; and the median requests decoding at once in the run at concurrency 64 (measured)
+
+  gemma4_26b_a100_tp1              physics       81  log       12  measured    50
+  gemma4_26b_a100_tp2              physics      335  log       52  measured    63
+  gemma4_26b_rtx6000pro_tp1        physics      133  log       20  measured    63
+  gemma4_26b_rtxa6000_tp2          physics      122  log       17  measured    63
+  gemma4_26b_rtxa6000_tp4          physics      417  log       56  measured    63
+  llama33_a100_tp2                 physics       60  log       57  measured    56
+  llama33_a100_tp4                 physics      177  log      172  measured    63
+  llama33_rtx6000pro_tp1           physics       14  log       11  measured    10
+  llama33_rtxa6000_tp4             physics       81  log       73  measured    63
+  qwen35_9b_a100_tp1               physics      182  log      173  measured    63
+  qwen35_9b_a100_tp2               physics      425  log      413  measured    63
+  qwen35_9b_a100_tp4               physics      912  log      891  measured    63
+  qwen35_9b_rtx6000pro_tp1         physics      231  log      231  measured    63
+  qwen35_9b_rtxa6000_tp1           physics       82  log       78  measured    63
+  qwen35_9b_rtxa6000_tp2           physics      225  log      222  measured    63
+  qwen35_9b_rtxa6000_tp4           physics      510  log      500  measured    63

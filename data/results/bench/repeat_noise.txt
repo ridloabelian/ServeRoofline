@@ -1,0 +1,14 @@
+Gemma 4 26B    a100      x1 1k1k conc  8  repeats   13.97   13.70   13.60 ms  spread  2.71%  batch   13.99 ms  mean vs batch  -1.64%
+Gemma 4 26B    a100      x1 8k1k conc 32  repeats   42.17   42.51   42.15 ms  spread  0.86%  batch   42.45 ms  mean vs batch  -0.42%
+Gemma 4 26B    rtxa6000  x2 1k1k conc  8  repeats   16.61   15.96   16.46 ms  spread  3.96%  batch   15.91 ms  mean vs batch  +2.72%
+Gemma 4 26B    rtxa6000  x2 8k1k conc 32  repeats   62.25   62.68   62.34 ms  spread  0.69%  batch   62.80 ms  mean vs batch  -0.61%
+Llama 3.3 70B  a100      x2 1k1k conc  8  repeats   31.56   31.63   31.61 ms  spread  0.21%  batch   31.55 ms  mean vs batch  +0.15%
+Llama 3.3 70B  a100      x2 8k1k conc 32  repeats  156.25  155.63  156.04 ms  spread  0.40%  batch  155.13 ms  mean vs batch  +0.55%
+Llama 3.3 70B  rtxa6000  x4 1k1k conc  8  repeats   48.85   48.84   48.85 ms  spread  0.03%  batch   48.99 ms  mean vs batch  -0.29%
+Llama 3.3 70B  rtxa6000  x4 8k1k conc 32  repeats  313.34  311.65  313.44 ms  spread  0.57%  batch  313.83 ms  mean vs batch  -0.33%
+Qwen3.5-9B     a100      x1 1k1k conc  8  repeats   12.53   12.54   12.54 ms  spread  0.07%  batch   12.52 ms  mean vs batch  +0.11%
+Qwen3.5-9B     a100      x1 8k1k conc 32  repeats   35.27   35.16   35.17 ms  spread  0.30%  batch   34.90 ms  mean vs batch  +0.88%
+Qwen3.5-9B     rtxa6000  x1 1k1k conc  8  repeats   27.11   27.12   27.10 ms  spread  0.08%  batch   27.12 ms  mean vs batch  -0.02%
+Qwen3.5-9B     rtxa6000  x1 8k1k conc 32  repeats   76.52   76.70   76.77 ms  spread  0.33%  batch   76.46 ms  mean vs batch  +0.27%
+
+same-server spread median 0.36% max 3.96%; restart difference median 0.37% max 2.72%; requests 6048 failed 0

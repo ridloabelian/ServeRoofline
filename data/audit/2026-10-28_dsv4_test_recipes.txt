@@ -1,0 +1,62 @@
+run 27370207913 commit 9f02c5dce b300 trt fp4: ['benchmarks/single_node/fixed_seq_len/dsv4_fp4_b300_trt.sh', 'benchmarks/single_node/fixed_seq_len/dsv4_fp4_b300_trt_mtp.sh']
+    9f02c5dce_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_trt.sh:105: max_batch_size: $CUDA_GRAPH_MAX_BATCH_SIZE
+    9f02c5dce_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_trt.sh:110: dtype: fp8
+    9f02c5dce_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_trt.sh:111: free_gpu_memory_fraction: $KV_CACHE_FREE_MEM_FRACTION
+    9f02c5dce_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_trt.sh:145: --max_batch_size "$MAX_BATCH_SIZE" \
+    9f02c5dce_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_trt.sh:147: --max_num_tokens "$MAX_NUM_TOKENS" \
+    9f02c5dce_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_trt.sh:149: --ep_size "$EP_SIZE" \
+    9f02c5dce_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_trt.sh:167: --model "$MODEL" \
+    9f02c5dce_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_trt_mtp.sh:112: max_batch_size: $CUDA_GRAPH_MAX_BATCH_SIZE
+    9f02c5dce_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_trt_mtp.sh:117: dtype: fp8
+    9f02c5dce_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_trt_mtp.sh:118: free_gpu_memory_fraction: $KV_CACHE_FREE_MEM_FRACTION
+    9f02c5dce_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_trt_mtp.sh:155: --max_batch_size "$MAX_BATCH_SIZE" \
+    9f02c5dce_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_trt_mtp.sh:157: --max_num_tokens "$MAX_NUM_TOKENS" \
+    9f02c5dce_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_trt_mtp.sh:159: --ep_size "$EP_SIZE" \
+    9f02c5dce_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_trt_mtp.sh:177: --model "$MODEL" \
+run 28078823761 commit ab0b67243 b300 sglang fp4: ['benchmarks/single_node/fixed_seq_len/dsv4_fp4_b300_sglang.sh', 'benchmarks/single_node/fixed_seq_len/dsv4_fp4_b300_sglang_mtp.sh']
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang.sh:62: --chunked-prefill-size 8192
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang.sh:73: --enable-dp-attention
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang.sh:76: --chunked-prefill-size 16384
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang.sh:92: --enable-dp-attention
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang.sh:95: --chunked-prefill-size 65536
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang.sh:111: --enable-dp-attention
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang.sh:114: --chunked-prefill-size 65536
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang.sh:132: --enable-dp-attention
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang.sh:135: --chunked-prefill-size 65536
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang.sh:161: --max-running-requests "${MAX_RUNNING_REQUESTS:-$(( CONC * 3 / 2 > 8 ? CONC * 3 / 2 : 8 ))}" \
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang.sh:162: --mem-fraction-static "$MEM_FRACTION_STATIC" \
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang.sh:174: --model "$MODEL" \
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang_mtp.sh:90: --enable-dp-attention
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang_mtp.sh:133: --ep-size $EP_SIZE \
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang_mtp.sh:134: --chunked-prefill-size "$CHUNKED_PREFILL_SIZE" \
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang_mtp.sh:135: --max-running-requests "$MAX_RUNNING_REQUESTS" \
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang_mtp.sh:136: --mem-fraction-static "$MEM_FRACTION_STATIC" \
+    ab0b67243_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_sglang_mtp.sh:154: --model "$MODEL" \
+run 29177379558 commit 238dc77d5 b300 vllm fp4: ['benchmarks/single_node/fixed_seq_len/dsv4_fp4_b300_vllm.sh', 'benchmarks/single_node/fixed_seq_len/dsv4_fp4_b300_vllm_mtp.sh', 'benchmarks/single_node/speedbench/dsv4_fp4_b300_vllm.sh']
+    238dc77d5_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_vllm.sh:52: EP_ARGS=(--enable-expert-parallel)
+    238dc77d5_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_vllm.sh:83: --kv-cache-dtype fp8 \
+    238dc77d5_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_vllm.sh:85: --block-size 256 \
+    238dc77d5_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_vllm.sh:97: --max-num-batched-tokens "$MAX_NUM_BATCHED_TOKENS" > "$SERVER_LOG" 2>&1 &
+    238dc77d5_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_vllm.sh:107: --model "$MODEL" \
+    238dc77d5_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_vllm_mtp.sh:46: EP_ARGS=(--enable-expert-parallel)
+    238dc77d5_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_vllm_mtp.sh:76: --kv-cache-dtype fp8 \
+    238dc77d5_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_vllm_mtp.sh:78: --block-size 256 \
+    238dc77d5_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_vllm_mtp.sh:91: --max-num-batched-tokens "$MAX_NUM_BATCHED_TOKENS" > "$SERVER_LOG" 2>&1 &
+    238dc77d5_benchmarks__single_node__fixed_seq_len__dsv4_fp4_b300_vllm_mtp.sh:102: --model "$MODEL" \
+    238dc77d5_benchmarks__single_node__speedbench__dsv4_fp4_b300_vllm.sh:28: MODEL="${MODEL:?MODEL env var required (e.g. /data/models/dsv4-pro)}"
+    238dc77d5_benchmarks__single_node__speedbench__dsv4_fp4_b300_vllm.sh:33: SERVE_MODEL="${MODEL_PATH:-$MODEL}"
+    238dc77d5_benchmarks__single_node__speedbench__dsv4_fp4_b300_vllm.sh:163: EP_ARGS=(--enable-expert-parallel)
+    238dc77d5_benchmarks__single_node__speedbench__dsv4_fp4_b300_vllm.sh:236: --kv-cache-dtype fp8
+    238dc77d5_benchmarks__single_node__speedbench__dsv4_fp4_b300_vllm.sh:238: --block-size 256
+    238dc77d5_benchmarks__single_node__speedbench__dsv4_fp4_b300_vllm.sh:269: --model "$SERVE_MODEL" \
+run 29385618855 commit 0be916dfa mi325x vllm fp8: ['benchmarks/single_node/fixed_seq_len/dsv4_fp8_mi325x.sh', 'benchmarks/single_node/fixed_seq_len/dsv4_fp8_mi325x_mtp.sh']
+    0be916dfa_benchmarks__single_node__fixed_seq_len__dsv4_fp8_mi325x.sh:75: EP_ARGS=(--enable-expert-parallel)
+    0be916dfa_benchmarks__single_node__fixed_seq_len__dsv4_fp8_mi325x.sh:82: --quantization deepseek_v4_fp8 \
+    0be916dfa_benchmarks__single_node__fixed_seq_len__dsv4_fp8_mi325x.sh:86: --gpu-memory-utilization 0.9 \
+    0be916dfa_benchmarks__single_node__fixed_seq_len__dsv4_fp8_mi325x.sh:88: --kv-cache-dtype fp8 \
+    0be916dfa_benchmarks__single_node__fixed_seq_len__dsv4_fp8_mi325x.sh:99: --model "$MODEL" \
+    0be916dfa_benchmarks__single_node__fixed_seq_len__dsv4_fp8_mi325x_mtp.sh:79: EP_ARGS=(--enable-expert-parallel)
+    0be916dfa_benchmarks__single_node__fixed_seq_len__dsv4_fp8_mi325x_mtp.sh:89: --quantization deepseek_v4_fp8 \
+    0be916dfa_benchmarks__single_node__fixed_seq_len__dsv4_fp8_mi325x_mtp.sh:93: --gpu-memory-utilization 0.9 \
+    0be916dfa_benchmarks__single_node__fixed_seq_len__dsv4_fp8_mi325x_mtp.sh:95: --kv-cache-dtype fp8 \
+    0be916dfa_benchmarks__single_node__fixed_seq_len__dsv4_fp8_mi325x_mtp.sh:107: --model "$MODEL" \

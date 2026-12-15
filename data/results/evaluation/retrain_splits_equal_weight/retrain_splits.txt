@@ -1,0 +1,166 @@
+Retraining splits A to D. Median TPOT error (90th percentile), baseline (InferenceX) against treatment
+(InferenceX and our runs), and the difference with a 95% interval resampling whole concurrency curves.
+
+B a100: held-out runs 119 (ours 119); roofline settings baseline ('V4', None, 1.0), treatment ('V4', 'layers', 10.0)
+  hybrid             baseline  34.2% ( 59%) too slow  88%  treatment   9.1% ( 39%) too slow  55%  difference -25.2% (-38.0%, -4.5%)
+  roofline           baseline  24.2% ( 55%) too slow  93%  treatment   7.3% ( 20%) too slow  34%  difference -16.9% (-22.9%, -11.5%)
+  limit              baseline  43.7% ( 59%) too slow   2%  treatment  43.7% ( 59%) too slow   2%  difference +0.0% (+0.0%, +0.0%)
+  wattgpu            baseline  41.9% ( 77%) too slow  45%  treatment  28.6% ( 94%) too slow  86%  difference -13.3% (-19.9%, +2.8%)
+  wattgpu_notebook   baseline  42.9% ( 54%) too slow  29%  treatment  40.8% ( 93%) too slow  92%  difference -2.2% (-17.6%, +16.2%)
+  hybrid             baseline  with one run, our runs   7.3% ( 16%) too slow  51%  n=112
+  hybrid             treatment with one run, our runs   8.3% ( 22%) too slow  55%  n=112
+  roofline           baseline  with one run, our runs  11.0% ( 23%) too slow  38%  n=112
+  roofline           treatment with one run, our runs   5.8% ( 22%) too slow  46%  n=112
+  limit              baseline  with one run, our runs   7.7% ( 35%) too slow  56%  n=112
+  limit              treatment with one run, our runs   7.7% ( 35%) too slow  56%  n=112
+
+B rtxa6000: held-out runs 102 (ours 102); roofline settings baseline ('V4', None, 1.0), treatment ('V4', 'layers', 10.0)
+  hybrid             baseline  30.3% ( 62%) too slow  78%  treatment  12.1% ( 33%) too slow  60%  difference -18.1% (-35.1%, -5.4%)
+  roofline           baseline  50.5% ( 94%) too slow  94%  treatment   9.5% ( 28%) too slow  56%  difference -41.0% (-53.6%, -33.4%)
+  limit              baseline  40.1% ( 66%) too slow   3%  treatment  40.1% ( 66%) too slow   3%  difference +0.0% (+0.0%, +0.0%)
+  wattgpu            baseline  50.0% ( 72%) too slow   3%  treatment  28.2% ( 68%) too slow  60%  difference -21.8% (-43.7%, -8.6%)
+  wattgpu_notebook   baseline  62.5% ( 78%) too slow   0%  treatment  18.3% ( 47%) too slow  43%  difference -44.2% (-52.1%, -30.8%)
+  hybrid             baseline  with one run, our runs  12.5% ( 33%) too slow  34%  n=96
+  hybrid             treatment with one run, our runs  13.4% ( 32%) too slow  39%  n=96
+  roofline           baseline  with one run, our runs  15.7% ( 37%) too slow  29%  n=96
+  roofline           treatment with one run, our runs  11.1% ( 30%) too slow  26%  n=96
+  limit              baseline  with one run, our runs  19.3% ( 43%) too slow  36%  n=96
+  limit              treatment with one run, our runs  19.3% ( 43%) too slow  36%  n=96
+
+B rtx6000pro: held-out runs 51 (ours 51); roofline settings baseline ('V4', None, 1.0), treatment ('V3', 'layers', 1.0)
+  hybrid             baseline  57.2% ( 93%) too slow  98%  treatment  21.5% ( 42%) too slow  94%  difference -35.8% (-56.6%, -18.5%)
+  roofline           baseline  47.1% ( 80%) too slow  98%  treatment   9.6% ( 43%) too slow  88%  difference -37.6% (-48.0%, -25.1%)
+  limit              baseline  17.0% ( 33%) too slow  18%  treatment  17.0% ( 33%) too slow  18%  difference +0.0% (+0.0%, +0.0%)
+  wattgpu            baseline  28.6% ( 54%) too slow  49%  treatment  51.6% (101%) too slow  92%  difference +23.0% (-21.0%, +48.2%)
+  wattgpu_notebook   baseline  27.8% ( 62%) too slow   6%  treatment  64.3% (127%) too slow  96%  difference +36.5% (-34.3%, +75.6%)
+  hybrid             baseline  with one run, our runs   7.1% ( 20%) too slow  52%  n=48
+  hybrid             treatment with one run, our runs   5.4% ( 14%) too slow  62%  n=48
+  roofline           baseline  with one run, our runs  11.3% ( 29%) too slow  44%  n=48
+  roofline           treatment with one run, our runs   4.9% ( 23%) too slow  46%  n=48
+  limit              baseline  with one run, our runs   4.3% ( 38%) too slow  46%  n=48
+  limit              treatment with one run, our runs   4.3% ( 38%) too slow  46%  n=48
+
+B l40s: held-out runs 139 (ours 139); roofline settings baseline ('V4', None, 1.0), treatment ('V4', 'layers', 10.0)
+  hybrid             baseline  39.4% ( 57%) too slow  94%  treatment   7.4% ( 19%) too slow  17%  difference -32.0% (-36.9%, -24.6%)
+  roofline           baseline  36.7% ( 71%) too slow  92%  treatment   8.5% ( 25%) too slow  29%  difference -28.2% (-38.5%, -20.5%)
+  limit              baseline  24.1% ( 39%) too slow   1%  treatment  24.1% ( 39%) too slow   1%  difference +0.0% (+0.0%, +0.0%)
+  wattgpu            baseline  45.8% ( 75%) too slow   1%  treatment  17.3% ( 48%) too slow  34%  difference -28.5% (-40.7%, -16.8%)
+  wattgpu_notebook   baseline  59.3% ( 78%) too slow   0%  treatment  17.9% ( 51%) too slow  18%  difference -41.4% (-45.9%, -35.6%)
+  hybrid             baseline  with one run, our runs   5.3% ( 18%) too slow  66%  n=131
+  hybrid             treatment with one run, our runs   4.6% ( 20%) too slow  72%  n=131
+  roofline           baseline  with one run, our runs  11.8% ( 32%) too slow  51%  n=131
+  roofline           treatment with one run, our runs   5.2% ( 22%) too slow  43%  n=131
+  limit              baseline  with one run, our runs   4.1% ( 20%) too slow  48%  n=131
+  limit              treatment with one run, our runs   4.1% ( 20%) too slow  48%  n=131
+
+B h100: held-out runs 275 (ours 119); roofline settings baseline ('V4', None, 1.0), treatment ('V3', 'layers', 1.0)
+  hybrid             baseline  18.3% ( 55%) too slow  83%  treatment  10.7% ( 29%) too slow  63%  difference -7.6% (-16.2%, -1.9%)
+  roofline           baseline  26.0% ( 60%) too slow  87%  treatment  12.0% ( 27%) too slow  72%  difference -14.0% (-18.4%, -7.7%)
+  limit              baseline  46.7% ( 77%) too slow   1%  treatment  46.7% ( 77%) too slow   1%  difference +0.0% (+0.0%, +0.0%)
+  wattgpu            baseline  39.1% (175%) too slow  54%  treatment  55.1% (142%) too slow  89%  difference +16.1% (+0.8%, +28.7%)
+  wattgpu_notebook   baseline  18.2% (106%) too slow  53%  treatment  33.8% (170%) too slow  85%  difference +15.6% (+9.4%, +27.9%)
+  hybrid             baseline  with one run, our runs   5.7% ( 15%) too slow  65%  n=112
+  hybrid             treatment with one run, our runs   5.4% ( 18%) too slow  46%  n=112
+  roofline           baseline  with one run, our runs  13.3% ( 24%) too slow  46%  n=112
+  roofline           treatment with one run, our runs   4.8% ( 15%) too slow  45%  n=112
+  limit              baseline  with one run, our runs   4.7% ( 33%) too slow  73%  n=112
+  limit              treatment with one run, our runs   4.7% ( 33%) too slow  73%  n=112
+
+C gemma4_26b: held-out runs 119 (ours 119); roofline settings baseline ('V1', None, 1.0), treatment ('V4', 'layers', 1.0)
+  hybrid             baseline  39.6% ( 74%) too slow  93%  treatment  15.6% ( 37%) too slow  59%  difference -24.0% (-34.6%, -15.4%)
+  roofline           baseline  51.7% ( 93%) too slow  99%  treatment  17.7% ( 43%) too slow  55%  difference -34.0% (-46.1%, -22.6%)
+  limit              baseline  33.0% ( 62%) too slow  16%  treatment  33.0% ( 62%) too slow  16%  difference +0.0% (+0.0%, +0.0%)
+  wattgpu            baseline  45.9% ( 68%) too slow  25%  treatment  49.9% (227%) too slow  64%  difference +4.0% (-13.9%, +30.2%)
+  wattgpu_notebook   baseline  45.1% ( 70%) too slow   5%  treatment  41.6% (190%) too slow  44%  difference -3.5% (-12.5%, +19.1%)
+  hybrid             baseline  with one run, our runs  11.6% ( 28%) too slow  32%  n=112
+  hybrid             treatment with one run, our runs  16.0% ( 33%) too slow  26%  n=112
+  roofline           baseline  with one run, our runs  15.4% ( 28%) too slow  10%  n=112
+  roofline           treatment with one run, our runs  15.8% ( 32%) too slow  26%  n=112
+  limit              baseline  with one run, our runs  25.7% ( 46%) too slow  21%  n=112
+  limit              treatment with one run, our runs  25.7% ( 46%) too slow  21%  n=112
+
+C qwen35_9b: held-out runs 153 (ours 153); roofline settings baseline ('V1', None, 1.0), treatment ('V3', 'layers', 1.0)
+  hybrid             baseline  48.4% ( 65%) too slow  95%  treatment   7.8% ( 30%) too slow  58%  difference -40.6% (-46.3%, -30.7%)
+  roofline           baseline  50.1% ( 76%) too slow  99%  treatment   6.3% ( 17%) too slow  62%  difference -43.8% (-47.9%, -40.0%)
+  limit              baseline  32.4% ( 58%) too slow   0%  treatment  32.4% ( 58%) too slow   0%  difference +0.0% (+0.0%, +0.0%)
+  wattgpu            baseline  37.8% (100%) too slow  56%  treatment  38.3% (102%) too slow  81%  difference +0.6% (-18.4%, +13.8%)
+  wattgpu_notebook   baseline  44.1% ( 64%) too slow  34%  treatment  39.3% (102%) too slow  82%  difference -4.9% (-27.4%, +24.1%)
+  hybrid             baseline  with one run, our runs   6.1% ( 17%) too slow  56%  n=144
+  hybrid             treatment with one run, our runs   5.0% ( 17%) too slow  47%  n=144
+  roofline           baseline  with one run, our runs   6.8% ( 19%) too slow  51%  n=144
+  roofline           treatment with one run, our runs   6.0% ( 14%) too slow  67%  n=144
+  limit              baseline  with one run, our runs   6.7% ( 23%) too slow  62%  n=144
+  limit              treatment with one run, our runs   6.7% ( 23%) too slow  62%  n=144
+
+C qwen3_4b: held-out runs 38 (ours 38); roofline settings baseline ('V1', None, 1.0), treatment ('V4', 'layers', 1.0)
+  hybrid             baseline  56.8% ( 68%) too slow 100%  treatment  14.5% ( 35%) too slow  63%  difference -42.3% (-54.2%, -34.2%)
+  roofline           baseline  52.8% (101%) too slow 100%  treatment   8.6% ( 31%) too slow  79%  difference -44.2% (-59.1%, -40.3%)
+  limit              baseline  25.7% ( 42%) too slow   0%  treatment  25.7% ( 42%) too slow   0%  difference +0.0% (+0.0%, +0.0%)
+  wattgpu            baseline  47.1% (168%) too slow  47%  treatment  35.4% ( 72%) too slow  92%  difference -11.7% (-134.5%, +42.4%)
+  wattgpu_notebook   baseline  52.4% ( 68%) too slow  39%  treatment  40.2% ( 62%) too slow  84%  difference -12.1% (-23.2%, +5.6%)
+  hybrid             baseline  with one run, our runs   4.9% ( 16%) too slow  78%  n=36
+  hybrid             treatment with one run, our runs  11.0% ( 31%) too slow  75%  n=36
+  roofline           baseline  with one run, our runs   7.5% ( 20%) too slow  31%  n=36
+  roofline           treatment with one run, our runs   6.0% ( 12%) too slow  44%  n=36
+  limit              baseline  with one run, our runs   3.3% ( 23%) too slow  69%  n=36
+  limit              treatment with one run, our runs   3.3% ( 23%) too slow  69%  n=36
+
+C qwen3_8b: held-out runs 34 (ours 34); roofline settings baseline ('V1', None, 1.0), treatment ('V4', 'layers', 1.0)
+  hybrid             baseline  44.5% ( 57%) too slow  97%  treatment   2.3% (  6%) too slow  44%  difference -42.2% (-46.9%, -38.9%)
+  roofline           baseline  47.5% ( 79%) too slow  97%  treatment   7.8% ( 20%) too slow  59%  difference -39.7% (-53.8%, -31.6%)
+  limit              baseline  26.2% ( 33%) too slow   0%  treatment  26.2% ( 33%) too slow   0%  difference +0.0% (+0.0%, +0.0%)
+  wattgpu            baseline  50.4% (165%) too slow  50%  treatment   7.3% ( 21%) too slow  24%  difference -43.1% (-106.3%, -27.3%)
+  wattgpu_notebook   baseline  52.8% ( 71%) too slow  50%  treatment  13.2% ( 19%) too slow   9%  difference -39.7% (-47.1%, -30.5%)
+  hybrid             baseline  with one run, our runs   4.3% ( 12%) too slow  78%  n=32
+  hybrid             treatment with one run, our runs   3.1% (  8%) too slow  69%  n=32
+  roofline           baseline  with one run, our runs   5.5% ( 17%) too slow  34%  n=32
+  roofline           treatment with one run, our runs   3.0% (  9%) too slow  41%  n=32
+  limit              baseline  with one run, our runs   3.6% ( 13%) too slow  62%  n=32
+  limit              treatment with one run, our runs   3.6% ( 13%) too slow  62%  n=32
+
+C qwen3_14b: held-out runs 34 (ours 34); roofline settings baseline ('V1', None, 1.0), treatment ('V4', 'layers', 1.0)
+  hybrid             baseline  35.4% ( 55%) too slow  97%  treatment   5.2% (  9%) too slow  18%  difference -30.2% (-42.4%, -25.9%)
+  roofline           baseline  40.9% ( 59%) too slow  97%  treatment   6.4% ( 11%) too slow  53%  difference -34.5% (-44.3%, -27.7%)
+  limit              baseline  23.1% ( 27%) too slow   0%  treatment  23.1% ( 27%) too slow   0%  difference +0.0% (+0.0%, +0.0%)
+  wattgpu            baseline  51.5% ( 69%) too slow  50%  treatment  41.7% ( 52%) too slow   6%  difference -9.8% (-18.7%, +8.2%)
+  wattgpu_notebook   baseline  36.1% ( 74%) too slow  12%  treatment  36.1% ( 42%) too slow   9%  difference +0.1% (-38.1%, +28.0%)
+  hybrid             baseline  with one run, our runs   9.0% ( 14%) too slow  75%  n=32
+  hybrid             treatment with one run, our runs   2.2% ( 13%) too slow  62%  n=32
+  roofline           baseline  with one run, our runs   2.7% ( 12%) too slow  31%  n=32
+  roofline           treatment with one run, our runs   1.9% (  6%) too slow  62%  n=32
+  limit              baseline  with one run, our runs   1.5% (  7%) too slow  66%  n=32
+  limit              treatment with one run, our runs   1.5% (  7%) too slow  66%  n=32
+
+C qwen3_32b: held-out runs 34 (ours 34); roofline settings baseline ('V1', None, 1.0), treatment ('V4', 'layers', 1.0)
+  hybrid             baseline  23.8% ( 29%) too slow  91%  treatment   6.1% ( 19%) too slow  53%  difference -17.7% (-20.0%, -10.6%)
+  roofline           baseline  40.6% ( 48%) too slow  91%  treatment   7.1% ( 14%) too slow  76%  difference -33.6% (-35.3%, -26.4%)
+  limit              baseline  23.0% ( 39%) too slow   0%  treatment  23.0% ( 39%) too slow   0%  difference +0.0% (+0.0%, +0.0%)
+  wattgpu            baseline  58.3% ( 79%) too slow  12%  treatment  29.9% ( 56%) too slow   6%  difference -28.4% (-50.4%, +19.4%)
+  wattgpu_notebook   baseline  61.4% ( 81%) too slow   6%  treatment  30.4% ( 47%) too slow  12%  difference -31.0% (-60.8%, -2.4%)
+  hybrid             baseline  with one run, our runs   6.8% ( 18%) too slow  69%  n=32
+  hybrid             treatment with one run, our runs   1.7% ( 12%) too slow  44%  n=32
+  roofline           baseline  with one run, our runs   3.2% ( 12%) too slow  66%  n=32
+  roofline           treatment with one run, our runs   4.6% ( 12%) too slow  62%  n=32
+  limit              baseline  with one run, our runs   3.1% ( 20%) too slow  56%  n=32
+  limit              treatment with one run, our runs   3.1% ( 20%) too slow  56%  n=32
+
+C llama31_8b: held-out runs 34 (ours 34); roofline settings baseline ('V1', None, 1.0), treatment ('V4', 'layers', 1.0)
+  hybrid             baseline  49.0% ( 59%) too slow  97%  treatment   5.3% ( 11%) too slow 100%  difference -43.7% (-46.9%, -34.2%)
+  roofline           baseline  50.4% ( 91%) too slow  97%  treatment   8.5% ( 21%) too slow  62%  difference -41.9% (-60.9%, -35.7%)
+  limit              baseline  25.3% ( 29%) too slow   0%  treatment  25.3% ( 29%) too slow   0%  difference +0.0% (+0.0%, +0.0%)
+  wattgpu            baseline  53.0% (182%) too slow  50%  treatment   7.6% ( 21%) too slow  29%  difference -45.4% (-124.6%, -23.2%)
+  wattgpu_notebook   baseline  53.9% ( 72%) too slow  50%  treatment  19.9% ( 28%) too slow   3%  difference -34.0% (-47.7%, -25.6%)
+  hybrid             baseline  with one run, our runs   2.8% ( 13%) too slow  66%  n=32
+  hybrid             treatment with one run, our runs   2.4% (  6%) too slow  53%  n=32
+  roofline           baseline  with one run, our runs   5.1% ( 18%) too slow  38%  n=32
+  roofline           treatment with one run, our runs   3.0% (  8%) too slow  41%  n=32
+  limit              baseline  with one run, our runs   3.2% ( 10%) too slow  66%  n=32
+  limit              treatment with one run, our runs   3.2% ( 10%) too slow  66%  n=32
+
+D qwen3_4b+qwen3_32b: held-out runs 72 (ours 72); roofline settings baseline ('V1', None, 1.0), treatment ('V3', 'layers', 1.0)
+  hybrid             baseline  41.4% ( 64%) too slow  96%  treatment   7.2% ( 33%) too slow  44%  difference -34.2% (-48.4%, -17.1%)
+  roofline           baseline  46.0% ( 85%) too slow  96%  treatment   7.9% ( 33%) too slow  76%  difference -38.1% (-42.6%, -30.7%)
+  limit              baseline  24.4% ( 42%) too slow   0%  treatment  24.4% ( 42%) too slow   0%  difference +0.0% (+0.0%, +0.0%)
+  wattgpu            baseline  51.6% (158%) too slow  31%  treatment  38.9% ( 67%) too slow  56%  difference -12.8% (-56.7%, +21.4%)
+  wattgpu_notebook   baseline  55.5% ( 81%) too slow  24%  treatment  48.1% ( 75%) too slow  49%  difference -7.5% (-41.5%, +9.1%)
+

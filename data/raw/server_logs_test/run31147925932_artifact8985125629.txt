@@ -1,0 +1,4 @@
+# InferenceX Actions run 31147925932, artifact 8985125629
+# server_logs_kimik2.5_8k1k_fp4_vllm_tp4-pp1-dcp1-pcp1-ep1-dpafalse_disagg-false_spec-none_conc4_b200-dgxc_07
+# cache capacity only, extracted from the server logs
+GPU KV cache size: 528,352 tokens

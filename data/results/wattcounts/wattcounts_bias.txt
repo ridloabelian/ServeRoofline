@@ -1,0 +1,6 @@
+Signed error on the Watt Counts subset, computed after the test from the same frozen predictions.
+bias is the median of predicted over measured minus one; positive means too slow. share is roofline TPOT over measured.
+all                    n= 975  share 0.75  limit bias -24.9% too slow 2%  roofline bias +57.7% too slow 100%  correction bias +12.7% too slow 87%
+GPU seen in training   n= 155  share 0.63  limit bias -37.3% too slow 0%  roofline bias +105.4% too slow 100%  correction bias +54.9% too slow 100%
+GPU new                n= 820  share 0.76  limit bias -23.5% too slow 2%  roofline bias +54.9% too slow 100%  correction bias +10.4% too slow 84%
+correction over limit, median 1.45

@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ServeRoofline"
+dynamic = ["version"]
+description = "Estimate LLM serving latency for a model and GPU, calibrated by one benchmark run when available"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.4.6",
+    "scipy==1.15.2",
+    "scikit-learn==1.6.1",
+    "xgboost==2.1.4",
+]
+
+[project.urls]
+Repository = "https://github.com/ymoslem/ServeRoofline"
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.3.4",
+    "pandas==2.3.3",
+    "pyarrow==26.0.0",
+]
+app = [
+    "streamlit==1.45.1",
+    "watchdog==6.0.0",
+]
+data = [
+    "huggingface_hub==0.36.0",
+]
+paper = [
+    "matplotlib==3.9.2",
+]
+baselines = [
+    "genz-llm==0.0.16",
+]
+
+[project.scripts]
+serveroofline = "serveroofline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+serveroofline = ["estimators/*.json", "estimators/*/*.json", "data/*.csv"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff.lint.per-file-ignores]
+# A frozen file, kept byte for byte as hashed in data/frozen/final/freeze.json.
+"src/serveroofline/moe.py" = ["F401"]
+
+[tool.setuptools.dynamic]
+version = {attr = "serveroofline.__version__"}

@@ -1,0 +1,3 @@
+trt   n= 92: uncalibrated TPOT with a full cache on sliding layers is +7.7% in the median (max +28.1%); runs whose batch would shrink: 0
+atom  n= 26: uncalibrated TPOT with a full cache on sliding layers is +5.1% in the median (max +19.8%); runs whose batch would shrink: 0
+vllm  n=233: uncalibrated TPOT with a full cache on sliding layers is +7.2% in the median (max +32.0%); runs whose batch would shrink: 0

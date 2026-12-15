@@ -1,0 +1,21 @@
+Single-peak sensitivity: one peak per GPU, its FP8 figure, for every product and as the learned methods' feature.
+Median TPOT error in percent; intervals are calibrated roofline minus correction hybrid, resampling concurrency curves. Batch 3 uses the FP32-accumulate peaks of the RTX 4090 and RTX 5090 in both passes (single peak: passes/final_single_peak_fp32acc).
+
+main | cv near GPU | +12.7 | +10.6 | +15.6
+main | cv GPU family | +6.7 | +4.1 | +9.4
+main | cv newer generation | +7.6 | +2.8 | +11.2
+main | cv model | +1.3 | -1.6 | +4.0
+main | cv architecture | +0.9 | -1.6 | +3.4
+main | cv both | +1.2 | -2.0 | +4.4
+main | batch 2 roofline TPOT | 25.6
+main | batch 3 roofline TPOT | 17.6
+main | batch 3 IX+B hybrid | 11.5
+single peak | cv near GPU | +13.5 | +11.1 | +16.3
+single peak | cv GPU family | +5.7 | +3.0 | +8.4
+single peak | cv newer generation | +6.7 | +2.5 | +10.1
+single peak | cv model | +0.2 | -2.7 | +3.1
+single peak | cv architecture | -3.4 | -6.5 | -0.5
+single peak | cv both | -3.0 | -6.1 | +0.5
+single peak | batch 2 roofline TPOT | 28.7
+single peak | batch 3 roofline TPOT | 20.0
+single peak | batch 3 IX+B hybrid | 15.0

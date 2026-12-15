@@ -1,0 +1,92 @@
+run 22792161490 commit f3d0fc5bd mi355x sglang fp8: ['benchmarks/single_node/glm5_fp8_mi355x.sh']
+    f3d0fc5bd_benchmarks__single_node__glm5_fp8_mi355x.sh:41: --mem-fraction-static 0.85 \
+    f3d0fc5bd_benchmarks__single_node__glm5_fp8_mi355x.sh:52: --model "$MODEL" \
+run 23282738488 commit ebb48d4bc h200 sglang fp8: ['benchmarks/single_node/glm5_fp8_h200.sh']
+    ebb48d4bc_benchmarks__single_node__glm5_fp8_h200.sh:36: --mem-fraction-static 0.85 \
+    ebb48d4bc_benchmarks__single_node__glm5_fp8_h200.sh:47: --model "$MODEL" \
+run 23355403790 commit 13930ca61 b200 sglang fp8: ['benchmarks/single_node/glm5_fp8_b200.sh']
+    13930ca61_benchmarks__single_node__glm5_fp8_b200.sh:40: --data-parallel-size 1 --expert-parallel-size 1 \
+    13930ca61_benchmarks__single_node__glm5_fp8_b200.sh:43: --kv-cache-dtype fp8_e4m3 --quantization fp8 \
+    13930ca61_benchmarks__single_node__glm5_fp8_b200.sh:47: --cuda-graph-max-bs $CONC --max-running-requests $CONC \
+    13930ca61_benchmarks__single_node__glm5_fp8_b200.sh:48: --mem-fraction-static 0.85 \
+    13930ca61_benchmarks__single_node__glm5_fp8_b200.sh:49: --chunked-prefill-size 32768 --max-prefill-tokens 32768 \
+    13930ca61_benchmarks__single_node__glm5_fp8_b200.sh:62: --model "$MODEL" \
+run 25196682970 commit 03ca7e623 mi355x atom fp8: ['benchmarks/single_node/glm5_fp8_mi355x_atom.sh']
+    03ca7e623_benchmarks__single_node__glm5_fp8_mi355x_atom.sh:35: EP=" --enable-expert-parallel"
+    03ca7e623_benchmarks__single_node__glm5_fp8_mi355x_atom.sh:47: --model $MODEL \
+    03ca7e623_benchmarks__single_node__glm5_fp8_mi355x_atom.sh:50: --kv_cache_dtype fp8 $CALCULATED_MAX_MODEL_LEN $EP \
+    03ca7e623_benchmarks__single_node__glm5_fp8_mi355x_atom.sh:51: --gpu-memory-utilization $MEM_FRAC_STATIC \
+    03ca7e623_benchmarks__single_node__glm5_fp8_mi355x_atom.sh:63: --model "$MODEL" \
+run 26008965342 commit 1d3503e7c b300 sglang fp8: ['benchmarks/single_node/glm5_fp8_b300.sh', 'benchmarks/single_node/glm5_fp8_b300_mtp.sh']
+    1d3503e7c_benchmarks__single_node__glm5_fp8_b300.sh:52: --data-parallel-size 1 --expert-parallel-size 1 \
+    1d3503e7c_benchmarks__single_node__glm5_fp8_b300.sh:55: --kv-cache-dtype fp8_e4m3 --quantization fp8 \
+    1d3503e7c_benchmarks__single_node__glm5_fp8_b300.sh:59: --cuda-graph-max-bs $CONC --max-running-requests $CONC \
+    1d3503e7c_benchmarks__single_node__glm5_fp8_b300.sh:60: --mem-fraction-static 0.85 \
+    1d3503e7c_benchmarks__single_node__glm5_fp8_b300.sh:61: --chunked-prefill-size 32768 --max-prefill-tokens 32768 \
+    1d3503e7c_benchmarks__single_node__glm5_fp8_b300.sh:74: --model "$MODEL" \
+    1d3503e7c_benchmarks__single_node__glm5_fp8_b300_mtp.sh:53: --data-parallel-size 1 --expert-parallel-size 1 \
+    1d3503e7c_benchmarks__single_node__glm5_fp8_b300_mtp.sh:56: --kv-cache-dtype fp8_e4m3 --quantization fp8 \
+    1d3503e7c_benchmarks__single_node__glm5_fp8_b300_mtp.sh:60: --cuda-graph-max-bs $CONC --max-running-requests $CONC \
+    1d3503e7c_benchmarks__single_node__glm5_fp8_b300_mtp.sh:61: --mem-fraction-static 0.85 \
+    1d3503e7c_benchmarks__single_node__glm5_fp8_b300_mtp.sh:62: --chunked-prefill-size 32768 --max-prefill-tokens 32768 \
+    1d3503e7c_benchmarks__single_node__glm5_fp8_b300_mtp.sh:79: --model "$MODEL" \
+run 26046385161 commit 00d42edf8 mi355x sglang fp8: ['benchmarks/single_node/glm5_fp8_mi355x.sh', 'benchmarks/single_node/glm5_fp8_mi355x_mtp.sh']
+    00d42edf8_benchmarks__single_node__glm5_fp8_mi355x.sh:44: --mem-fraction-static 0.85 \
+    00d42edf8_benchmarks__single_node__glm5_fp8_mi355x.sh:48: --kv-cache-dtype fp8_e4m3 \
+    00d42edf8_benchmarks__single_node__glm5_fp8_mi355x.sh:49: --max-running-requests ${CONC} \
+    00d42edf8_benchmarks__single_node__glm5_fp8_mi355x.sh:59: --model "$MODEL" \
+    00d42edf8_benchmarks__single_node__glm5_fp8_mi355x_mtp.sh:47: --mem-fraction-static 0.85 \
+    00d42edf8_benchmarks__single_node__glm5_fp8_mi355x_mtp.sh:53: --kv-cache-dtype fp8_e4m3 \
+    00d42edf8_benchmarks__single_node__glm5_fp8_mi355x_mtp.sh:67: --model "$MODEL" \
+run 26118912054 commit b24a54581 h200 sglang fp8: ['benchmarks/single_node/glm5_fp8_h200.sh', 'benchmarks/single_node/glm5_fp8_h200_mtp.sh']
+    b24a54581_benchmarks__single_node__glm5_fp8_h200.sh:42: --mem-fraction-static 0.85 \
+    b24a54581_benchmarks__single_node__glm5_fp8_h200.sh:54: --model "$MODEL" \
+    b24a54581_benchmarks__single_node__glm5_fp8_h200_mtp.sh:47: --mem-fraction-static 0.85 \
+    b24a54581_benchmarks__single_node__glm5_fp8_h200_mtp.sh:61: --model "$MODEL" \
+run 26130045148 commit 8b81e6a5d mi325x sglang fp8: ['benchmarks/single_node/glm5_fp8_mi325x.sh', 'benchmarks/single_node/glm5_fp8_mi325x_mtp.sh']
+    8b81e6a5d_benchmarks__single_node__glm5_fp8_mi325x.sh:50: --mem-fraction-static 0.80 \
+    8b81e6a5d_benchmarks__single_node__glm5_fp8_mi325x.sh:54: --kv-cache-dtype fp8_e4m3 \
+    8b81e6a5d_benchmarks__single_node__glm5_fp8_mi325x.sh:62: --model "$MODEL" \
+    8b81e6a5d_benchmarks__single_node__glm5_fp8_mi325x_mtp.sh:46: --ep-size $EP_SIZE \
+    8b81e6a5d_benchmarks__single_node__glm5_fp8_mi325x_mtp.sh:55: --mem-fraction-static 0.80 \
+    8b81e6a5d_benchmarks__single_node__glm5_fp8_mi325x_mtp.sh:59: --kv-cache-dtype fp8_e4m3 \
+    8b81e6a5d_benchmarks__single_node__glm5_fp8_mi325x_mtp.sh:71: --model "$MODEL" \
+run 26381101926 commit 886236099 b300 sglang fp4: ['benchmarks/single_node/glm5_fp4_b300.sh', 'benchmarks/single_node/glm5_fp4_b300_mtp.sh']
+    886236099_benchmarks__single_node__glm5_fp4_b300.sh:51: --data-parallel-size 1 --expert-parallel-size $EP_SIZE \
+    886236099_benchmarks__single_node__glm5_fp4_b300.sh:53: --quantization modelopt_fp4 \
+    886236099_benchmarks__single_node__glm5_fp4_b300.sh:54: --kv-cache-dtype fp8_e4m3 \
+    886236099_benchmarks__single_node__glm5_fp4_b300.sh:61: --chunked-prefill-size 32768 \
+    886236099_benchmarks__single_node__glm5_fp4_b300.sh:62: --mem-fraction-static 0.9 \
+    886236099_benchmarks__single_node__glm5_fp4_b300.sh:76: --model "$MODEL" \
+    886236099_benchmarks__single_node__glm5_fp4_b300_mtp.sh:55: --data-parallel-size 1 --expert-parallel-size 1 \
+    886236099_benchmarks__single_node__glm5_fp4_b300_mtp.sh:58: --kv-cache-dtype fp8_e4m3 --quantization fp8 \
+    886236099_benchmarks__single_node__glm5_fp4_b300_mtp.sh:62: --cuda-graph-max-bs $CONC --max-running-requests $CONC \
+    886236099_benchmarks__single_node__glm5_fp4_b300_mtp.sh:63: --mem-fraction-static 0.85 \
+    886236099_benchmarks__single_node__glm5_fp4_b300_mtp.sh:64: --chunked-prefill-size 32768 --max-prefill-tokens 32768 \
+    886236099_benchmarks__single_node__glm5_fp4_b300_mtp.sh:81: --model "$MODEL" \
+run 27431570825 commit 7fe8c8d0a b200 sglang fp4: ['benchmarks/single_node/fixed_seq_len/glm5_fp4_b200.sh', 'benchmarks/single_node/fixed_seq_len/glm5_fp4_b200_mtp.sh']
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp4_b200.sh:39: --data-parallel-size 1 --expert-parallel-size $EP_SIZE \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp4_b200.sh:41: --quantization modelopt_fp4 \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp4_b200.sh:42: --kv-cache-dtype fp8_e4m3 \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp4_b200.sh:49: --chunked-prefill-size 32768 \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp4_b200.sh:50: --mem-fraction-static 0.9 \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp4_b200.sh:64: --model "$MODEL" \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp4_b200_mtp.sh:49: --data-parallel-size 1 --expert-parallel-size 1 \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp4_b200_mtp.sh:52: --kv-cache-dtype fp8_e4m3 --quantization fp8 \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp4_b200_mtp.sh:56: --cuda-graph-max-bs $CONC --max-running-requests $CONC \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp4_b200_mtp.sh:57: --mem-fraction-static $MEM_FRACTION_STATIC \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp4_b200_mtp.sh:58: --chunked-prefill-size 32768 --max-prefill-tokens 32768 \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp4_b200_mtp.sh:75: --model "$MODEL" \
+run 27431570825 commit 7fe8c8d0a b200 sglang fp8: ['benchmarks/single_node/fixed_seq_len/glm5_fp8_b200.sh', 'benchmarks/single_node/fixed_seq_len/glm5_fp8_b200_mtp.sh']
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp8_b200.sh:41: --data-parallel-size 1 --expert-parallel-size 1 \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp8_b200.sh:44: --kv-cache-dtype fp8_e4m3 --quantization fp8 \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp8_b200.sh:48: --cuda-graph-max-bs $CONC --max-running-requests $CONC \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp8_b200.sh:49: --mem-fraction-static 0.85 \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp8_b200.sh:50: --chunked-prefill-size 32768 --max-prefill-tokens 32768 \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp8_b200.sh:63: --model "$MODEL" \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp8_b200_mtp.sh:42: --data-parallel-size 1 --expert-parallel-size 1 \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp8_b200_mtp.sh:45: --kv-cache-dtype fp8_e4m3 --quantization fp8 \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp8_b200_mtp.sh:49: --cuda-graph-max-bs $CONC --max-running-requests $CONC \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp8_b200_mtp.sh:50: --mem-fraction-static 0.85 \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp8_b200_mtp.sh:51: --chunked-prefill-size 32768 --max-prefill-tokens 32768 \
+    7fe8c8d0a_benchmarks__single_node__fixed_seq_len__glm5_fp8_b200_mtp.sh:68: --model "$MODEL" \

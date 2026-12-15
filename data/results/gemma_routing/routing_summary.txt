@@ -1,0 +1,10 @@
+file, batch, distinct experts per layer, uniform, ratio
+routing_1k1k_conc8.npz, 8, 26.7, 51.6, 0.52
+routing_1k1k_conc64.npz, 8, 27.4, 51.6, 0.53
+routing_1k1k_conc64.npz, 64, 64.0, 125.9, 0.51
+routing_1k8k_conc8.npz, 8, 26.6, 51.6, 0.51
+
+NVIDIA RTX PRO 6000 Blackwell Server Edition, torch 2.13.0+cu129, 4 GiB BF16 buffers
+kernel, best GB/s, median GB/s
+read (sum), 1518.4, 1516.5
+copy (read + write), 1461.1, 1458.8

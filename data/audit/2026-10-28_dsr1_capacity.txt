@@ -1,0 +1,13 @@
+FP8 weights per GPU on 8 GPUs: 79.83 GiB
+FP8 weights per GPU on 4 GPUs: 157.94 GiB
+
+cache capacity in tokens, formula against engine log
+  mi355x sglang fp8 tp8: formula 4.601M, log 3.313M, ratio 1.39
+  h200   sglang fp8 tp8: formula 0.539M, log 0.510M, ratio 1.06
+  mi300x sglang fp8 tp8: formula 2.254M, log 1.327M, ratio 1.70
+  mi355x atom   fp8 tp8: formula 5.481M, log 4.628M, ratio 1.18
+  mi355x atom   fp4 tp4: formula 5.282M, log 4.465M, ratio 1.18
+  mi355x atom   fp4 tp8: formula 6.575M, log 5.719M, ratio 1.15
+  mi355x sglang fp8 tp4: formula 2.214M, log 0.920M, ratio 2.41
+
+73 AMD SGLang or ATOM runs without a log; 0 would reach the memory limit at the largest logged ratio for their engine

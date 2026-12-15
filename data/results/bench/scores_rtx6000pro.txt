@@ -1,0 +1,30 @@
+Independent test on rtx6000pro, frozen estimator, one scoring pass.
+
+By model
+  Gemma 4 26B                      n= 14  hybrid   81.9% p90  115.0% p99  122.1%  roofline   80.3%  limit   20.3%  over 100%  ratio 1.31 to 2.23
+  Llama 3.3 70B                    n= 14  hybrid   46.3% p90   53.9% p99   54.6%  roofline   38.9%  limit   16.0%  over 100%  ratio 1.26 to 1.55
+  Qwen3.5-9B                       n= 14  hybrid   60.6% p90   84.3% p99   89.2%  roofline   56.4%  limit   22.3%  over 100%  ratio 1.40 to 1.89
+
+By GPU
+  rtx6000pro                       n= 42  hybrid   57.4% p90  102.2% p99  121.0%  roofline   52.7%  limit   17.5%  over 100%  ratio 1.26 to 2.23
+
+By setup
+  ('Gemma 4 26B', 'rtx6000pro', np.int64(1)) n= 14  hybrid   81.9% p90  115.0% p99  122.1%  roofline   80.3%  limit   20.3%  over 100%  ratio 1.31 to 2.23
+  ('Llama 3.3 70B', 'rtx6000pro', np.int64(1)) n= 14  hybrid   46.3% p90   53.9% p99   54.6%  roofline   38.9%  limit   16.0%  over 100%  ratio 1.26 to 1.55
+  ('Qwen3.5-9B', 'rtx6000pro', np.int64(1)) n= 14  hybrid   60.6% p90   84.3% p99   89.2%  roofline   56.4%  limit   22.3%  over 100%  ratio 1.40 to 1.89
+
+By prompt shape
+  1k1k                             n= 21  hybrid   49.9% p90  104.1% p99  119.4%  roofline   57.8%  limit   21.9%  over 100%  ratio 1.26 to 2.23
+  8k1k                             n= 21  hybrid   63.2% p90   92.2% p99  115.6%  roofline   50.4%  limit   15.8%  over 100%  ratio 1.32 to 2.19
+
+Runs measured below the roofline limit, 7 of 42
+
+Sensitivity, 2,000 TF FP8 peak
+  Gemma 4 26B                      hybrid   81.9%
+  Llama 3.3 70B                    hybrid   35.3%
+  Qwen3.5-9B                       hybrid   60.6%
+
+Running batch below concurrency
+  Gemma 4 26B                      0 of 14
+  Llama 3.3 70B                    3 of 14
+  Qwen3.5-9B                       0 of 14

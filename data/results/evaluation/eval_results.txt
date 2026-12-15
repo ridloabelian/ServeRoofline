@@ -1,0 +1,79 @@
+Evaluation results.
+
+near GPU: 3286 scored runs, 7 folds
+  method              median     p90 worst fold    tau stability with flagged
+  uncalibrated         68.5%   88.1%      78.7%   0.40      0.0%        68.5%
+  median efficiency    38.9%   83.8%      50.4%   0.27      0.3%        38.9%
+  boosting             11.7%   37.3%      17.6%   0.50      0.5%        11.5%
+  direct hybrid        12.4%   44.8%      24.0%   0.56      0.7%        12.5%
+  correction hybrid    11.7%   42.7%      22.0%   0.65      0.3%        12.0%
+  roofline             24.4%   63.4%      36.7%   0.53      0.2%        24.7%
+  roofline minus boosting: +12.7%, 95% interval +10.6% to +15.7%
+  roofline minus direct hybrid: +12.0%, 95% interval +9.8% to +14.7%
+  roofline minus correction hybrid: +12.7%, 95% interval +10.6% to +15.6%
+  roofline settings: b200 ('V1', None, 0.1); b300 ('V1', None, 0.1); h100 ('V4', None, 1.0); h200 ('V4', None, 1.0); mi300x ('V1', None, 0.1); mi325x ('V4', None, 1.0); mi355x ('V4', 'layers', 0.1)
+
+GPU family: 3286 scored runs, 4 folds
+  method              median     p90 worst fold    tau stability with flagged
+  uncalibrated         68.5%   88.1%      76.9%   0.40      0.0%        68.5%
+  median efficiency    39.9%   86.5%      43.7%   0.23      0.0%        40.0%
+  boosting             24.4%   59.0%      37.5%   0.14      1.0%        24.8%
+  direct hybrid        22.1%   58.8%      24.7%   0.42      1.5%        22.5%
+  correction hybrid    19.7%   56.1%      25.0%   0.56      1.3%        19.4%
+  roofline             26.4%   70.9%      36.5%   0.50      0.2%        26.7%
+  roofline minus boosting: +2.0%, 95% interval -1.4% to +5.4%
+  roofline minus direct hybrid: +4.3%, 95% interval +1.9% to +6.9%
+  roofline minus correction hybrid: +6.7%, 95% interval +4.1% to +9.4%
+  roofline settings: blackwell ('V2', None, 1.0); hopper ('V4', None, 0.1); mi300 ('V2', None, 1.0); mi355x ('V4', 'layers', 1.0)
+
+newer generation: 2188 scored runs, 1 folds
+  method              median     p90 worst fold    tau stability with flagged
+  uncalibrated         66.8%   87.5%      66.8%   0.50      0.0%        66.8%
+  median efficiency    42.3%  100.8%      42.3%   0.50      0.1%        42.3%
+  boosting             36.1%  142.6%      36.1%   0.74      3.2%        36.1%
+  direct hybrid        31.6%  100.0%      31.6%   0.68      2.8%        31.6%
+  correction hybrid    25.4%   95.7%      25.4%   0.73      2.4%        25.4%
+  roofline             32.9%   76.5%      32.9%   0.81      0.2%        32.9%
+  roofline minus boosting: -3.1%, 95% interval -8.7% to +1.5%
+  roofline minus direct hybrid: +1.4%, 95% interval -3.5% to +5.4%
+  roofline minus correction hybrid: +7.6%, 95% interval +2.8% to +11.2%
+  roofline settings: newer ('V3', 'moe_layers', 10.0)
+
+model: 3286 scored runs, 10 folds
+  method              median     p90 worst fold    tau stability with flagged
+  uncalibrated         68.5%   88.1%      78.2%   0.50      0.0%        68.5%
+  median efficiency    39.1%   84.6%      45.8%   0.48      0.1%        39.2%
+  boosting             28.8%   91.6%     106.2%   0.38      1.8%        28.4%
+  direct hybrid        21.8%   67.2%      56.6%   0.47      1.4%        22.3%
+  correction hybrid    22.3%   62.2%      37.6%   0.50      0.7%        21.0%
+  roofline             23.6%   59.6%      43.0%   0.40      0.1%        24.2%
+  roofline minus boosting: -5.1%, 95% interval -10.0% to -1.3%
+  roofline minus direct hybrid: +1.8%, 95% interval -1.5% to +4.8%
+  roofline minus correction hybrid: +1.3%, 95% interval -1.6% to +4.0%
+  roofline settings: dsr1 ('V1', None, 0.1); dsv4 ('V1', None, 1.0); glm5 ('V1', None, 0.1); glm5.1 ('V1', None, 0.1); gptoss120b ('V4', None, 1.0); kimik2.5 ('V1', None, 0.1); llama70b ('V4', 'moe_layers', 10.0); minimaxm2.5 ('V1', None, 1.0); minimaxm3 ('V1', None, 0.1); qwen3.5 ('V1', None, 0.1)
+
+architecture: 3286 scored runs, 8 folds
+  method              median     p90 worst fold    tau stability with flagged
+  uncalibrated         68.5%   88.1%      78.2%   0.50      0.0%        68.5%
+  median efficiency    39.2%   84.8%      45.8%   0.48      0.1%        39.2%
+  boosting             28.3%   92.5%     103.4%   0.31      1.4%        28.2%
+  direct hybrid        24.1%   67.3%      56.6%   0.41      1.0%        24.0%
+  correction hybrid    24.7%   63.6%      37.6%   0.41      0.6%        23.2%
+  roofline             25.7%   68.0%      43.0%   0.33      0.2%        25.8%
+  roofline minus boosting: -2.6%, 95% interval -6.5% to +0.9%
+  roofline minus direct hybrid: +1.5%, 95% interval -1.3% to +4.5%
+  roofline minus correction hybrid: +0.9%, 95% interval -1.6% to +3.4%
+  roofline settings: compressed ('V1', None, 1.0); dense ('V4', 'layers', 10.0); gqa ('V1', None, 0.1); index ('V1', None, 0.1); linear ('V1', None, 0.1); mla ('V1', None, 0.1); sliding ('V4', None, 1.0); sparse ('V1', None, 0.1)
+
+both: 3286 scored runs, 32 folds
+  method              median     p90 worst fold    tau stability with flagged
+  uncalibrated         68.5%   88.1%      89.4%   0.40      0.0%        68.5%
+  median efficiency    40.0%   87.9%      74.8%   0.25      0.1%        40.4%
+  boosting             34.0%  115.1%     235.7%   0.26      1.4%        34.5%
+  direct hybrid        28.3%   88.6%     134.6%   0.45      1.0%        28.3%
+  correction hybrid    27.5%   77.6%      69.4%   0.47      1.9%        27.0%
+  roofline             28.7%   72.9%     181.5%   0.32      0.5%        30.2%
+  roofline minus boosting: -5.3%, 95% interval -9.9% to -1.4%
+  roofline minus direct hybrid: +0.3%, 95% interval -2.7% to +3.3%
+  roofline minus correction hybrid: +1.2%, 95% interval -2.0% to +4.4%
+  roofline settings: ('blackwell', 'compressed') ('V1', None, 10.0); ('blackwell', 'dense') ('V3', 'moe_layers', 10.0); ('blackwell', 'gqa') ('V1', None, 10.0); ('blackwell', 'index') ('V1', None, 10.0); ('blackwell', 'linear') ('V1', None, 0.1); ('blackwell', 'mla') ('V1', None, 10.0); ('blackwell', 'sliding') ('V4', 'moe_layers', 10.0); ('blackwell', 'sparse') ('V1', None, 10.0); ('hopper', 'compressed') ('V3', 'layers', 10.0); ('hopper', 'dense') ('V4', 'layers', 10.0); ('hopper', 'gqa') ('V1', None, 0.1); ('hopper', 'index') ('V1', None, 0.1); ('hopper', 'linear') ('V1', None, 0.1); ('hopper', 'mla') ('V1', None, 0.1); ('hopper', 'sliding') ('V4', None, 10.0); ('hopper', 'sparse') ('V4', 'layers', 10.0); ('mi300', 'compressed') ('V1', None, 0.1); ('mi300', 'dense') ('V1', 'moe_layers', 1.0); ('mi300', 'gqa') ('V1', None, 1.0); ('mi300', 'index') ('V1', None, 0.1); ('mi300', 'linear') ('V1', None, 0.1); ('mi300', 'mla') ('V1', None, 0.1); ('mi300', 'sliding') ('V4', None, 1.0); ('mi300', 'sparse') ('V1', None, 0.1); ('mi355x', 'compressed') ('V1', None, 0.1); ('mi355x', 'dense') ('V4', 'layers', 0.1); ('mi355x', 'gqa') ('V1', None, 0.1); ('mi355x', 'index') ('V1', None, 0.1); ('mi355x', 'linear') ('V1', None, 0.1); ('mi355x', 'mla') ('V1', None, 0.1); ('mi355x', 'sliding') ('V4', None, 1.0); ('mi355x', 'sparse') ('V4', None, 0.1)

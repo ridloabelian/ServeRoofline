@@ -1,0 +1,13 @@
+run 20216754736 2025-12-15 commit 029199755 lib ['benchmarks/benchmark_lib.sh'] client kimbochen/bench_serving@85845dd0e (latest before 2025-12-15T00:35:02Z): lower = int(seq_len * (1.0 - range_ratio)) ; upper = int(seq_len * (1.0 + range_ratio))
+run 21012127808 2026-01-14 commit 2be3de60f lib ['benchmarks/benchmark_lib.sh'] client kimbochen/bench_serving@2ddd364c9 (latest before 2026-01-14T22:27:36Z): lower = int(seq_len * range_ratio) ; upper = seq_len
+run 21732268348 2026-02-05 commit d7dbd045b lib ['benchmarks/benchmark_lib.sh'] client utils/bench_serving/benchmark_serving.py: lower = int(seq_len * range_ratio) ; upper = seq_len
+run 22411520603 2026-02-25 commit d2c2acb19 lib ['benchmarks/benchmark_lib.sh'] client utils/bench_serving/benchmark_serving.py: lower = int(seq_len * range_ratio) ; upper = seq_len
+run 22865945355 2026-03-09 commit 87250a0e2 lib ['benchmarks/benchmark_lib.sh'] client utils/bench_serving/benchmark_serving.py: lower = int(seq_len * range_ratio) ; upper = seq_len
+run 23636886937 2026-03-27 commit cec542a9a lib ['benchmarks/benchmark_lib.sh'] client utils/bench_serving/benchmark_serving.py: lower = int(seq_len * range_ratio) ; upper = seq_len
+run 24699285782 2026-04-21 commit 5261b0a2d lib ['benchmarks/benchmark_lib.sh'] client utils/bench_serving/benchmark_serving.py: lower = int(seq_len * range_ratio) ; upper = seq_len
+run 25956497716 2026-05-17 commit be81eacf4 lib ['benchmarks/benchmark_lib.sh'] client utils/bench_serving/benchmark_serving.py: lower = int(seq_len * range_ratio) ; upper = seq_len
+run 26016885799 2026-05-18 commit 2baba8e27 lib ['benchmarks/benchmark_lib.sh'] client utils/bench_serving/benchmark_serving.py: lower = int(seq_len * range_ratio) ; upper = seq_len
+run 26016892349 2026-05-18 commit 9ed26889a lib ['benchmarks/benchmark_lib.sh'] client utils/bench_serving/benchmark_serving.py: lower = int(seq_len * range_ratio) ; upper = seq_len
+run 26696226421 2026-05-31 commit 1786ed468 lib ['benchmarks/benchmark_lib.sh'] client utils/bench_serving/benchmark_serving.py: lower = int(seq_len * range_ratio) ; upper = seq_len
+run 26696231118 2026-05-30 commit f6de379ef lib ['benchmarks/benchmark_lib.sh'] client utils/bench_serving/benchmark_serving.py: lower = int(seq_len * range_ratio) ; upper = seq_len
+run 26998598877 2026-06-05 commit 770268c51 lib ['benchmarks/benchmark_lib.sh'] client utils/bench_serving/benchmark_serving.py: lower = int(seq_len * range_ratio) ; upper = seq_len

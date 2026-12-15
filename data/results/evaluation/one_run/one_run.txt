@@ -1,0 +1,17 @@
+Calibration on measured runs on the target GPU. Median TPOT error (90th, 99th percentile), on runs that are
+not calibration runs.
+
+near GPU: scored 3028 of 3286, GPU-model groups 129, with a second run 129
+  correction hybrid    none  11.7% ( 43%,  90%)  one run  11.3% ( 33%,  78%)  two runs   9.6% ( 29%,  60%)
+  calibrated roofline  none  24.3% ( 63%, 125%)  one run  12.6% ( 40%, 114%)  two runs  11.0% ( 34%,  68%)
+  roofline TPOT        none  68.4% ( 88%,  95%)  one run  32.4% ( 90%, 290%)  two runs  23.3% ( 56%, 108%)
+
+GPU family: scored 3028 of 3286, GPU-model groups 129, with a second run 129
+  correction hybrid    none  19.6% ( 57%, 133%)  one run  14.1% ( 42%,  97%)  two runs  11.4% ( 35%,  83%)
+  calibrated roofline  none  26.1% ( 71%, 128%)  one run  13.2% ( 41%, 155%)  two runs  11.7% ( 36%,  75%)
+  roofline TPOT        none  68.4% ( 88%,  95%)  one run  32.4% ( 90%, 290%)  two runs  23.3% ( 56%, 108%)
+
+newer generation: scored 2050 of 2188, GPU-model groups 69, with a second run 69
+  correction hybrid    none  25.3% ( 95%, 164%)  one run  15.2% ( 51%, 110%)  two runs  12.6% ( 39%,  88%)
+  calibrated roofline  none  32.8% ( 77%, 351%)  one run  11.7% ( 46%, 284%)  two runs   9.8% ( 37%, 215%)
+  roofline TPOT        none  67.1% ( 88%,  94%)  one run  34.3% ( 94%, 321%)  two runs  24.1% ( 55%, 111%)

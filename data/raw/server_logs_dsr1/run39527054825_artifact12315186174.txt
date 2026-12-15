@@ -1,0 +1,9 @@
+# InferenceX Actions run 39527054825, artifact 12315186174
+# server_logs_dsr1_8k1k_fp4_atom_tp4-pp1-dcp1-pcp1-ep1-dpafalse_disagg-false_spec-none_conc128_a1_mi355x-amds_09_-c68d896eb94e7aeedfd3
+# cache capacity only, extracted from the server logs
+num_kvcache_blocks=282722
+num_kvcache_blocks=282901
+num_kvcache_blocks=282961
+num_kvcache_blocks=283498
+block_size': 16
+block_size=16

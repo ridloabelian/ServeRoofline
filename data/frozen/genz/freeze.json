@@ -1,0 +1,101 @@
+{
+ "created": "2026-11-24T05:53:07+00:00",
+ "package": "genz-llm 0.0.16",
+ "settings": {
+  "system_eff": 1,
+  "collective_strategy": "GenZ",
+  "Bb": 1
+ },
+ "models": {
+  "llama70b": "meta-llama/Llama-3.1-70B",
+  "dsr1": "deepseek-ai/DeepSeek-V3-Base",
+  "Llama 3.3 70B": "meta-llama/Llama-3.1-70B"
+ },
+ "calibration_factor": 2.4250712050376633,
+ "calibration_runs": 678,
+ "systems": {
+  "h100": {
+   "Flops": 989.5,
+   "Memory_size": 85.520809984,
+   "Memory_BW": 3350.0,
+   "ICN": 900.0,
+   "real_values": true
+  },
+  "h200": {
+   "Flops": 989.5,
+   "Memory_size": 150.754820096,
+   "Memory_BW": 4800.0,
+   "ICN": 900.0,
+   "real_values": true
+  },
+  "b200": {
+   "Flops": 2250.0,
+   "Memory_size": 192.265846784,
+   "Memory_BW": 8000.0,
+   "ICN": 1800.0,
+   "real_values": true
+  },
+  "b300": {
+   "Flops": 2250.0,
+   "Memory_size": 288.40034304,
+   "Memory_BW": 8000.0,
+   "ICN": 1800.0,
+   "real_values": true
+  },
+  "mi300x": {
+   "Flops": 1307.4,
+   "Memory_size": 206.158430208,
+   "Memory_BW": 5300.0,
+   "ICN": 896.0,
+   "real_values": true
+  },
+  "mi325x": {
+   "Flops": 1307.4,
+   "Memory_size": 274.877906944,
+   "Memory_BW": 6000.0,
+   "ICN": 896.0,
+   "real_values": true
+  },
+  "mi355x": {
+   "Flops": 2500.0,
+   "Memory_size": 309.237645312,
+   "Memory_BW": 8000.0,
+   "ICN": 1008.0,
+   "real_values": true
+  },
+  "a100": {
+   "Flops": 312.0,
+   "Memory_size": 85.89934592,
+   "Memory_BW": 2039.0,
+   "ICN": 600.0,
+   "real_values": true
+  },
+  "rtxa6000": {
+   "Flops": 154.8,
+   "Memory_size": 51.52702464,
+   "Memory_BW": 768.0,
+   "ICN": 63.0,
+   "real_values": true
+  },
+  "rtx6000pro": {
+   "Flops": 500.0,
+   "Memory_size": 102.641958912,
+   "Memory_BW": 1597.0,
+   "ICN": 126.0,
+   "real_values": true
+  }
+ },
+ "files": {
+  "scripts/eval_genz.py": "e9e79846eb80b297c961a8a0903c4729f1f5b1bcbe2a32ac294cfa5009e4716d",
+  "scripts/eval_wattgpu.py": "4d2b09960a79d78bcceebd17e68c1956999fa8c303cbc343e74f7e2daf8097d9",
+  "src/serveroofline/specs.py": "96eb78c850be57f8a5d25a70e3db2470ea050c7a6b958ae8eb167f336fb696e2",
+  "src/serveroofline/batch1_specs.py": "7a0cdc4ca4f8f8519f218e271ffdc863ca04808d5362378156ffaeb450215d31",
+  "src/serveroofline/calibrate.py": "fb7278e5bbe6daa992ffec29443050b488edbbf44f6028129d29e88e1fda2407",
+  "data/splits/2026-10-28.json": "9738d4533091cbd275e7cbcac6ae75b776fb1ea05a926ef806575c67fda61bd8"
+ },
+ "packages": {
+  "genz-llm": "0.0.16",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ }
+}

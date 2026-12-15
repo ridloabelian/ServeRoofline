@@ -1,0 +1,10 @@
+Correction hybrid on held-out InferenceX runs, trained on InferenceX alone (baseline) and with batches 1 and 2
+(treatment). Median TPOT error (90th percentile), share too slow, and the difference with a 95% interval
+resampling whole concurrency curves. The baseline reproduces the paper's cross-validated predictions.
+
+near GPU          n= 3286  baseline  11.7% ( 43%) too slow  59%  treatment  11.3% ( 40%) too slow  54%  difference -0.3% (-1.1%, +0.3%)  our runs in training 411 to 530
+GPU family        n= 3286  baseline  19.7% ( 56%) too slow  69%  treatment  18.1% ( 53%) too slow  62%  difference -1.7% (-2.9%, -0.4%)  our runs in training 411 to 530
+newer generation  n= 2188  baseline  25.4% ( 96%) too slow  80%  treatment  28.1% ( 91%) too slow  74%  difference +2.7% (+0.7%, +4.2%)  our runs in training 479 to 479
+model             n= 3286  baseline  22.3% ( 62%) too slow  61%  treatment  21.3% ( 56%) too slow  56%  difference -0.9% (-2.2%, +0.1%)  our runs in training 446 to 530
+architecture      n= 3286  baseline  24.7% ( 64%) too slow  60%  treatment  22.9% ( 57%) too slow  55%  difference -1.8% (-3.1%, -0.7%)  our runs in training 272 to 530
+both              n= 3286  baseline  27.5% ( 78%) too slow  64%  treatment  23.5% ( 64%) too slow  61%  difference -3.9% (-5.8%, -2.2%)  our runs in training 238 to 530

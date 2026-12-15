@@ -1,0 +1,85 @@
+run 20216754736 commit 029199755 h200 trt fp4: ['benchmarks/gptoss_fp4_h200_trt_slurm.sh']
+    029199755_benchmarks__gptoss_fp4_h200_trt_slurm.sh:30: max_batch_size: $CONC
+    029199755_benchmarks__gptoss_fp4_h200_trt_slurm.sh:35: free_gpu_memory_fraction: 0.85
+    029199755_benchmarks__gptoss_fp4_h200_trt_slurm.sh:45: --max_batch_size $CONC \
+    029199755_benchmarks__gptoss_fp4_h200_trt_slurm.sh:46: --max_num_tokens 20000 \
+    029199755_benchmarks__gptoss_fp4_h200_trt_slurm.sh:49: --ep_size=$EP_SIZE \
+    029199755_benchmarks__gptoss_fp4_h200_trt_slurm.sh:67: --model "$MODEL" \
+run 21012127808 commit 2be3de60f mi355x atom fp4: ['benchmarks/gptoss_fp4_mi355x_atom_slurm.sh']
+    2be3de60f_benchmarks__gptoss_fp4_mi355x_atom_slurm.sh:33: EP=" --enable-expert-parallel"
+    2be3de60f_benchmarks__gptoss_fp4_mi355x_atom_slurm.sh:41: export ATOM_GPT_OSS_MODEL=1 #TODO remove this
+    2be3de60f_benchmarks__gptoss_fp4_mi355x_atom_slurm.sh:43: --model $MODEL \
+    2be3de60f_benchmarks__gptoss_fp4_mi355x_atom_slurm.sh:46: --kv_cache_dtype fp8 $CALCULATED_MAX_MODEL_LEN $EP \
+    2be3de60f_benchmarks__gptoss_fp4_mi355x_atom_slurm.sh:47: --block-size $BLOCK_SIZE > $SERVER_LOG 2>&1 &
+    2be3de60f_benchmarks__gptoss_fp4_mi355x_atom_slurm.sh:58: --model "$MODEL" \
+run 21732268348 commit d7dbd045b b200 trt fp4: ['benchmarks/gptoss_fp4_b200_trt.sh']
+    d7dbd045b_benchmarks__gptoss_fp4_b200_trt.sh:41: max_batch_size: $CONC
+    d7dbd045b_benchmarks__gptoss_fp4_b200_trt.sh:44: dtype: fp8
+    d7dbd045b_benchmarks__gptoss_fp4_b200_trt.sh:46: free_gpu_memory_fraction: 0.85
+    d7dbd045b_benchmarks__gptoss_fp4_b200_trt.sh:83: --max_batch_size 512 \
+    d7dbd045b_benchmarks__gptoss_fp4_b200_trt.sh:85: --max_num_tokens=$MAX_NUM_TOKENS \
+    d7dbd045b_benchmarks__gptoss_fp4_b200_trt.sh:86: --tp_size=$TP --ep_size=$EP_SIZE \
+    d7dbd045b_benchmarks__gptoss_fp4_b200_trt.sh:96: --model "$MODEL" \
+run 22411520603 commit d2c2acb19 b200 vllm fp4: ['benchmarks/single_node/gptoss_fp4_b200.sh']
+    d2c2acb19_benchmarks__single_node__gptoss_fp4_b200.sh:33: kv-cache-dtype: fp8
+    d2c2acb19_benchmarks__single_node__gptoss_fp4_b200.sh:37: max-num-batched-tokens: 8192
+    d2c2acb19_benchmarks__single_node__gptoss_fp4_b200.sh:51: --gpu-memory-utilization 0.9 \
+    d2c2acb19_benchmarks__single_node__gptoss_fp4_b200.sh:53: --max-num-seqs 512 \
+    d2c2acb19_benchmarks__single_node__gptoss_fp4_b200.sh:64: --model "$MODEL" \
+run 22865945355 commit 87250a0e2 mi300x vllm fp4: ['benchmarks/single_node/gptoss_fp4_mi300x.sh']
+    87250a0e2_benchmarks__single_node__gptoss_fp4_mi300x.sh:49: --gpu-memory-utilization 0.95 \
+    87250a0e2_benchmarks__single_node__gptoss_fp4_mi300x.sh:51: --block-size=64 \
+    87250a0e2_benchmarks__single_node__gptoss_fp4_mi300x.sh:60: --model "$MODEL" \
+run 22865945355 commit 87250a0e2 mi355x vllm fp4: ['benchmarks/single_node/gptoss_fp4_mi355x.sh']
+    87250a0e2_benchmarks__single_node__gptoss_fp4_mi355x.sh:50: --gpu-memory-utilization 0.95 \
+    87250a0e2_benchmarks__single_node__gptoss_fp4_mi355x.sh:52: --block-size=64 \
+    87250a0e2_benchmarks__single_node__gptoss_fp4_mi355x.sh:61: --model "$MODEL" \
+run 23636886937 commit cec542a9a h100 vllm fp4: ['benchmarks/single_node/gptoss_fp4_h100.sh']
+    cec542a9a_benchmarks__single_node__gptoss_fp4_h100.sh:23: max-num-batched-tokens: 8192
+    cec542a9a_benchmarks__single_node__gptoss_fp4_h100.sh:38: --gpu-memory-utilization=0.9 \
+    cec542a9a_benchmarks__single_node__gptoss_fp4_h100.sh:40: --max-num-seqs=$CONC > $SERVER_LOG 2>&1 &
+    cec542a9a_benchmarks__single_node__gptoss_fp4_h100.sh:50: --model "$MODEL" \
+run 23636886937 commit cec542a9a h200 vllm fp4: ['benchmarks/single_node/gptoss_fp4_h200.sh']
+    cec542a9a_benchmarks__single_node__gptoss_fp4_h200.sh:39: max-num-batched-tokens: 8192
+    cec542a9a_benchmarks__single_node__gptoss_fp4_h200.sh:51: --gpu-memory-utilization 0.9 \
+    cec542a9a_benchmarks__single_node__gptoss_fp4_h200.sh:53: --max-num-seqs $CONC > $SERVER_LOG 2>&1 &
+    cec542a9a_benchmarks__single_node__gptoss_fp4_h200.sh:61: --model "$MODEL" \
+run 24699285782 commit 5261b0a2d mi300x vllm fp4: ['benchmarks/single_node/gptoss_fp4_mi300x.sh']
+    5261b0a2d_benchmarks__single_node__gptoss_fp4_mi300x.sh:56: --gpu-memory-utilization 0.95 \
+    5261b0a2d_benchmarks__single_node__gptoss_fp4_mi300x.sh:58: --block-size=64 \
+    5261b0a2d_benchmarks__single_node__gptoss_fp4_mi300x.sh:67: --model "$MODEL" \
+run 25956497716 commit be81eacf4 h100 vllm fp4: ['benchmarks/single_node/gptoss_fp4_h100.sh']
+    be81eacf4_benchmarks__single_node__gptoss_fp4_h100.sh:30: max-num-batched-tokens: 8192
+    be81eacf4_benchmarks__single_node__gptoss_fp4_h100.sh:45: --gpu-memory-utilization=0.9 \
+    be81eacf4_benchmarks__single_node__gptoss_fp4_h100.sh:47: --max-num-seqs=$CONC > $SERVER_LOG 2>&1 &
+    be81eacf4_benchmarks__single_node__gptoss_fp4_h100.sh:57: --model "$MODEL" \
+run 26016885799 commit 2baba8e27 b200 trt fp4: ['benchmarks/single_node/gptoss_fp4_b200_trt.sh']
+    2baba8e27_benchmarks__single_node__gptoss_fp4_b200_trt.sh:41: max_batch_size: $CONC
+    2baba8e27_benchmarks__single_node__gptoss_fp4_b200_trt.sh:44: dtype: fp8
+    2baba8e27_benchmarks__single_node__gptoss_fp4_b200_trt.sh:46: free_gpu_memory_fraction: 0.85
+    2baba8e27_benchmarks__single_node__gptoss_fp4_b200_trt.sh:92: --max_batch_size 512 \
+    2baba8e27_benchmarks__single_node__gptoss_fp4_b200_trt.sh:94: --max_num_tokens=$MAX_NUM_TOKENS \
+    2baba8e27_benchmarks__single_node__gptoss_fp4_b200_trt.sh:95: --tp_size=$TP --ep_size=$EP_SIZE \
+    2baba8e27_benchmarks__single_node__gptoss_fp4_b200_trt.sh:105: --model "$MODEL" \
+run 26016892349 commit 9ed26889a h200 trt fp4: ['benchmarks/single_node/gptoss_fp4_h200_trt.sh']
+    9ed26889a_benchmarks__single_node__gptoss_fp4_h200_trt.sh:36: max_batch_size: $CONC
+    9ed26889a_benchmarks__single_node__gptoss_fp4_h200_trt.sh:40: free_gpu_memory_fraction: 0.85
+    9ed26889a_benchmarks__single_node__gptoss_fp4_h200_trt.sh:58: --max_batch_size $CONC \
+    9ed26889a_benchmarks__single_node__gptoss_fp4_h200_trt.sh:59: --max_num_tokens $MAX_NUM_TOKENS \
+    9ed26889a_benchmarks__single_node__gptoss_fp4_h200_trt.sh:63: --ep_size=$EP_SIZE \
+    9ed26889a_benchmarks__single_node__gptoss_fp4_h200_trt.sh:78: --model "$MODEL" \
+run 26696226421 commit 1786ed468 b200 vllm fp4: ['benchmarks/single_node/gptoss_fp4_b200.sh']
+    1786ed468_benchmarks__single_node__gptoss_fp4_b200.sh:38: kv-cache-dtype: fp8
+    1786ed468_benchmarks__single_node__gptoss_fp4_b200.sh:42: max-num-batched-tokens: 8192
+    1786ed468_benchmarks__single_node__gptoss_fp4_b200.sh:59: --gpu-memory-utilization 0.9 \
+    1786ed468_benchmarks__single_node__gptoss_fp4_b200.sh:61: --max-num-seqs 512 > $SERVER_LOG 2>&1 &
+    1786ed468_benchmarks__single_node__gptoss_fp4_b200.sh:71: --model "$MODEL" \
+run 26696231118 commit f6de379ef h200 vllm fp4: ['benchmarks/single_node/gptoss_fp4_h200.sh']
+    f6de379ef_benchmarks__single_node__gptoss_fp4_h200.sh:44: max-num-batched-tokens: 8192
+    f6de379ef_benchmarks__single_node__gptoss_fp4_h200.sh:56: --gpu-memory-utilization 0.9 \
+    f6de379ef_benchmarks__single_node__gptoss_fp4_h200.sh:58: --max-num-seqs $CONC > $SERVER_LOG 2>&1 &
+    f6de379ef_benchmarks__single_node__gptoss_fp4_h200.sh:66: --model "$MODEL" \
+run 26998598877 commit 770268c51 mi355x vllm fp4: ['benchmarks/single_node/fixed_seq_len/gptoss_fp4_mi355x.sh']
+    770268c51_benchmarks__single_node__fixed_seq_len__gptoss_fp4_mi355x.sh:56: --gpu-memory-utilization 0.95 \
+    770268c51_benchmarks__single_node__fixed_seq_len__gptoss_fp4_mi355x.sh:58: --block-size=64 \
+    770268c51_benchmarks__single_node__fixed_seq_len__gptoss_fp4_mi355x.sh:67: --model "$MODEL" \

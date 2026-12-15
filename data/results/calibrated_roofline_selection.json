@@ -1,0 +1,293 @@
+{
+ "target": "median_tpot",
+ "candidates": [
+  {
+   "variant": "V1",
+   "overhead_per": "constant",
+   "penalty": 0.1,
+   "gpu": 0.1970441547390504,
+   "model": 0.19868278228633907
+  },
+  {
+   "variant": "V1",
+   "overhead_per": "constant",
+   "penalty": 1.0,
+   "gpu": 0.2010783657366041,
+   "model": 0.1982900411323541
+  },
+  {
+   "variant": "V1",
+   "overhead_per": "constant",
+   "penalty": 10.0,
+   "gpu": 0.21517060112406194,
+   "model": 0.20556195998214244
+  },
+  {
+   "variant": "V1",
+   "overhead_per": "layers",
+   "penalty": 0.1,
+   "gpu": 0.20352846686424103,
+   "model": 0.23908201494365633
+  },
+  {
+   "variant": "V1",
+   "overhead_per": "layers",
+   "penalty": 1.0,
+   "gpu": 0.2037926155994193,
+   "model": 0.23515184201026018
+  },
+  {
+   "variant": "V1",
+   "overhead_per": "layers",
+   "penalty": 10.0,
+   "gpu": 0.21140425767904514,
+   "model": 0.23456467471759046
+  },
+  {
+   "variant": "V1",
+   "overhead_per": "moe_layers",
+   "penalty": 0.1,
+   "gpu": 0.1986612851028302,
+   "model": 0.23426204483618152
+  },
+  {
+   "variant": "V1",
+   "overhead_per": "moe_layers",
+   "penalty": 1.0,
+   "gpu": 0.19840774741993278,
+   "model": 0.23125763980223957
+  },
+  {
+   "variant": "V1",
+   "overhead_per": "moe_layers",
+   "penalty": 10.0,
+   "gpu": 0.2032408188006044,
+   "model": 0.22957717585430742
+  },
+  {
+   "variant": "V2",
+   "overhead_per": "constant",
+   "penalty": 0.1,
+   "gpu": 0.20343746074633795,
+   "model": 0.24576932764511938
+  },
+  {
+   "variant": "V2",
+   "overhead_per": "constant",
+   "penalty": 1.0,
+   "gpu": 0.19560029880771324,
+   "model": 0.25585504755844035
+  },
+  {
+   "variant": "V2",
+   "overhead_per": "constant",
+   "penalty": 10.0,
+   "gpu": 0.20658053817875682,
+   "model": 0.25058469880134104
+  },
+  {
+   "variant": "V2",
+   "overhead_per": "layers",
+   "penalty": 0.1,
+   "gpu": 0.19705073343781315,
+   "model": 0.2552230031700441
+  },
+  {
+   "variant": "V2",
+   "overhead_per": "layers",
+   "penalty": 1.0,
+   "gpu": 0.20848994088954387,
+   "model": 0.25341742228687203
+  },
+  {
+   "variant": "V2",
+   "overhead_per": "layers",
+   "penalty": 10.0,
+   "gpu": 0.21876203663564053,
+   "model": 0.25890140825719354
+  },
+  {
+   "variant": "V2",
+   "overhead_per": "moe_layers",
+   "penalty": 0.1,
+   "gpu": 0.20083555679274107,
+   "model": 0.2427834245451494
+  },
+  {
+   "variant": "V2",
+   "overhead_per": "moe_layers",
+   "penalty": 1.0,
+   "gpu": 0.20369957119803217,
+   "model": 0.24309663991231711
+  },
+  {
+   "variant": "V2",
+   "overhead_per": "moe_layers",
+   "penalty": 10.0,
+   "gpu": 0.21152637365389537,
+   "model": 0.24116510163022858
+  },
+  {
+   "variant": "V3",
+   "overhead_per": "constant",
+   "penalty": 0.1,
+   "gpu": 0.1979455596698798,
+   "model": 0.2468437275630488
+  },
+  {
+   "variant": "V3",
+   "overhead_per": "constant",
+   "penalty": 1.0,
+   "gpu": 0.20057950161832316,
+   "model": 0.24101614344347183
+  },
+  {
+   "variant": "V3",
+   "overhead_per": "constant",
+   "penalty": 10.0,
+   "gpu": 0.2078831434563957,
+   "model": 0.23554728339424463
+  },
+  {
+   "variant": "V3",
+   "overhead_per": "layers",
+   "penalty": 0.1,
+   "gpu": 0.22179907478135874,
+   "model": 0.2483808923526437
+  },
+  {
+   "variant": "V3",
+   "overhead_per": "layers",
+   "penalty": 1.0,
+   "gpu": 0.23096253798436223,
+   "model": 0.2475642842590398
+  },
+  {
+   "variant": "V3",
+   "overhead_per": "layers",
+   "penalty": 10.0,
+   "gpu": 0.24268479397537446,
+   "model": 0.2284320419603283
+  },
+  {
+   "variant": "V3",
+   "overhead_per": "moe_layers",
+   "penalty": 0.1,
+   "gpu": 0.22291069160603116,
+   "model": 0.23405703968609687
+  },
+  {
+   "variant": "V3",
+   "overhead_per": "moe_layers",
+   "penalty": 1.0,
+   "gpu": 0.22567480462265016,
+   "model": 0.2334769111020666
+  },
+  {
+   "variant": "V3",
+   "overhead_per": "moe_layers",
+   "penalty": 10.0,
+   "gpu": 0.2278284809508021,
+   "model": 0.22802523816608805
+  },
+  {
+   "variant": "V4",
+   "overhead_per": "constant",
+   "penalty": 0.1,
+   "gpu": 0.21130765554734554,
+   "model": 0.24560669196180052
+  },
+  {
+   "variant": "V4",
+   "overhead_per": "constant",
+   "penalty": 1.0,
+   "gpu": 0.20731138773887703,
+   "model": 0.24014459037552122
+  },
+  {
+   "variant": "V4",
+   "overhead_per": "constant",
+   "penalty": 10.0,
+   "gpu": 0.20334668123593758,
+   "model": 0.23599808978808462
+  },
+  {
+   "variant": "V4",
+   "overhead_per": "layers",
+   "penalty": 0.1,
+   "gpu": 0.24292831536038983,
+   "model": 0.253377599086795
+  },
+  {
+   "variant": "V4",
+   "overhead_per": "layers",
+   "penalty": 1.0,
+   "gpu": 0.22737743951512124,
+   "model": 0.24013341107719977
+  },
+  {
+   "variant": "V4",
+   "overhead_per": "layers",
+   "penalty": 10.0,
+   "gpu": 0.2263723547688271,
+   "model": 0.24670909036449323
+  },
+  {
+   "variant": "V4",
+   "overhead_per": "moe_layers",
+   "penalty": 0.1,
+   "gpu": 0.23608965030753176,
+   "model": 0.22763929308891284
+  },
+  {
+   "variant": "V4",
+   "overhead_per": "moe_layers",
+   "penalty": 1.0,
+   "gpu": 0.2356468005382858,
+   "model": 0.22479328590860642
+  },
+  {
+   "variant": "V4",
+   "overhead_per": "moe_layers",
+   "penalty": 10.0,
+   "gpu": 0.23248247937443584,
+   "model": 0.2240053811400594
+  }
+ ],
+ "hardware_test": {
+  "variant": "V2",
+  "overhead_per": "constant",
+  "penalty": 1.0,
+  "gpu": 0.19560029880771324,
+  "model": 0.25585504755844035
+ },
+ "model_test": {
+  "variant": "V1",
+  "overhead_per": "constant",
+  "penalty": 1.0,
+  "gpu": 0.2010783657366041,
+  "model": 0.1982900411323541
+ },
+ "gradient_boosting": {
+  "gpu": {
+   "params": {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 5,
+    "l2_regularization": 0.0,
+    "max_iter": 300
+   },
+   "error": 0.1816565786324552
+  },
+  "model": {
+   "params": {
+    "learning_rate": 0.1,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 20,
+    "l2_regularization": 0.0,
+    "max_iter": 100
+   },
+   "error": 0.326201619147506
+  }
+ }
+}

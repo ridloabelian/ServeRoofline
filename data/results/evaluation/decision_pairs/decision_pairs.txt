@@ -1,0 +1,28 @@
+Pairs of measured main runs, batches 1 to 3, same model, lengths and concurrency, different deployment.
+Dropped as ties: measured TPOT within 5%. Share naming the faster deployment, with a 95% interval
+resampling groups of model, lengths and concurrency.
+
+Same GPU count, 5% to 20% apart: 53 pairs in 37 groups
+  Correction hybrid      79%  (68% to 90%)
+  Calibrated roofline    79%  (69% to 88%)
+  Roofline TPOT          79%  (69% to 89%)
+  Spec-sheet rule        74%  (62% to 84%)
+
+Same GPU count, more than 20% apart: 521 pairs in 119 groups
+  Correction hybrid     100%  (99% to 100%)
+  Calibrated roofline   100%  (99% to 100%)
+  Roofline TPOT         100%  (99% to 100%)
+  Spec-sheet rule        98%  (97% to 99%)
+
+Different GPU count, 5% to 20% apart: 132 pairs in 46 groups
+  Correction hybrid      69%  (61% to 76%)
+  Calibrated roofline    68%  (58% to 76%)
+  Roofline TPOT          64%  (55% to 72%)
+  Spec-sheet rule        64%  (55% to 72%)
+
+Different GPU count, more than 20% apart: 632 pairs in 68 groups
+  Correction hybrid      92%  (90% to 95%)
+  Calibrated roofline    98%  (96% to 99%)
+  Roofline TPOT          92%  (88% to 95%)
+  Spec-sheet rule        90%  (86% to 93%)
+
