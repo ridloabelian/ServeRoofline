@@ -7,8 +7,8 @@ ServeRoofline-Bench (last section). Compute figures are dense, without sparsity.
 |---|---|---|---|---|---|---|
 | H100 SXM | 80 GB | 3.35 TB/s | 1,979 TFLOPS | 989 TFLOPS | none | NVLink 900 GB/s |
 | H200 SXM | 141 GB | 4.8 TB/s | 1,979 TFLOPS | 989 TFLOPS | none | NVLink 900 GB/s |
-| B200 | 180 GB | 8 TB/s | 4.5 PFLOPS | not listed | 9 PFLOPS dense | NVLink 1.8 TB/s |
-| B300 | 288 GB | 8 TB/s | 4.5 PFLOPS | not listed | 13.5 PFLOPS dense | NVLink 1.8 TB/s |
+| B200 | 180 GB | 8 TB/s | 4.5 PFLOPS | 2.25 PFLOPS | 9 PFLOPS dense | NVLink 1.8 TB/s |
+| B300 | 288 GB | 8 TB/s | 4.5 PFLOPS | 2.25 PFLOPS | 13.5 PFLOPS dense | NVLink 1.8 TB/s |
 | MI300X | 192 GB | 5.3 TB/s | 2,614.9 TFLOPS | 1,307.4 TFLOPS | none | 8 Infinity Fabric links, 128 GB/s each |
 | MI325X | 256 GB | 6 TB/s | 2,614.9 TFLOPS | 1,307.4 TFLOPS | none | 8 Infinity Fabric links, 128 GB/s each |
 | MI355X | 288 GB | 8 TB/s | 5 PFLOPS (OCP-FP8) | 2.5 PFLOPS | 10.1 PFLOPS (MXFP4) | 7 Infinity Fabric links, 144 GB/s each |
@@ -51,9 +51,11 @@ retrieved 2026-10-30.
   aggregate. Bandwidth, 8 TB/s per GPU, is from NVIDIA's technical blog "Inside
   NVIDIA Blackwell Ultra", which rounds FP8 dense to 5 PFLOPS for both B200 and
   B300. The DGX figures are used for both, so the two stay comparable.
+- **B200 and B300 BF16.** The DGX pages do not list BF16. NVIDIA's HGX page gives
+  36 PFLOPS with sparsity for eight GPUs, so 2.25 PFLOPS dense per GPU.
 - **MI300X, MI325X, MI355X.** AMD Instinct product pages, specification tables.
   AMD lists dense and structured-sparsity figures separately. The values above
-  are the dense rows.
+  are the dense rows. The estimator reads the MI355X's MXFP4 peak as 10 PFLOPS.
 
 ## Assumptions about the GPUs
 
@@ -79,7 +81,8 @@ Figures as the estimators read them (`batch1_specs.py`, `batch2_specs.py`, `batc
 Memory is the size the driver reported on our servers. Compute is dense. For GPUs without FP8 units (A100, RTX A6000,
 A40), the specs' FP8 field holds twice the dense BF16 peak, the scale the estimators were trained on; FP8 weights
 still compute at the BF16 peak, and `serveroofline gpus` shows no FP8 figure for these GPUs. Links are the PCIe x16
-total across both directions where there is no NVLink. Our RTX PRO 4500 reported the workstation edition's memory
+total across both directions where there is no NVLink. The A100 servers of batch 1 use NVLink (600 GB/s); the RTX A6000
+link, 63 GB/s, and the RTX PRO 6000 link, 126 GB/s, are PCIe totals as the scoring of batch 1 set them. Our RTX PRO 4500 reported the workstation edition's memory
 clock, 896 GB/s, and its runs are scored with that entry (`rtxpro4500ws`); the server edition's 800 GB/s entry
 (`rtxpro4500`) is also built in.
 
