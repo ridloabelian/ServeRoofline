@@ -145,4 +145,5 @@ following command.
 
     python -m streamlit run app/streamlit_app.py
 
-`scripts/build_space.py <new folder>` assembles a Hugging Face Space with the two views that need no InferenceX data.
+`scripts/build_space.py <new folder>` writes a Hugging Face Space whose Dockerfile runs this repository at one commit,
+with the views that need no InferenceX data.

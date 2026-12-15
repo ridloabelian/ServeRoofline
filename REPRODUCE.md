@@ -61,6 +61,7 @@ For the scripts that score our runs, download ServeRoofline-Bench.
 | `scripts/eval_run.py` | Reruns the nested cross-validation, and writes to a new folder through `EVAL_OUT` |
 | `scripts/eval_posthoc.py` | Adds the hierarchical model and the conformal intervals |
 | `scripts/freeze_final.py` | Fits the final estimator on all usable runs |
+| `scripts/share_bins.py <new file>` | Counts of runs per 5% band of the share of the bound, for Figure 1 and the demo; it writes counts only |
 | `scripts/eval_throughput.py <ServeRoofline-Bench folder> <ServeRoofline-Predictions folder> <ServeRoofline-InferenceX-Audit folder> <new folder>` | Scores output throughput per GPU derived from each method's predicted TPOT, in cross-validation and the blind tests |
 
 Each script states its inputs and usage at its top. Scripts never overwrite an existing results file.

@@ -41,6 +41,8 @@ APP_NAME = "ServeRoofline"
 HELD_OUT = "Held-out predictions"
 INDEPENDENT_TEST = "Blind tests"
 YOURS = "Your model and GPU"
+FINDING = "Main finding"
+SHARE_BINS = ROOT / "data" / "results" / "share_of_bound_bins.csv"
 OTHER_MODEL = "Another model from the Hugging Face Hub"
 DESCRIBE_GPU = "Describe a GPU"
 BENCH_SCORES = ROOT / "data" / "results" / "bench" / "scores.csv"
@@ -298,12 +300,15 @@ fits_shape = alt.Shape("fits:N", title="KV cache at full length",
 SNAPSHOT_VIEWS = {HELD_OUT: PREDICTIONS.exists() and SNAPSHOT.exists(),
                   "Workload explorer": (SNAPSHOT / "benchmarks_llama_3_3_70b_instruct_fp8.json").exists(),
                   "Roofline": RESULTS.exists()}
-VIEWS = [v for v in (YOURS, INDEPENDENT_TEST, HELD_OUT, "Workload explorer", "Roofline", "Roofline formulas")
+VIEWS = [v for v in (YOURS, FINDING, INDEPENDENT_TEST, HELD_OUT, "Workload explorer", "Roofline", "Roofline formulas")
          if SNAPSHOT_VIEWS.get(v, True)]
-st.caption("Estimates for your model and GPU, and blind tests on our own measurements"
+st.caption("Estimates for your model and GPU, the paper's main finding, and blind tests on our own measurements"
            + (", with predictions held out from training, a workload explorer for Llama 3.3 70B and the roofline"
               if all(SNAPSHOT_VIEWS.values()) else "") + ".")
 HOW = {
+    FINDING: ("Shows why corrections learned from InferenceX overestimate latency on our runs. Data: counts of runs per "
+              "5% band of the share of the roofline bound, saved by scripts/share_bins.py, and the scores of batch 3. "
+              "The InferenceX runs themselves are not shown."),
     YOURS: ("Estimates TPOT for a model and GPU you choose, with the ServeRoofline package, as `serveroofline predict` "
             "does. Data: the model's config.json, the GPU's data sheet, and the correction hybrid trained on InferenceX "
             "with batches 1 and 2 of ServeRoofline-Bench. The closest blind test gives each method's error. Computed live."),
@@ -428,6 +433,59 @@ if view == YOURS:
         st.caption("Estimates assume vLLM or SGLang with prefix caching off, 90% of memory for weights and cache with "
                    "vLLM, a BF16 KV cache, up to 1,024 running requests and tensor parallelism on one node, measured "
                    "with vllm bench serve on random prompts.")
+    st.stop()
+
+
+if view == FINDING:
+    st.subheader("Our runs come closer to the bound, and estimates trained on InferenceX overestimate their latency")
+    st.write("Most InferenceX runs serve large models on four or eight GPUs and reach a small share of the roofline bound. "
+             "Most of our runs use one or two GPUs and come close to it. A correction learned from InferenceX expects the "
+             "low share it was trained on, so on our runs it overestimates latency; trained with our runs as well, or "
+             "replaced by the bound rescaled by one run, the error falls.")
+    left, right = st.columns([1.1, 1], gap="large")
+    bins = pd.read_csv(SHARE_BINS)
+    totals = bins.groupby("source").runs.sum()
+    bins["Runs (%)"] = 100 * bins.runs / bins.source.map(totals)
+    bins["Share of the bound (%)"] = bins.share_from + 2.5
+    labels = {"InferenceX": f"InferenceX training runs ({totals['InferenceX']:,})",
+              "ServeRoofline-Bench": f"Our runs, batches 1 to 3 ({totals['ServeRoofline-Bench']})"}
+    bins["Runs"] = bins.source.map(labels)
+    above = bins[bins.share_from >= 70].groupby("source").runs.sum() / totals
+    with left:
+        st.markdown("**Where runs sit against the bound**")
+        hist = alt.Chart(bins).mark_bar(opacity=0.55, binSpacing=0).encode(
+            x=alt.X("share_from:Q", bin="binned", title="Share of the roofline TPOT's speed a run reaches (%)"),
+            x2="share_to:Q",
+            y=alt.Y("Runs (%):Q", stack=None, title="Runs in each 5% band (%)"),
+            color=alt.Color("Runs:N", title=None, scale=alt.Scale(domain=list(labels.values()), range=["#eb6834", "#2a78d6"]),
+                            legend=alt.Legend(orient="top", labelLimit=320)),
+            tooltip=["Runs:N", alt.Tooltip("share_from:Q", title="From (%)"), alt.Tooltip("share_to:Q", title="To (%)"),
+                     "runs:Q"])
+        rule = alt.Chart(pd.DataFrame({"x": [70]})).mark_rule(color=ROOF_COLOR, strokeDash=[4, 4]).encode(x="x:Q")
+        st.altair_chart(styled((hist + rule).properties(height=360)), use_container_width=True)
+        st.caption(f"Above 70% of the bound: {100 * above['InferenceX']:.0f}% of InferenceX runs and "
+                   f"{100 * above['ServeRoofline-Bench']:.0f}% of ours. Counts per band only; the InferenceX runs "
+                   "themselves are not shown.")
+    with right:
+        st.markdown("**Batch 3, on GPUs absent from all training data**")
+        c = pd.read_csv(ROOT / "data/results/evaluation/batch3/calibration.csv")
+        c = c[c.calibration_run.isna() | (c.calibration_run == "")]
+        err = lambda col: float((100 * (c[col] / c.measured - 1).abs()).median())  # noqa: E731
+        bars = pd.DataFrame({"Method": ["Correction hybrid, trained on InferenceX", "Roofline TPOT alone, no fitting",
+                                        "Correction hybrid, trained with our runs", "Roofline TPOT, rescaled by one run"],
+                             "Median TPOT error (%)": [err("hybrid"), err("limit"), err("re_hybrid"), err("limit_one")]})
+        bar_colors = ["#eb6834", ROOF_COLOR, "#2a78d6", "#1baf7a"]
+        chart = alt.Chart(bars).mark_bar().encode(
+            y=alt.Y("Method:N", sort=list(bars.Method), title=None, axis=alt.Axis(labelLimit=320)),
+            x=alt.X("Median TPOT error (%):Q", scale=alt.Scale(domain=[0, 100])),
+            color=alt.Color("Method:N", sort=list(bars.Method), legend=None,
+                            scale=alt.Scale(domain=list(bars.Method), range=bar_colors)),
+            tooltip=["Method:N", alt.Tooltip("Median TPOT error (%):Q", format=".1f")])
+        text = chart.mark_text(align="left", dx=4, fontSize=14).encode(
+            text=alt.Text("Median TPOT error (%):Q", format=".1f"), color=alt.value("#222222"))
+        st.altair_chart(styled((chart + text).properties(height=360)), use_container_width=True)
+        st.caption(f"The {len(c)} check runs of batch 3 on RTX 4090, L4 and RTX 5090. The correction trained on "
+                   f"InferenceX overestimates latency on {100 * (c.hybrid > c.measured).mean():.0f}% of them.")
     st.stop()
 
 

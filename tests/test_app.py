@@ -135,3 +135,13 @@ def test_view_survives_a_widget_change():
     at.selectbox[0].set_value("h100").run()
     assert at.radio(key="view").value == "Workload explorer"
     assert not at.exception
+
+
+def test_main_finding_view_matches_the_paper():
+    reference = json.loads((Path(APP).parents[1] / "src/serveroofline/estimators/reference_errors.json").read_text())
+    at = AppTest.from_file(APP, default_timeout=60).run()
+    at.radio(key="view").set_value("Main finding").run()
+    assert not at.exception
+    captions = " ".join(c.value for c in at.caption)
+    assert "2% of InferenceX runs and 59% of ours" in captions and "on 96% of them" in captions
+    assert reference["Batch 3"]["hybrid_ix"] == 63.0 and reference["Batch 3"]["roofline_one_run"] == 5.5
