@@ -15,27 +15,27 @@ below assume that environment is active and are run from the repository root.
 
 | Source | What it holds | How the code reads it |
 |---|---|---|
-| `data/` in this repository | Saved results, frozen estimators, splits and recipe audits | Directly, so the tests run offline. The freeze check, `check_results.py` and `paper_tables.py` also need the InferenceX runs fetched and restored (below) |
-| [InferenceX](https://inferencex.semianalysis.com/) | The measured values of the 3,286 InferenceX runs | Fetched from its API by `scripts/fetch_inferencex.py`, since they are not redistributed here |
-| [ServeRoofline-InferenceX-Audit](https://hf.co/datasets/ymoslem/ServeRoofline-InferenceX-Audit) | Audited settings of those runs, with a hash of each measured value | Downloaded by `scripts/restore_measured.py`, which checks the fetched values against the hashes |
+| `data/` in this repository | Saved results, frozen estimators, splits and recipe audits | Directly, so the tests, the freeze check, the result checks and the tables run offline |
+| [InferenceX](https://inferencex.semianalysis.com/) | The benchmark results the methods are trained and cross-validated on | Included as served on 28 October 2026 in `data/raw/2026-10-28/` (see the notice in `LICENSE`); `scripts/fetch_inferencex.py` fetches the current data |
+| [ServeRoofline-InferenceX-Audit](https://hf.co/datasets/ymoslem/ServeRoofline-InferenceX-Audit) | Audited settings of those runs, with a hash of each measured value | Downloaded by `scripts/restore_measured.py`, which checks the snapshot's values against the hashes |
 | [ServeRoofline-Predictions](https://hf.co/datasets/ymoslem/ServeRoofline-Predictions) | The predictions of every method on every scored run | Downloaded by `scripts/restore_measured.py` |
 | [ServeRoofline-Bench](https://hf.co/datasets/ymoslem/ServeRoofline-Bench) | Our 866 measured runs, with the timing of every request | From a local copy, whose folder the scripts that score our runs take as an argument |
 
-Result files that would hold InferenceX measured values are stored as `*_without_measured.csv`, and
-`scripts/restore_measured.py` fills them from a fetched snapshot.
+Result files that hold InferenceX measured values are included, and so are copies without those values,
+`*_without_measured.csv`, which match the released ServeRoofline-Predictions.
 
-## Rebuild the local data
+## Rebuild the measured values
 
-Fetch the InferenceX runs, restore the measured values, and recompute the roofline points.
+The result files can be rebuilt from the snapshot and the released datasets, which also checks every measured value
+against its hash in ServeRoofline-InferenceX-Audit.
 
-    python -I scripts/fetch_inferencex.py data/raw/2026-10-28
     pip install huggingface_hub==0.36.0
     python -I scripts/restore_measured.py
     python -I scripts/roofline_points.py data/raw/2026-10-28 data/results
 
-`restore_measured.py` stops if any run is missing or differs from the paper's snapshot. It then writes each result file
-that holds InferenceX measured values from its `*_without_measured.csv` copy. InferenceX is a live service, so a new
-fetch can differ.
+`restore_measured.py` stops if any run is missing or differs from the paper's snapshot, and never overwrites an
+existing result file. InferenceX is a live service: it keeps the latest run of each setting, so a new fetch with
+`scripts/fetch_inferencex.py` can lack runs that were measured again later.
 
 For the scripts that score our runs, download ServeRoofline-Bench.
 
@@ -94,8 +94,8 @@ the Hugging Face Hub. The paper's evaluation draws on four sources.
 | [ServeRoofline-Bench](https://hf.co/datasets/ymoslem/ServeRoofline-Bench) | Our 866 measured runs on eleven GPUs from two vendors, in five batches, with train and test splits |
 | [ServeRoofline-Predictions](https://hf.co/datasets/ymoslem/ServeRoofline-Predictions) | The predictions of every method on every scored run |
 
-InferenceX measured values are not stored in this repository or in the datasets. The sections above explain how to
-fetch them and rebuild the results.
+The InferenceX snapshot of 28 October 2026 is included, as the notice in `LICENSE` describes. The ServeRoofline
+datasets hold no InferenceX measured values; the sections above explain how to rebuild them.
 
 Serving settings in `src/serveroofline/` and recipe lines quoted in `data/audit/` come from the InferenceX recipes, which are
 under Apache-2.0. Thanks to its authors for making them public.
@@ -116,5 +116,6 @@ The Watt Counts runs scored in `data/results/wattcounts/` are the subset that Wa
 | `data/splits/` | Assignment of runs to groups |
 | `data/audit/` | Recipe audits and the account of every snapshot row |
 | `data/raw/server_logs_*/` | Cache capacities reported by engines in InferenceX server logs |
-| `data/results/` | Saved results. Files that would hold InferenceX measured values are stored as `*_without_measured.csv`, and `scripts/restore_measured.py` fills them from a snapshot |
+| `data/results/` | Saved results, with copies without InferenceX measured values as `*_without_measured.csv` |
+| `data/raw/2026-10-28/` | The InferenceX snapshot the methods were trained on |
 | `docs/` | Usage guide, worked examples and their example files, formula sources and hardware sources |

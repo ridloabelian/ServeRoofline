@@ -1,8 +1,7 @@
 """Write the two files of the Hugging Face Space that runs the demo: its card and a Dockerfile.
 
 The Space holds no copy of the code. Its Dockerfile clones this repository at one commit, installs the pinned
-packages and starts `app/streamlit_app.py`, so updating the Space means building it again with a newer commit. The
-views that read the InferenceX snapshot do not appear there, since the snapshot is not redistributed.
+packages and starts `app/streamlit_app.py`, so updating the Space means building it again with a newer commit.
 
 Usage: python -I scripts/build_space.py <new output folder> [<commit>]
 The commit defaults to HEAD, which must already be on GitHub.

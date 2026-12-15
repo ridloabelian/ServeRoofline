@@ -200,3 +200,14 @@
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+--------------------------------------------------------------------------------
+
+Notice on the InferenceX benchmark data
+
+data/raw/2026-10-28/ holds the InferenceX benchmark results
+(https://github.com/SemiAnalysisAI/InferenceX) by SemiAnalysis, as served by its
+public API on 28 October 2026, unchanged, and licensed under the Apache License
+2.0. Result files in data/results/ that hold measured values of InferenceX runs
+take them from these files. InferenceX updates its results over time; the current
+data is at https://inferencex.semianalysis.com.

@@ -136,14 +136,13 @@ estimates = sr.predict("Qwen/Qwen3-8B", "l40s", concurrency=[8, 64], calibration
 
 ## Demo
 
-The demo is a Streamlit page with six views: estimates for your model and GPU, the blind tests of the paper, held-out
-predictions on InferenceX, a workload explorer for Llama 3.3 70B, and two views that explain the roofline. It runs from
+The demo is a Streamlit page with seven views: estimates for your model and GPU, the paper's main finding, the blind
+tests, held-out predictions on InferenceX, a workload explorer for Llama 3.3 70B, and two views that explain the
+roofline. It runs from
 a clone of this repository, in the research environment of [REPRODUCE.md](../REPRODUCE.md), which includes Streamlit.
-Without it, `pip install -e ".[app]"` adds Streamlit alone. The first two views work from the clone as it is; the
-others read the InferenceX snapshot, so fetch it first, as [REPRODUCE.md](../REPRODUCE.md) describes. Then run the
-following command.
+Without it, `pip install -e ".[app]"` adds Streamlit alone. All seven views work from the clone, which includes the
+InferenceX snapshot they read. Then run the following command.
 
     python -m streamlit run app/streamlit_app.py
 
-`scripts/build_space.py <new folder>` writes a Hugging Face Space whose Dockerfile runs this repository at one commit,
-with the views that need no InferenceX data.
+`scripts/build_space.py <new folder>` writes a Hugging Face Space whose Dockerfile runs this repository at one commit.

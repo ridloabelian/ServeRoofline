@@ -83,7 +83,9 @@ blind test shows; the paper's Results give the detail.
 
 ## License
 
-The code is released under the Apache License 2.0 (see `LICENSE`). The datasets are released under CC BY 4.0.
+ServeRoofline code is released under the Apache License 2.0 (see `LICENSE`), and the ServeRoofline datasets under CC BY
+4.0. InferenceX benchmark results as served on 28 October 2026, from SemiAnalysis's InferenceX project, are under the
+Apache License 2.0.
 
 ## Citation
 

@@ -7,21 +7,7 @@ data/raw/*
 !data/raw/model_configs_2026-11-13/
 !data/raw/server_logs_dsr1/
 !data/raw/server_logs_test/
-data/results/evaluation/eval_predictions.csv
-data/results/evaluation/eval_posthoc_predictions.csv
-# Results with InferenceX measured values; the released copies are *_without_measured.csv (scripts/restore_measured.py)
-data/results/evaluation/ttft/ttft_predictions.csv
-data/results/evaluation/cross_engine/cross_engine_predictions.csv
-data/results/evaluation/one_run/one_run_predictions.csv
-data/results/evaluation/retrain_ix_levels/predictions.csv
-data/results/evaluation/wattgpu/cv_adapted.csv
-data/results/evaluation/wattgpu/cv_as_released.csv
-data/results/evaluation/wattgpu_notebook/cv_notebook.csv
-data/results/evaluation/bandwidth/cv_bandwidth.csv
-data/results/evaluation/genz/cv_genz.csv
-data/results/evaluation/retrain_splits/retrain_predictions.csv
-data/results/evaluation/retrain_splits_equal_weight/retrain_predictions.csv
-data/results/roofline_h200_llama70b*
+!data/raw/2026-10-28/
 
 # Build output and local files
 build/
