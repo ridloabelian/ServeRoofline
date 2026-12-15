@@ -70,6 +70,11 @@ def test_your_model_and_gpu_view_matches_the_package():
     e = sr.predict("ibm-granite/granite-4.2-8b", a10, [1, 8, 64])[-1]
     assert not at.exception and _metric(at, "TPOT at 64 requests") == f"{e.best_ms:.2f} ms"
     at.radio(key="your_gpu_source").set_value("Built-in GPU").run()
+    at.radio(key="your_run_source").set_value("Our example run (Granite 4.2 8B, A40)").run()
+    run = sr.calibration(str(Path(APP).parents[1] / "docs/examples/run.json"), "ibm-granite/granite-4.2-8b", "a40", 1024, 1024)
+    e = sr.predict("ibm-granite/granite-4.2-8b", "a40", [1, 8, 64], calibration=run)[-1]
+    assert not at.exception and _metric(at, "TPOT at 64 requests") == f"{e.calibrated_ms:.2f} ms"
+    at.radio(key="your_run_source").set_value("None").run()
     at.selectbox(key="your_model_choice").set_value("Qwen/Qwen3.5-9B").run()
     at.selectbox(key="your_gpu").set_value("rtx5090").run()
     assert any("vision encoder" in w.value for w in at.warning) and at.error

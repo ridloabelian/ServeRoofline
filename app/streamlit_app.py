@@ -45,6 +45,8 @@ FINDING = "Main finding"
 SHARE_BINS = ROOT / "data" / "results" / "share_of_bound_bins.csv"
 OTHER_MODEL = "Another model from the Hugging Face Hub"
 DESCRIBE_GPU = "Describe a GPU"
+NO_RUN, EXAMPLE_RUN, OWN_RUN = "None", "Our example run (Granite 4.2 8B, A40)", "Upload your own"
+EXAMPLE_RUN_FILE = ROOT / "docs" / "examples" / "run.json"
 BENCH_SCORES = ROOT / "data" / "results" / "bench" / "scores.csv"
 # Series of the held-out view, in the reference palette's fixed order, with the limit in neutral grey.
 SERIES = {"Measured": "#2a78d6", "Correction hybrid": "#eb6834", "Calibrated roofline": "#1baf7a",
@@ -374,19 +376,30 @@ if view == YOURS:
         isl = st.select_slider("Prompt length (tokens)", [256, 512, 1024, 2048, 4096, 8192], 1024, key="your_isl")
         osl = st.select_slider("Output length (tokens)", [256, 512, 1024, 2048, 4096, 8192], 1024, key="your_osl")
         concs = st.multiselect("Concurrent requests", [1, 2, 4, 8, 16, 32, 64, 128, 256], [1, 8, 64], key="your_conc")
-        upload = st.file_uploader("One benchmark run on the target GPU (optional)", type="json", key="your_run",
-                                  help="The JSON that vllm bench serve --save-result writes, best at 1k/1k and "
-                                       "concurrency 8. The README gives the commands.")
-        if upload is not None:
-            run_isl = st.number_input("The run's prompt length", 1, 100000, 1024, key="your_run_isl")
-            run_osl = st.number_input("The run's output length", 1, 100000, 1024, key="your_run_osl")
+        source = st.radio("One benchmark run on the target GPU", [NO_RUN, EXAMPLE_RUN, OWN_RUN], key="your_run_source",
+                          help="A run rescales the roofline TPOT by its measured value. The example is our measured run "
+                               "of Granite 4.2 8B on one A40, at 1k/1k and concurrency 8, in docs/examples/run.json.")
+        result, run_isl, run_osl = None, 1024, 1024
+        if source == EXAMPLE_RUN:
+            result = json.loads(EXAMPLE_RUN_FILE.read_text())
+            if (model, gpu) != ("ibm-granite/granite-4.2-8b", "a40"):
+                st.info("The example run is Granite 4.2 8B on one A40; choose that model and GPU to use it.")
+                result = None
+        elif source == OWN_RUN:
+            upload = st.file_uploader("Run JSON", type="json", key="your_run", label_visibility="collapsed",
+                                      help="The JSON that vllm bench serve --save-result writes, best at 1k/1k and "
+                                           "concurrency 8. The README gives the commands.")
+            if upload is not None:
+                result = json.loads(upload.getvalue())
+                run_isl = st.number_input("The run's prompt length", 1, 100000, 1024, key="your_run_isl")
+                run_osl = st.number_input("The run's output length", 1, 100000, 1024, key="your_run_osl")
     with right:
         if not concs:
             st.info("Choose at least one concurrency.")
             st.stop()
         try:
-            run = (sr.calibration(json.loads(upload.getvalue()), model, gpu, int(run_isl), int(run_osl), gpus,
-                                  precision, engine) if upload is not None else None)
+            run = (sr.calibration(result, model, gpu, int(run_isl), int(run_osl), gpus, precision, engine)
+                   if result is not None else None)
             estimates = sr.predict(model, gpu, sorted(concs), isl, osl, gpus, precision, engine, run)
             reasons = sr.start_check(model, gpu, gpus, precision, isl, osl, engine)
         except (ValueError, NotImplementedError, OSError, json.JSONDecodeError) as err:
