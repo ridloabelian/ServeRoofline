@@ -37,8 +37,8 @@ short_description: Estimate LLM serving latency for a model and GPU
 # ServeRoofline demo
 
 Estimates the median time per output token of a language model served with vLLM or SGLang on a GPU, from the model's
-`config.json` and the GPU's data sheet, and shows the main finding and blind tests of the paper *Estimating LLM Serving
-Latency Near and Beyond the Training Data*. This Space runs the code of {REPO} at commit `{commit[:7]}`; the measured
+`config.json` and the GPU's data sheet, and shows the results of the paper [Estimating LLM Serving Latency Near and
+Beyond the Training Data](https://arxiv.org/abs/2612.25078). This Space runs the code of {REPO} at commit `{commit[:7]}`; the measured
 runs are at https://hf.co/collections/ymoslem/serveroofline.
 """)
 # XGBoost needs the OpenMP runtime, which the slim image lacks. Uploads reach the app through the Space's proxy, so

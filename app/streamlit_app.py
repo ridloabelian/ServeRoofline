@@ -74,8 +74,8 @@ st.markdown("<style>[data-testid='stHeader'] {display: none;} "
             "[data-testid='stMetricValue'] {font-size: 1.75rem;}</style>",
             unsafe_allow_html=True)
 st.title(f"{APP_NAME} demo")
-st.markdown("This page runs ServeRoofline, the tool released with the paper *Estimating LLM Serving Latency Near and "
-            "Beyond the Training Data*, and shows the paper's results. The code, the command line and the Python "
+st.markdown("This page runs ServeRoofline, the tool released with the paper [*Estimating LLM Serving Latency Near and "
+            "Beyond the Training Data*](https://arxiv.org/abs/2612.25078), and shows the paper's results. The code, the command line and the Python "
             "interface are at "
             "[github.com/ymoslem/ServeRoofline](https://github.com/ymoslem/ServeRoofline), and the measured runs at "
             "[hf.co/collections/ymoslem/serveroofline](https://hf.co/collections/ymoslem/serveroofline).")
