@@ -62,6 +62,22 @@ predicting other lengths, for example `--isl 8192 --run-isl 1024 --run-osl 1024`
 The run may come from an SGLang server measured with `vllm bench serve`, and it may calibrate estimates for the other
 engine (`--run-engine`).
 
+## Python
+
+    import serveroofline as sr
+
+    # Estimates for Granite 4.2 8B on one A40
+    for e in sr.predict("ibm-granite/granite-4.2-8b", "a40", concurrency=[1, 8, 64]):
+        print(e.concurrency, round(e.best_ms, 2), e.preferred)
+
+    # Calibrated by one run on the target GPU
+    run = sr.calibration("run.json", "ibm-granite/granite-4.2-8b", "a40", isl=1024, osl=1024)
+    estimates = sr.predict("ibm-granite/granite-4.2-8b", "a40", concurrency=[1, 8, 64], calibration=run)
+
+Each estimate holds the roofline TPOT, the hybrid's estimate and, with a run, the calibrated one, in milliseconds,
+with the preferred one as `best_ms`. `as_dict()` turns an estimate into one flat row for a table. More in
+[docs/usage.md](docs/usage.md).
+
 ## Assumptions
 
 Estimates assume the serving settings of the measurements behind the paper. These are vLLM or SGLang with prefix caching
@@ -93,9 +109,13 @@ If you use ServeRoofline or its datasets, please cite the following paper.
 
 ```bibtex
 @article{moslem2026serveroofline,
-  title  = {Estimating {LLM} Serving Latency Near and Beyond the Training Data},
-  author = {Moslem, Yasmin and Kelleher, John D.},
-  year   = {2026},
-  note   = {Preprint}
+  title         = {Estimating {LLM} Serving Latency Near and Beyond the Training Data},
+  author        = {Moslem, Yasmin and Kelleher, John D.},
+  journal       = {arXiv preprint arXiv:2612.25078},
+  year          = {2026},
+  eprint        = {2612.25078},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.PF},
+  url           = {https://arxiv.org/abs/2612.25078}
 }
 ```
